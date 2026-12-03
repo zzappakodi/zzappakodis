@@ -528,7 +528,7 @@ https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTINF:-1 tvg-id="Historia_y_Actualidad" tvg-name="Historia y Actualidad" tvg-logo="http://192.168.1.98:8080/logos/Historia%20y%20Actualidad.png" group-title="Cajón de Sastre",Historia y Actualidad
 https://fast-tcseks01.thechannel.store/fast-channel-historiayactualidad/fast-channel-historiayactualidad.m3u8
 
-#EXTINF:-1 tvg-id="thats_70s" tvg-name="thats 70s" tvg-logo="http://192.168.1.98:8080/logos/thats%2070s.png" group-title="Música",thats 70s
+#EXTINF:-1 tvg-id="Thats_Christmas" tvg-name="Thats Christmas" tvg-logo="http://192.168.1.98:8080/logos/Thats%20Christmas.png" group-title="Música",Thats Christmas
 https://now70s-tivify.ssai.tcscdn.net/master.m3u8
 
 #EXTINF:-1 tvg-id="Action_Hollywood_Movies" tvg-name="Action Hollywood Movies" tvg-logo="http://192.168.1.98:8080/logos/Action%20Hollywood%20Movies.png" group-title="Cine",Action Hollywood Movies
