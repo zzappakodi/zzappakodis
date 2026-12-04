@@ -28464,7 +28464,7 @@ seguidores...</desc>
   </programme>
   <programme channel="stingray-naturescape" start="20261204115901 +0100" stop="20261204125900 +0100">
     <title>Beneath the Sea</title>
-    <desc>Journey beneath the water's surface and into an endless ocean; with impossibly blue hues surrounding you on all sides, schools of fish shimmer with each ray of dappled light.</desc>
+    <desc>Journey beneath the water's surface and into an ocean; with blue hues surrounding you on all sides, schools of fish shimmer with each ray of dappled light.</desc>
   </programme>
   <programme channel="stingray-naturescape" start="20261204125901 +0100" stop="20261204135900 +0100">
     <title>Auckland Beaches: New Zealand</title>
@@ -39454,135 +39454,152 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>LaLiga</sub-title>
     <desc>Disfruta del resumen del partido de la liga 2009-10 entre Barça y Atlético de Madrid</desc>
   </programme>
-  <programme channel="top-barca-es" start="20261205024456 +0100" stop="20261205043111 +0100">
-    <title>S202627 : E14 PARTIDO COMPLETO | Deportivo - FC Barcelona | La Oiga 2026-27 - LaLiga</title>
+  <programme channel="top-barca-es" start="20261205024456 +0100" stop="20261205043126 +0100">
+    <title>S202627 : E23 PARTIDO COMPLETO | FC Barcelona - Atlético de Madrid | La Liga 2026-27 - LaLiga</title>
     <sub-title>LaLiga</sub-title>
-    <desc>Disfruta del partido de la liga 2026-27 entre Deportivo y Barça</desc>
+    <desc>Disfruta del partido de la liga 2026-27 entre Barça y Atlético de Madrid</desc>
   </programme>
-  <programme channel="top-barca-es" start="20261205043112 +0100" stop="20261205051626 +0100">
-    <title>S202526 : E16 TODOS LOS GOLES | Lamine Yamal - Todos los goles</title>
-    <sub-title>Todos los goles</sub-title>
-    <desc>Todos los goles de Lamine como jugador del Barça</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261205051627 +0100" stop="20261205063000 +0100">
+  <programme channel="top-barca-es" start="20261205043127 +0100" stop="20261205050125 +0100">
     <title>S201516 : E24 HIGHLIGHTS | FC Barcelona - Celta de Vigo | La liga 2015-16 - LaLiga</title>
     <sub-title>LaLiga</sub-title>
     <desc>Disfruta del resumen del partido de la liga 2015-16 entra Barça y Celta de Vigo</desc>
   </programme>
-  <programme channel="top-barca-es" start="20261205063001 +0100" stop="20261205083000 +0100">
-    <title>FULL MATCH | FC Barcelona - Atlético xe Madrid | Liga 2026/2027</title>
-    <desc>FULL MATCH | FC Barcelona - Atlético xe Madrid | Liga 2026/2027</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261205083001 +0100" stop="20261205090000 +0100">
-    <title>S201516 : E24 HIGHLIGHTS | FC Barcelona - Celta de Vigo | La liga 2015-16 - LaLiga</title>
-    <sub-title>LaLiga</sub-title>
-    <desc>Disfruta del resumen del partido de la liga 2015-16 entra Barça y Celta de Vigo</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261205090001 +0100" stop="20261205110000 +0100">
-    <title>FULL MATCH | FC Barcelona - Atlético xe Madrid | Liga 2026/2027</title>
-    <desc>FULL MATCH | FC Barcelona - Atlético xe Madrid | Liga 2026/2027</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261205110001 +0100" stop="20261205123756 +0100">
-    <title>S202526 : E04 TODOS LOS GOLES | Temporada 202526 - Todos los goles</title>
-    <sub-title>Todos los goles</sub-title>
-    <desc>Todos los goles del Barça en la temporada 202526</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261205123757 +0100" stop="20261205133440 +0100">
-    <title>S201617 : E02 DOCUMENTAL | Dream Team | El sueño que cambió el futbol - Documental</title>
-    <sub-title>Documental</sub-title>
-    <desc>Descubre la historia del Dream Team de Johan Cruyff</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261205133441 +0100" stop="20261205140439 +0100">
-    <title>S201516 : E24 HIGHLIGHTS | FC Barcelona - Celta de Vigo | La liga 2015-16 - LaLiga</title>
-    <sub-title>LaLiga</sub-title>
-    <desc>Disfruta del resumen del partido de la liga 2015-16 entra Barça y Celta de Vigo</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261205140440 +0100" stop="20261205142844 +0100">
-    <title>S202526 : E55 TODOS LOS GOLES | Pedri - Todos los goles</title>
-    <sub-title>Todos los goles</sub-title>
-    <desc>Todos los goles de los grandes jugadores de la historia del Barça</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261205142845 +0100" stop="20261205162844 +0100">
-    <title>FULL MATCH | FC Barcelona - Atlético xe Madrid | Liga 2026/2027</title>
-    <desc>FULL MATCH | FC Barcelona - Atlético xe Madrid | Liga 2026/2027</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261205162845 +0100" stop="20261205172504 +0100">
-    <title>S202526 : E54 TODOS LOS GOLES | Caroline Graham Hansen - Todos los goles</title>
-    <sub-title>Todos los goles</sub-title>
-    <desc>Todos los goles de Caroline Graham Hansen como jugadora blaugrana</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261205172505 +0100" stop="20261205182759 +0100">
-    <title>S202627 : E61 TODOS LOS GOLES | TOP 10 de la década de los 2000 - Todos los goles</title>
-    <sub-title>Todos los goles</sub-title>
-    <desc>Los mejores goles dle Barça durante la década de los 2000</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261205182800 +0100" stop="20261205185759 +0100">
-    <title>HIGHLIGHTS | FC Barcelona - Atlético | Liga 2026/2027</title>
-    <desc>HIGHLIGHTS | FC Barcelona - Atlético | Liga 2026/2027</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261205185800 +0100" stop="20261205193244 +0100">
-    <title>S199495 : E10 TODOS LOS GOLES | Temporada 1994-95 - Todos los goles</title>
-    <sub-title>Todos los goles</sub-title>
-    <desc>Todos los goles del Barça en la temporada 1994-95</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261205193245 +0100" stop="20261205200710 +0100">
-    <title>S202627 : E05 HIGHLIGHTS | FC Barcelona - Racing | La Liga 2026-27 - LaLiga</title>
-    <sub-title>LaLiga</sub-title>
-    <desc>Disfruta de los mejores momentos del partido de la liga 2026-27 entre FC Barcelona y Racing de Santander</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261205200711 +0100" stop="20261205205213 +0100">
-    <title>S202526 : E29 TODOS LOS GOLES | Ewa Pajor - Todos los goles</title>
-    <sub-title>Todos los goles</sub-title>
-    <desc>Todos los goles de Ewa Pajor con la camiseta blaugrana</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261205205214 +0100" stop="20261205225213 +0100">
-    <title>FULL MATCH | FC Barcelona - Atlético xe Madrid | Liga 2026/2027</title>
-    <desc>FULL MATCH | FC Barcelona - Atlético xe Madrid | Liga 2026/2027</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261205225214 +0100" stop="20261205232222 +0100">
-    <title>S202526 : E09 TODOS LOS GOLES | Andrés Iniesta - Todos los goles</title>
-    <sub-title>Todos los goles</sub-title>
-    <desc>Todos los goles de Iniesta como jugador del Barça</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261205232223 +0100" stop="20261206001150 +0100">
+  <programme channel="top-barca-es" start="20261205050126 +0100" stop="20261205055053 +0100">
     <title>S202021 : E01 EL ÁLBUM | Andrés Iniesta - El Álbum</title>
     <sub-title>El Álbum</sub-title>
     <desc>Andrés Iniesta recuerda sus años en Barcelona, donde lo ganó todo con el equipo blaugrana</desc>
   </programme>
-  <programme channel="top-barca-es" start="20261206001151 +0100" stop="20261206014604 +0100">
+  <programme channel="top-barca-es" start="20261205055054 +0100" stop="20261205062210 +0100">
+    <title>S202627 : E23 HIGHLIGHTS | FC Barcelona - Atlético de Madrid | La Liga 2026-27 - LaLiga</title>
+    <sub-title>LaLiga</sub-title>
+    <desc>Disfruta del resumen del partido de la Liga 2026-27 entre Barça y Atlético de Madrid</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261205062211 +0100" stop="20261205065209 +0100">
+    <title>S201516 : E24 HIGHLIGHTS | FC Barcelona - Celta de Vigo | La liga 2015-16 - LaLiga</title>
+    <sub-title>LaLiga</sub-title>
+    <desc>Disfruta del resumen del partido de la liga 2015-16 entra Barça y Celta de Vigo</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261205065210 +0100" stop="20261205083840 +0100">
+    <title>S202627 : E23 PARTIDO COMPLETO | FC Barcelona - Atlético de Madrid | La Liga 2026-27 - LaLiga</title>
+    <sub-title>LaLiga</sub-title>
+    <desc>Disfruta del partido de la liga 2026-27 entre Barça y Atlético de Madrid</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261205083841 +0100" stop="20261205101636 +0100">
+    <title>S202526 : E04 TODOS LOS GOLES | Temporada 202526 - Todos los goles</title>
+    <sub-title>Todos los goles</sub-title>
+    <desc>Todos los goles del Barça en la temporada 202526</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261205101637 +0100" stop="20261205120307 +0100">
+    <title>S202627 : E23 PARTIDO COMPLETO | FC Barcelona - Atlético de Madrid | La Liga 2026-27 - LaLiga</title>
+    <sub-title>LaLiga</sub-title>
+    <desc>Disfruta del partido de la liga 2026-27 entre Barça y Atlético de Madrid</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261205120308 +0100" stop="20261205122358 +0100">
+    <title>S202526 : E44 TODOS LOS GOLES | Dani Olmo - Todos los goles</title>
+    <sub-title>Todos los goles</sub-title>
+    <desc>Todos los goles de Dani Olmo como jugador blaugrana</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261205122359 +0100" stop="20261205132041 +0100">
+    <title>S201617 : E02 DOCUMENTAL | Dream Team | El sueño que cambió el futbol - Documental</title>
+    <sub-title>Documental</sub-title>
+    <desc>Descubre la historia del Dream Team de Johan Cruyff</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261205132042 +0100" stop="20261205135159 +0100">
+    <title>S202627 : E23 HIGHLIGHTS | FC Barcelona - Atlético de Madrid | La Liga 2026-27 - LaLiga</title>
+    <sub-title>LaLiga</sub-title>
+    <desc>Disfruta del resumen del partido de la Liga 2026-27 entre Barça y Atlético de Madrid</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261205135200 +0100" stop="20261205141604 +0100">
+    <title>S202526 : E55 TODOS LOS GOLES | Pedri - Todos los goles</title>
+    <sub-title>Todos los goles</sub-title>
+    <desc>Todos los goles de los grandes jugadores de la historia del Barça</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261205141605 +0100" stop="20261205151224 +0100">
+    <title>S202526 : E54 TODOS LOS GOLES | Caroline Graham Hansen - Todos los goles</title>
+    <sub-title>Todos los goles</sub-title>
+    <desc>Todos los goles de Caroline Graham Hansen como jugadora blaugrana</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261205151225 +0100" stop="20261205165854 +0100">
+    <title>S202627 : E23 PARTIDO COMPLETO | FC Barcelona - Atlético de Madrid | La Liga 2026-27 - LaLiga</title>
+    <sub-title>LaLiga</sub-title>
+    <desc>Disfruta del partido de la liga 2026-27 entre Barça y Atlético de Madrid</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261205165855 +0100" stop="20261205180149 +0100">
+    <title>S202627 : E61 TODOS LOS GOLES | TOP 10 de la década de los 2000 - Todos los goles</title>
+    <sub-title>Todos los goles</sub-title>
+    <desc>Los mejores goles dle Barça durante la década de los 2000</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261205180150 +0100" stop="20261205183307 +0100">
+    <title>S202627 : E23 HIGHLIGHTS | FC Barcelona - Atlético de Madrid | La Liga 2026-27 - LaLiga</title>
+    <sub-title>LaLiga</sub-title>
+    <desc>Disfruta del resumen del partido de la Liga 2026-27 entre Barça y Atlético de Madrid</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261205183308 +0100" stop="20261205190752 +0100">
+    <title>S199495 : E10 TODOS LOS GOLES | Temporada 1994-95 - Todos los goles</title>
+    <sub-title>Todos los goles</sub-title>
+    <desc>Todos los goles del Barça en la temporada 1994-95</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261205190753 +0100" stop="20261205194217 +0100">
+    <title>S202627 : E05 HIGHLIGHTS | FC Barcelona - Racing | La Liga 2026-27 - LaLiga</title>
+    <sub-title>LaLiga</sub-title>
+    <desc>Disfruta de los mejores momentos del partido de la liga 2026-27 entre FC Barcelona y Racing de Santander</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261205194218 +0100" stop="20261205202720 +0100">
+    <title>S202526 : E29 TODOS LOS GOLES | Ewa Pajor - Todos los goles</title>
+    <sub-title>Todos los goles</sub-title>
+    <desc>Todos los goles de Ewa Pajor con la camiseta blaugrana</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261205202721 +0100" stop="20261205221351 +0100">
+    <title>S202627 : E23 PARTIDO COMPLETO | FC Barcelona - Atlético de Madrid | La Liga 2026-27 - LaLiga</title>
+    <sub-title>LaLiga</sub-title>
+    <desc>Disfruta del partido de la liga 2026-27 entre Barça y Atlético de Madrid</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261205221352 +0100" stop="20261205224400 +0100">
+    <title>S202526 : E09 TODOS LOS GOLES | Andrés Iniesta - Todos los goles</title>
+    <sub-title>Todos los goles</sub-title>
+    <desc>Todos los goles de Iniesta como jugador del Barça</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261205224401 +0100" stop="20261205233328 +0100">
+    <title>S202021 : E01 EL ÁLBUM | Andrés Iniesta - El Álbum</title>
+    <sub-title>El Álbum</sub-title>
+    <desc>Andrés Iniesta recuerda sus años en Barcelona, donde lo ganó todo con el equipo blaugrana</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261205233329 +0100" stop="20261206010742 +0100">
     <title>S201617 : E90 TODOS LOS GOLES | Season 2016-17 - Todos los goles</title>
     <sub-title>Todos los goles</sub-title>
     <desc>Todos los goles del Barça en la temporada 20161-7</desc>
   </programme>
-  <programme channel="top-barca-es" start="20261206014605 +0100" stop="20261206021234 +0100">
+  <programme channel="top-barca-es" start="20261206010743 +0100" stop="20261206013412 +0100">
     <title>S202627 : E14 HIGHLIGHTS | Deportivo - FC Barcelona | La Liga 2026-27 - LaLiga</title>
     <sub-title>LaLiga</sub-title>
     <desc>Disfruta del partido de la liga 2026-27 entre Deportivo y Barça</desc>
   </programme>
-  <programme channel="top-barca-es" start="20261206021235 +0100" stop="20261206025152 +0100">
+  <programme channel="top-barca-es" start="20261206013413 +0100" stop="20261206021330 +0100">
     <title>S202223 : E01 EL ÁLBUM | Rafa Márquez - El Álbum</title>
     <sub-title>El Álbum</sub-title>
     <desc>Rafa Márquez recuerda con nosotros su etapa en el Barça</desc>
   </programme>
-  <programme channel="top-barca-es" start="20261206025153 +0100" stop="20261206032152 +0100">
-    <title>HIGHLIGHTS | FC Barcelona - Atlético | Liga 2026/2027</title>
-    <desc>HIGHLIGHTS | FC Barcelona - Atlético | Liga 2026/2027</desc>
+  <programme channel="top-barca-es" start="20261206021331 +0100" stop="20261206024448 +0100">
+    <title>S202627 : E23 HIGHLIGHTS | FC Barcelona - Atlético de Madrid | La Liga 2026-27 - LaLiga</title>
+    <sub-title>LaLiga</sub-title>
+    <desc>Disfruta del resumen del partido de la Liga 2026-27 entre Barça y Atlético de Madrid</desc>
   </programme>
-  <programme channel="top-barca-es" start="20261206032153 +0100" stop="20261206045138 +0100">
+  <programme channel="top-barca-es" start="20261206024449 +0100" stop="20261206041433 +0100">
     <title>S202627 : E10 LA MASIA | FC Barcelona Sub-10 - Fundació Vilanova i la Geltru | 2026-27 - La Masia</title>
     <sub-title>La Masia</sub-title>
     <desc>Los mejores partidos de los equipos del futbol base blaugrana</desc>
   </programme>
-  <programme channel="top-barca-es" start="20261206045139 +0100" stop="20261206052425 +0100">
+  <programme channel="top-barca-es" start="20261206041434 +0100" stop="20261206044720 +0100">
     <title>S202627 : E05 TODOS LOS GOLES | Los 48 hat-trick de Leo Messi - Todos los goles</title>
     <sub-title>Todos los goles</sub-title>
     <desc>Todos los hat-trick de Leo Messi como jugador del Barça</desc>
   </programme>
-  <programme channel="top-barca-es" start="20261206052426 +0100" stop="20261206072425 +0100">
-    <title>FULL MATCH | FC Barcelona - Atlético xe Madrid | Liga 2026/2027</title>
-    <desc>FULL MATCH | FC Barcelona - Atlético xe Madrid | Liga 2026/2027</desc>
+  <programme channel="top-barca-es" start="20261206044721 +0100" stop="20261206063351 +0100">
+    <title>S202627 : E23 PARTIDO COMPLETO | FC Barcelona - Atlético de Madrid | La Liga 2026-27 - LaLiga</title>
+    <sub-title>LaLiga</sub-title>
+    <desc>Disfruta del partido de la liga 2026-27 entre Barça y Atlético de Madrid</desc>
   </programme>
-  <programme channel="top-barca-es" start="20261206072426 +0100" stop="20261206080553 +0100">
+  <programme channel="top-barca-es" start="20261206063352 +0100" stop="20261206080553 +0100">
     <title>S202526 : E53 ORÍGENES | Pedri - Orígenes</title>
     <sub-title>Orígenes</sub-title>
     <desc>Descubre los primeros pasos de Pedri en el mundo del futbol antes de llegar al Barça</desc>
@@ -57007,36 +57024,36 @@ Open</desc>
     <title>Myway</title>
     <desc>Cuando un maton de poca monta arruina un negocio de drogas, se encuentra en problemas con algunos jefes de la mafia muy peligrosos, sin mencionar a su propia esposa e hija. Este crudo drama criminal sigue al gangster mientras intenta corregir sus dos desastres.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261205151400 +0100" stop="20261205165913 +0100">
+  <programme channel="dark-matter-es-new" start="20261205151400 +0100" stop="20261205165912 +0100">
     <title>Vampire Circus</title>
     <desc>As the plague sweeps the countryside, a quarantined village is visited by a mysterious traveling circus. Soon, young children begin to disappear, and the locals suspect the circus troupe might be hiding a horrifying secret.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261205165914 +0100" stop="20261205184532 +0100">
+  <programme channel="dark-matter-es-new" start="20261205165913 +0100" stop="20261205184531 +0100">
     <title>Pruebas Concluyentes</title>
     <desc>Durante la renovacion de una casa antigua Shannon Hughes descubre algo sorprendente: los huesos de una adolescente que desaparecio hace quince anos.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261205184533 +0100" stop="20261205202450 +0100">
-    <title>Tombstone Rashomon</title>
-    <desc>The Tombstone story told in the style of the Japanese classic "Rashomon", where we see history from several perspectives including that of Wyatt Earp, Doc Holliday, Kate, Ike Clanton, Colonel Hafford and Johnny Behan.</desc>
-  </programme>
-  <programme channel="dark-matter-es-new" start="20261205202451 +0100" stop="20261205220859 +0100">
+  <programme channel="dark-matter-es-new" start="20261205184532 +0100" stop="20261205202940 +0100">
     <title>S01 : E01 Los misterios de Fixer Upper - Los misterios de Fixer Upper</title>
     <sub-title>Los misterios de Fixer Upper</sub-title>
     <desc>Shannon Hughes y Mark Sullivan investigan la misteriosa muerte de un hombre muy querido en la ciudad al que le gustaba contar historias y buscar tesoros.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261205220900 +0100" stop="20261205234742 +0100">
+  <programme channel="dark-matter-es-new" start="20261205202941 +0100" stop="20261205220823 +0100">
     <title>Blood Honey</title>
     <desc>Tortured by the memory of a childhood trauma, a woman returns after a decade to her family's fly-in hunting lodge to assist her siblings with their dying father, only to find herself stuck in a life threatening nightmare.</desc>
+  </programme>
+  <programme channel="dark-matter-es-new" start="20261205220824 +0100" stop="20261205234742 +0100">
+    <title>Tombstone Rashomon</title>
+    <desc>The Tombstone story told in the style of the Japanese classic "Rashomon", where we see history from several perspectives including that of Wyatt Earp, Doc Holliday, Kate, Ike Clanton, Colonel Hafford and Johnny Behan.</desc>
   </programme>
   <programme channel="dark-matter-es-new" start="20261205234743 +0100" stop="20261206013800 +0100">
     <title>Dirty Shield</title>
     <desc>Detective Ricardo Colletti's personal life is turned upside down when his wife is raped by members of a notorious street gang. When two of the gang members are found dead, Internal Affairs Bureau makes a bold move to catch their suspect.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261206013801 +0100" stop="20261206032801 +0100">
+  <programme channel="dark-matter-es-new" start="20261206013801 +0100" stop="20261206032800 +0100">
     <title>Vixen</title>
     <desc>Una hermosa pero mortífera mujer policía china debe formar equipo con un pícaro y apuesto agente de la Interpol para luchar contra los terroristas que se han apoderado del edificio más alto del mundo.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261206032802 +0100" stop="20261206052615 +0100">
+  <programme channel="dark-matter-es-new" start="20261206032801 +0100" stop="20261206052615 +0100">
     <title>Rosa Leigh</title>
     <desc>Sixty years ago an unimaginable tragedy struck the Ruth Lee Elementary School when a little girl named Rosa Leigh was killed along with her teacher and the school's janitor. Now, four paranormal investigators seek to debunk the claims which surround the abandoned school. However, they inadvertently release the darkness which dwells within the school.</desc>
   </programme>
@@ -57052,67 +57069,67 @@ Open</desc>
     <title>Becoming Evil: Cult of Personality: The Monster Within and Among Us</title>
     <desc>Episode One discusses 'The Monster Within And Among Us', and discusses Jack The Ripper (even though he's not American), since he is pretty much the first recognized serial killer. Since a lack of real footage is obvious, this episode uses footage from an old black and white move, loosely based on Jack The Ripper.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261206100105 +0100" stop="20261206114032 +0100">
+  <programme channel="dark-matter-es-new" start="20261206100105 +0100" stop="20261206114031 +0100">
     <title>Chocolate Strawberry Vanilla</title>
     <desc>Awkward, lonely ice-cream truck driver Warren Thompson has two major problems: an unhealthy obsession with a soap opera actress, and a gang of bullies who like to savagely beat him on a regular basis. As Warren slowly slips out of reality and into a psychotic fantasy world to escape his miserable life, a darker, deadlier Warren emerges to deal with his problems and put an end to his tormentors.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261206114033 +0100" stop="20261206130831 +0100">
+  <programme channel="dark-matter-es-new" start="20261206114032 +0100" stop="20261206130831 +0100">
     <title>Sed de Sangre</title>
     <desc>Un cazador enloquecido secuestra personas y las suelta en su propiedad privada, donde las caza por deporte.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261206130832 +0100" stop="20261206145937 +0100">
+  <programme channel="dark-matter-es-new" start="20261206130832 +0100" stop="20261206145936 +0100">
     <title>El Alambrista: The Fence Jumper</title>
     <desc>El luchador de lucha libre en ciernes El Alambrista Emplumado llega a Estados Unidos. Con el rostro escondido detrás de una máscara adornada con los colores de su tierra natal, Alambrista lucha por defender los derechos de los trabajadores migrantes que han sido olvidados por la sociedad en general. Debe enfrentarse a su principal rival de lucha libre y salvar a un niño secuestrado del pico de un gallo sediento de sangre.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261206145938 +0100" stop="20261206164411 +0100">
+  <programme channel="dark-matter-es-new" start="20261206145937 +0100" stop="20261206164411 +0100">
     <title>Cub</title>
     <desc>A camping trip turns into a carnage for a troop of cub scouts as a killer stalks them with deadly traps.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261206164412 +0100" stop="20261206184847 +0100">
-    <title>La odisea de los pioneros</title>
-    <desc>Año 1755. Las colonias inglesas están siendo devastadas por las atrocidades de la guerra. Poderes europeos opuestos entre sí han estallado sobre el valle de Ohio, destruyendo el hogar de familias. Cuando dos hermanas son secuestradas por nativos, luchan por mantener su fe bajo las circunstancias más difíciles.</desc>
-  </programme>
-  <programme channel="dark-matter-es-new" start="20261206184848 +0100" stop="20261206204910 +0100">
+  <programme channel="dark-matter-es-new" start="20261206164412 +0100" stop="20261206184434 +0100">
     <title>Antrum: The Deadliest Film Ever Made</title>
     <desc>A young boy and girl enter the forest to dig a hole to hell. Said to be a cursed film from the late 1970s, Antrum examines the horrifying power of storytelling.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261206204911 +0100" stop="20261206224836 +0100">
+  <programme channel="dark-matter-es-new" start="20261206184435 +0100" stop="20261206204400 +0100">
     <title>Heidi</title>
     <desc>After investigating inside a neighbors attic, two high school friends, known for making prank videos, are increasingly plagued by a series of disturbing, supernatural events involving a creepy, vintage doll named Heidi - but no one will take their claims seriously, until it is too late.</desc>
+  </programme>
+  <programme channel="dark-matter-es-new" start="20261206204401 +0100" stop="20261206224836 +0100">
+    <title>La odisea de los pioneros</title>
+    <desc>Año 1755. Las colonias inglesas están siendo devastadas por las atrocidades de la guerra. Poderes europeos opuestos entre sí han estallado sobre el valle de Ohio, destruyendo el hogar de familias. Cuando dos hermanas son secuestradas por nativos, luchan por mantener su fe bajo las circunstancias más difíciles.</desc>
   </programme>
   <programme channel="dark-matter-es-new" start="20261206224837 +0100" stop="20261207003402 +0100">
     <title>Un misterio para Aurora Teagarden: El juego del gato y el raton</title>
     <desc>Aurora Teagarden volvera a enfrentarse a la resolucion de un nuevo crimen cuando un misterioso criminal empieza a dejarle enigmaticas pistas.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261207003403 +0100" stop="20261207020928 +0100">
+  <programme channel="dark-matter-es-new" start="20261207003403 +0100" stop="20261207020927 +0100">
     <title>El Vigilante</title>
     <desc>Fernanda, una psicologa consigue su primer trabajo en un instituto psiquiatrico, donde sus trabajadores y pacientes ocultan la verdad, que pronto esta tendra que enfrentar.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261207020929 +0100" stop="20261207022959 +0100">
+  <programme channel="dark-matter-es-new" start="20261207020928 +0100" stop="20261207022959 +0100">
     <title>2 Palomas</title>
     <desc>Un agente inmobiliario amoral y grasiento es presa de una de sus victimas, que se muda silenciosamente a su apartamento y, sin ser visto, comienza una deliciosa y maliciosa campana de venganza. Two Pigeons es una comedia negra con una vena siniestra.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261207023000 +0100" stop="20261207042820 +0100">
+  <programme channel="dark-matter-es-new" start="20261207023000 +0100" stop="20261207042819 +0100">
     <title>The Sadist</title>
     <desc>Three teachers are treated to an afternoon of horror when a maniacal killer interrupts their trip to Dodger Stadium.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261207042821 +0100" stop="20261207061705 +0100">
+  <programme channel="dark-matter-es-new" start="20261207042820 +0100" stop="20261207061705 +0100">
     <title>Spider Baby</title>
     <desc>An inbred family is visited in their rural mansion by greedy distant relatives intent on taking the family home and inheritance.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261207061706 +0100" stop="20261207080219 +0100">
+  <programme channel="dark-matter-es-new" start="20261207061706 +0100" stop="20261207080218 +0100">
     <title>Vampire Circus</title>
     <desc>As the plague sweeps the countryside, a quarantined village is visited by a mysterious traveling circus. Soon, young children begin to disappear, and the locals suspect the circus troupe might be hiding a horrifying secret.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261207080220 +0100" stop="20261207095450 +0100">
+  <programme channel="dark-matter-es-new" start="20261207080219 +0100" stop="20261207095449 +0100">
     <title>Psychomania - (aka The Death Wheelers)</title>
     <desc>A gang of young people call themselves the Living Dead. They terrorize the population from their small town. After an agreement with the devil, if they kill themselves firmly believing in it, they will survive and gain eternal life. Following their leader, they commit suicide one after the other, but things don't necessarily turn out as expected.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261207095451 +0100" stop="20261207114326 +0100">
+  <programme channel="dark-matter-es-new" start="20261207095450 +0100" stop="20261207114325 +0100">
     <title>The Stepfather</title>
     <desc>After murdering his entire family, a man marries a widow with a teenage daughter in another town and prepares to do it all over again.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261207114327 +0100" stop="20261207132808 +0100">
+  <programme channel="dark-matter-es-new" start="20261207114326 +0100" stop="20261207132808 +0100">
     <title>Un misterio para Aurora Teagarden: Ultima escena en vida</title>
     <desc>Robin es acusado de asesinar a una actriz de Hollywood mientras trabajaba en un rodaje. Aurora Teagarden ayudara al escritor a demostrar su inocencia.</desc>
   </programme>
@@ -57120,23 +57137,23 @@ Open</desc>
     <title>Killbillies</title>
     <desc>Deformed, depraved hillbillies capture models and crew of a photo shoot. Will they all die a horrible death or fight off the attackers?</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261207150930 +0100" stop="20261207165845 +0100">
+  <programme channel="dark-matter-es-new" start="20261207150930 +0100" stop="20261207165844 +0100">
     <title>Raw Meat</title>
     <desc>When a government official disappears in the London tunnels, after several reports of missing people in the same location, Scotland Yard start to take the matter seriously,</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261207165846 +0100" stop="20261207183843 +0100">
+  <programme channel="dark-matter-es-new" start="20261207165845 +0100" stop="20261207183842 +0100">
     <title>Qué Pelo Más Guay</title>
     <desc>Un traficante de drogas de poca monta se topa con un baño que lo hace retroceder en el tiempo.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261207183844 +0100" stop="20261207202514 +0100">
+  <programme channel="dark-matter-es-new" start="20261207183843 +0100" stop="20261207202513 +0100">
     <title>De Otros Mundos</title>
     <desc>Una ama de casa deprimida de Brooklyn camina dormida por su vida hasta que es secuestrada por ovnis. Decidida a resolver el misterio de sus experiencias sobrenaturales, se embarca en un viaje que la lleva tanto al romance como a un nuevo sentido de la vida.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261207202515 +0100" stop="20261207225155 +0100">
+  <programme channel="dark-matter-es-new" start="20261207202514 +0100" stop="20261207225155 +0100">
     <title>Los 28 hombres de Panfilov</title>
     <desc>Rusia, noviembre 1941. Las tropas alemanas se acercan a Moscú. En los alrededores de la ciudad un grupo de 28 soldados del Ejército Rojo de la división 316, bajo el mando del general Ivan Panfilov, trata de detener el avance de la 11 División Panzer, compuesta por 54 tanques y numerosas tropas del ejército nazi.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261207225156 +0100" stop="20261208003652 +0100">
+  <programme channel="dark-matter-es-new" start="20261207225156 +0100" stop="20261208003651 +0100">
     <title>Hercules and the Tyrants of Babylon</title>
     <desc>Hercules fights to free the people of Babylon from an evil sorceress.</desc>
   </programme>
