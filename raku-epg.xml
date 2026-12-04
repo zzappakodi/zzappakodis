@@ -1288,395 +1288,7 @@
     <title>Tête à tête</title>
     <desc>An interview with a personality from the world of economics, politics, culture or diplomacy.</desc>
   </programme>
-  <programme channel="france-24-en" start="20261206010001 +0100" stop="20261206011500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206011501 +0100" stop="20261206012100 +0100">
-    <title>The Observers</title>
-    <desc>Photos, videos and personal accounts from our Observers, checked by France 24 journalists.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206012101 +0100" stop="20261206013000 +0100">
-    <title>Focus</title>
-    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206013001 +0100" stop="20261206014500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206014501 +0100" stop="20261206020000 +0100">
-    <title>Arts24</title>
-    <desc>Daily international culture news from the world's art, food and fashion capital, Paris.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206020001 +0100" stop="20261206021000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206021001 +0100" stop="20261206023000 +0100">
-    <title>Paris des Arts</title>
-    <desc>See Paris through the eyes of an artist for a cultural insight into their favourite haunts</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206023001 +0100" stop="20261206024500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206024501 +0100" stop="20261206030000 +0100">
-    <title>Across Africa</title>
-    <desc>Join Georja Calvin-Smith for a round up of the week's cultural and current affairs stories from across the African continent: exclusive reports and analysis.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206030001 +0100" stop="20261206031500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206031501 +0100" stop="20261206033000 +0100">
-    <title>People And Profit</title>
-    <desc>Going beyond the corporate jargon to break down major business stories to see how they affect our lives.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206033001 +0100" stop="20261206034500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206034501 +0100" stop="20261206040000 +0100">
-    <title>The 51 Percent</title>
-    <desc>A programme about the women reshaping our world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206040001 +0100" stop="20261206041500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206041501 +0100" stop="20261206043000 +0100">
-    <title>Reporters</title>
-    <desc>International in-depth reports from the France 24 teams and senior reporters around the world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206043001 +0100" stop="20261206044500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206044501 +0100" stop="20261206050000 +0100">
-    <title>A Week in France</title>
-    <desc>Politics, economy, society - all the essential news from France, as seen by the France 24 teams.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206050001 +0100" stop="20261206051500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206051501 +0100" stop="20261206053000 +0100">
-    <title>Access Asia</title>
-    <desc>A week of political and social events across the Asian continent: exclusive reports, and analysis.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206053001 +0100" stop="20261206054500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206054501 +0100" stop="20261206060000 +0100">
-    <title>Arts24</title>
-    <desc>Daily international culture news from the world's art, food and fashion capital, Paris.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206060001 +0100" stop="20261206061500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206061501 +0100" stop="20261206062100 +0100">
-    <title>Sports</title>
-    <desc>A summary of world sports news of the day, both on and off the pitch.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206062101 +0100" stop="20261206063000 +0100">
-    <title>The Observers</title>
-    <desc>Photos, videos and personal accounts from our Observers, checked by France 24 journalists.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206063001 +0100" stop="20261206064500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206064501 +0100" stop="20261206065100 +0100">
-    <title>French Connections</title>
-    <desc>A quirky, insider's guide to understanding France and the French, from the sublime to the ridiculous.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206065101 +0100" stop="20261206070000 +0100">
-    <title>Fashion</title>
-    <desc>All the best of Parisian catwalks and behind the scenes at the big names in Haute Couture.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206070001 +0100" stop="20261206072000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206072001 +0100" stop="20261206073000 +0100">
-    <title>Sports Sunday</title>
-    <desc>The weekend's major sports results and events.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206073001 +0100" stop="20261206080000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206080001 +0100" stop="20261206083000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206083001 +0100" stop="20261206090000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206090001 +0100" stop="20261206091500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206091501 +0100" stop="20261206093000 +0100">
-    <title>Guest of the day</title>
-    <desc>France 24 and guest explore and analyse a key topic of the day</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206093001 +0100" stop="20261206100000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206100001 +0100" stop="20261206101500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206101501 +0100" stop="20261206102000 +0100">
-    <title>Entre Nous</title>
-    <desc>From social norms, to what is making headlines in France, join us for an in-depth look at society.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206102001 +0100" stop="20261206103000 +0100">
-    <title>Focus</title>
-    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206103001 +0100" stop="20261206104500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206104501 +0100" stop="20261206110000 +0100">
-    <title>Reporters</title>
-    <desc>International in-depth reports from the France 24 teams and senior reporters around the world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206110001 +0100" stop="20261206111500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206111501 +0100" stop="20261206113000 +0100">
-    <title>Talking Europe</title>
-    <desc>Politicians, activists and researchers debate the issues facing the EU and an interview a special guest.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206113001 +0100" stop="20261206114500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206114501 +0100" stop="20261206120000 +0100">
-    <title>Talking Europe</title>
-    <desc>Politicians, activists and researchers debate the issues facing the EU and an interview a special guest.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206120001 +0100" stop="20261206121500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206121501 +0100" stop="20261206123000 +0100">
-    <title>Arts24</title>
-    <desc>Daily international culture news from the world's art, food and fashion capital, Paris.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206123001 +0100" stop="20261206124500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206124501 +0100" stop="20261206125000 +0100">
-    <title>Focus</title>
-    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206125001 +0100" stop="20261206130000 +0100">
-    <title>Sports</title>
-    <desc>A summary of world sports news of the day, both on and off the pitch.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206130001 +0100" stop="20261206131500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206131501 +0100" stop="20261206133000 +0100">
-    <title>Guest of the day</title>
-    <desc>France 24 and guest explore and analyse a key topic of the day</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206133001 +0100" stop="20261206134500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206134501 +0100" stop="20261206140000 +0100">
-    <title>People And Profit</title>
-    <desc>Going beyond the corporate jargon to break down major business stories to see how they affect our lives.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206140001 +0100" stop="20261206141300 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206141301 +0100" stop="20261206143000 +0100">
-    <title>Paris des Arts</title>
-    <desc>See Paris through the eyes of an artist for a cultural insight into their favourite haunts</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206143001 +0100" stop="20261206144500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206144501 +0100" stop="20261206150000 +0100">
-    <title>Tête à tête</title>
-    <desc>An interview with a personality from the world of economics, politics, culture or diplomacy.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206150001 +0100" stop="20261206151000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206151001 +0100" stop="20261206151500 +0100">
-    <title>Tech 24</title>
-    <desc>The latest trends in the world of high-tech and the impact of digital revolutions on everyday life.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206151501 +0100" stop="20261206153000 +0100">
-    <title>Across Africa</title>
-    <desc>Join Georja Calvin-Smith for a round up of the week's cultural and current affairs stories from across the African continent: exclusive reports and analysis.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206153001 +0100" stop="20261206154000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206154001 +0100" stop="20261206155200 +0100">
-    <title>Reporters</title>
-    <desc>International in-depth reports from the France 24 teams and senior reporters around the world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206155201 +0100" stop="20261206160000 +0100">
-    <title>Focus</title>
-    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206160001 +0100" stop="20261206161500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206161501 +0100" stop="20261206162100 +0100">
-    <title>The Observers</title>
-    <desc>Photos, videos and personal accounts from our Observers, checked by France 24 journalists.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206162101 +0100" stop="20261206163000 +0100">
-    <title>Focus</title>
-    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206163001 +0100" stop="20261206164500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206164501 +0100" stop="20261206170000 +0100">
-    <title>Arts24</title>
-    <desc>Daily international culture news from the world's art, food and fashion capital, Paris.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206170001 +0100" stop="20261206171500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206171501 +0100" stop="20261206173000 +0100">
-    <title>Talking Europe</title>
-    <desc>Politicians, activists and researchers debate the issues facing the EU and an interview a special guest.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206173001 +0100" stop="20261206174500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206174501 +0100" stop="20261206180000 +0100">
-    <title>Talking Europe</title>
-    <desc>Politicians, activists and researchers debate the issues facing the EU and an interview a special guest.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206180001 +0100" stop="20261206181500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206181501 +0100" stop="20261206183000 +0100">
-    <title>Spotlight</title>
-    <desc>Guests from around the globe go beyond the headlines on the stories that matter.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206183001 +0100" stop="20261206184500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206184501 +0100" stop="20261206190000 +0100">
-    <title>Global Grid</title>
-    <desc>France 24's International Affairs Editors come on set to give you their take on world events.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206190001 +0100" stop="20261206191500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206191501 +0100" stop="20261206193000 +0100">
-    <title>Tête à tête</title>
-    <desc>An interview with a personality from the world of economics, politics, culture or diplomacy.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206193001 +0100" stop="20261206194500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206194501 +0100" stop="20261206200000 +0100">
-    <title>People And Profit</title>
-    <desc>Going beyond the corporate jargon to break down major business stories to see how they affect our lives.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206200001 +0100" stop="20261206201600 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206201601 +0100" stop="20261206203000 +0100">
-    <title>The 51 Percent</title>
-    <desc>A programme about the women reshaping our world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206203001 +0100" stop="20261206204600 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206204601 +0100" stop="20261206210000 +0100">
-    <title>Access Asia</title>
-    <desc>A week of political and social events across the Asian continent: exclusive reports, and analysis.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206210001 +0100" stop="20261206211500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206211501 +0100" stop="20261206212100 +0100">
-    <title>Global Grid</title>
-    <desc>France 24's International Affairs Editors come on set to give you their take on world events.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206212101 +0100" stop="20261206213000 +0100">
-    <title>Sports Sunday</title>
-    <desc>The weekend's major sports results and events.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206213001 +0100" stop="20261206214500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206214501 +0100" stop="20261206220000 +0100">
-    <title>The Reporter's Week</title>
-    <desc>From the 4 corners of the world, the week's news as seen by France 24 reporters</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206220001 +0100" stop="20261206221000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206221001 +0100" stop="20261206223000 +0100">
-    <title>Revisited</title>
-    <desc>France 24 returns to places which featured in the news to see how local people are rebuilding their lives.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206223001 +0100" stop="20261206224500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206224501 +0100" stop="20261206230000 +0100">
-    <title>A Week in France</title>
-    <desc>Politics, economy, society - all the essential news from France, as seen by the France 24 teams.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206230001 +0100" stop="20261206231600 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206231601 +0100" stop="20261206233000 +0100">
-    <title>Sports Sunday</title>
-    <desc>The weekend's major sports results and events.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206233001 +0100" stop="20261206234600 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261206234601 +0100" stop="20261207000000 +0100">
-    <title>Arts24</title>
-    <desc>Daily international culture news from the world's art, food and fashion capital, Paris.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261207000001 +0100" stop="20261207001500 +0100">
+  <programme channel="france-24-en" start="20261206010001 +0100" stop="20261207001500 +0100">
     <title>News</title>
     <desc>An international news bulletin, presented live from the newsroom.</desc>
   </programme>
@@ -37329,43 +36941,7 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <title>Japan - Day 2</title>
     <desc>Day 2 of the World Skate Tour Japan brings more world-class skateboarding, live on FUEL TV.</desc>
   </programme>
-  <programme channel="fuel-tv-new" start="20261204034001 +0100" stop="20261204041000 +0100">
-    <title>Over A Barrel</title>
-    <desc>Jeff and crew build a 20-foot-tall wine-barrel pipe for Nyjah Huston, Curren Caples and others to shred.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261204041001 +0100" stop="20261204044000 +0100">
-    <title>Tahoe Early Days: Part II</title>
-    <desc>The origins of snowboarding and the conflicts that evolve from taking over the mountain.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261204044001 +0100" stop="20261204051000 +0100">
-    <title>Johan Olofsson</title>
-    <desc>See what possibly makes Johan Olofsson the best snowboarder ever to ride the big mountains.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261204051001 +0100" stop="20261204054000 +0100">
-    <title>Dingo vs. Wild</title>
-    <desc>Danny &amp; The Dingo head to the Grenade Games and stop in Canada for a dog sled race.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261204054001 +0100" stop="20261204061000 +0100">
-    <title>Episode 1</title>
-    <desc>Japan is calling and it's adventure time! First stop: lost in Tokyo, and the magical island of Hokkaido.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261204061001 +0100" stop="20261204064000 +0100">
-    <title>France</title>
-    <desc>Featuring riders from France, Drake McElroy, "90 Seconds" with Matt Buyten, and young gun Jack Simpson.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261204064001 +0100" stop="20261204071000 +0100">
-    <title>Jeremy McGrath</title>
-    <desc>Check out  rider Jeremy McGrath, a demo at a Padre's Game, and Doug Parson's latest creation.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261204071001 +0100" stop="20261204074000 +0100">
-    <title>Episode 1</title>
-    <desc>This episode shows the process within the unique YT Mob World Tour scouting program.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261204074001 +0100" stop="20261204075500 +0100">
-    <title>Get Back Up Again</title>
-    <desc>An all-access pass to the Norco Race Division, with Greg Minnaar, Gracey Hemstreet, Lucas Cruz, Kirk McDowall.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261204075501 +0100" stop="20261204090000 +0100">
+  <programme channel="fuel-tv-new" start="20261204034001 +0100" stop="20261204090000 +0100">
     <title>Trouble: The Lisa Andersen Story</title>
     <desc>The amazing story of 4x world champ Lisa Andersen, one of surfing's few transcendent stars.</desc>
   </programme>
@@ -39848,35 +39424,47 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Todos los goles</sub-title>
     <desc>Los mejores goles dle Barça durante la década de los 2000</desc>
   </programme>
-  <programme channel="top-barca-es" start="20261204201117 +0100" stop="20261204204116 +0100">
-    <title>HIGHLIGHTS | FC Barcelona - Atlético | Liga 2026/2027</title>
-    <desc>HIGHLIGHTS | FC Barcelona - Atlético | Liga 2026/2027</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261204204117 +0100" stop="20261205020310 +0100">
+  <programme channel="top-barca-es" start="20261204201117 +0100" stop="20261204221819 +0100">
     <title>S202627 : E40 PARTIDO COMPLETO | Barça Atlètic - Terrassa | 2a RFEF 2026-27 - Barça Atlètic</title>
     <sub-title>Barça Atlètic</sub-title>
     <desc>Disfruta del partido entre Barça Atlètic y Terrassa</desc>
   </programme>
-  <programme channel="top-barca-es" start="20261205020311 +0100" stop="20261205022940 +0100">
-    <title>S202627 : E14 HIGHLIGHTS | Deportivo - FC Barcelona | La Liga 2026-27 - LaLiga</title>
+  <programme channel="top-barca-es" start="20261204221820 +0100" stop="20261204234159 +0100">
+    <title>S202627 : E40 LA MASIA | FC Barcelona Sub10 B - Gavà | 2026-27 - La Masia</title>
+    <sub-title>La Masia</sub-title>
+    <desc>Los mejores partidos del fin de semana en los equpos de la base</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261204234200 +0100" stop="20261205002702 +0100">
+    <title>S202526 : E29 TODOS LOS GOLES | Ewa Pajor - Todos los goles</title>
+    <sub-title>Todos los goles</sub-title>
+    <desc>Todos los goles de Ewa Pajor con la camiseta blaugrana</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261205002703 +0100" stop="20261205005002 +0100">
+    <title>S202627 : E12 HIGHLIGHTS | FC Barcelona - Athletic Club | Liga F 2026-27 - Liga F</title>
+    <sub-title>Liga F</sub-title>
+    <desc>Disfruta del resumen del partido de la Liga F 2026-27 entre Barça y Athletic Club</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261205005003 +0100" stop="20261205021948 +0100">
+    <title>S202627 : E10 LA MASIA | FC Barcelona Sub-10 - Fundació Vilanova i la Geltru | 2026-27 - La Masia</title>
+    <sub-title>La Masia</sub-title>
+    <desc>Los mejores partidos de los equipos del futbol base blaugrana</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261205021949 +0100" stop="20261205024455 +0100">
+    <title>S200910 : E04 HIGHLIGHTS | FC Barcelona - Atlético de Madrid | La Liga 2009-10 - LaLiga</title>
+    <sub-title>LaLiga</sub-title>
+    <desc>Disfruta del resumen del partido de la liga 2009-10 entre Barça y Atlético de Madrid</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261205024456 +0100" stop="20261205043111 +0100">
+    <title>S202627 : E14 PARTIDO COMPLETO | Deportivo - FC Barcelona | La Oiga 2026-27 - LaLiga</title>
     <sub-title>LaLiga</sub-title>
     <desc>Disfruta del partido de la liga 2026-27 entre Deportivo y Barça</desc>
   </programme>
-  <programme channel="top-barca-es" start="20261205022941 +0100" stop="20261205042940 +0100">
-    <title>FULL MATCH | FC Barcelona - Atlético xe Madrid | Liga 2026/2027</title>
-    <desc>FULL MATCH | FC Barcelona - Atlético xe Madrid | Liga 2026/2027</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261205042941 +0100" stop="20261205050858 +0100">
-    <title>S202223 : E01 EL ÁLBUM | Rafa Márquez - El Álbum</title>
-    <sub-title>El Álbum</sub-title>
-    <desc>Rafa Márquez recuerda con nosotros su etapa en el Barça</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261205050859 +0100" stop="20261205060000 +0100">
+  <programme channel="top-barca-es" start="20261205043112 +0100" stop="20261205051626 +0100">
     <title>S202526 : E16 TODOS LOS GOLES | Lamine Yamal - Todos los goles</title>
     <sub-title>Todos los goles</sub-title>
     <desc>Todos los goles de Lamine como jugador del Barça</desc>
   </programme>
-  <programme channel="top-barca-es" start="20261205060001 +0100" stop="20261205063000 +0100">
+  <programme channel="top-barca-es" start="20261205051627 +0100" stop="20261205063000 +0100">
     <title>S201516 : E24 HIGHLIGHTS | FC Barcelona - Celta de Vigo | La liga 2015-16 - LaLiga</title>
     <sub-title>LaLiga</sub-title>
     <desc>Disfruta del resumen del partido de la liga 2015-16 entra Barça y Celta de Vigo</desc>
@@ -44294,7 +43882,7 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <desc>Mariana se está recuperando y anhela su regreso al país mientras Rosalba trata de impedirle pensar en ello. Carlota renuncia a Cheito y se niega a mudarse, Abigail se impacta pero se niega a aceptar esa renuncia. Silvia quiere conquistar a Cheito.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261204145236 +0100" stop="20261204154242 +0100">
-    <title>Abigail - S05:E004  - Sumpah María Clara</title>
+    <title>Abigail - S05:E004  - Episode 4</title>
     <desc>María Clara toma los votos y le pide perdón a Dios por entregarse a él amando a Carlos Alfredo. Berta le avisa a Carlos Alfredo que Abigail se ha ido a la hacienda con Álvaro y Cheito. María Begoña revela el paradero de Abigail y Álvaro.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261204154243 +0100" stop="20261204163616 +0100">
@@ -44473,7 +44061,7 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <desc>María Clara toma los votos y le pide perdón a Dios por entregarse a él amando a Carlos Alfredo. Berta le avisa a Carlos Alfredo que Abigail se ha ido a la hacienda con Álvaro y Cheito. María Begoña revela el paradero de Abigail y Álvaro.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261205233812 +0100" stop="20261206003016 +0100">
-    <title>Abigail - S05:E005  - Kekeliruan dalam Telegram</title>
+    <title>Abigail - S05:E005  - Episode 5</title>
     <desc>Carlos Alfredo se confunde al leer el telegrama donde Guillermo le dice que llegará pronto para aclarar lo de Mariana. María Begoña convence al Padre Agustín para que interceda para que Cheito acepte a su padre.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261206003017 +0100" stop="20261206012246 +0100">
@@ -44600,11 +44188,11 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <desc>Adriana se escapa de su habitación y al ver el estado en que se encuentra César estalla en llanto.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261206225640 +0100" stop="20261206234844 +0100">
-    <title>Abigail - S05:E005  - Kekeliruan dalam Telegram</title>
+    <title>Abigail - S05:E005  - Episode 5</title>
     <desc>Carlos Alfredo se confunde al leer el telegrama donde Guillermo le dice que llegará pronto para aclarar lo de Mariana. María Begoña convence al Padre Agustín para que interceda para que Cheito acepte a su padre.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261206234845 +0100" stop="20261207003925 +0100">
-    <title>Abigail - S05:E006  - Episode 6</title>
+    <title>Abigail - S05:E006  - توترات التبني</title>
     <desc>María Begoña atrapa cada vez más a Carlos Alfredo, mientras Abigail está tensa por la noticia de la adopción de Cheito. Se descubre la inocencia de Cheito en el robo. Abigail visita a María Clara y ésta le cuenta las fechorías de María Begoña.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261207003926 +0100" stop="20261207013344 +0100">
@@ -44735,7 +44323,7 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <desc>María Begoña atrapa cada vez más a Carlos Alfredo, mientras Abigail está tensa por la noticia de la adopción de Cheito. Se descubre la inocencia de Cheito en el robo. Abigail visita a María Clara y ésta le cuenta las fechorías de María Begoña.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261207234621 +0100" stop="20261208003645 +0100">
-    <title>Abigail - S05:E007  - مواجهة</title>
+    <title>Abigail - S05:E007  - Episode 7</title>
     <desc>Carlos Alfredo reprocha a Abigail el haber permitido que Álvaro adopte a su hijo. Cheito lleno de ira, después de enterarse que intentó matar a Abigail, ataca a María Begoña y trata de ahorcarla. Carlos Alfredo y Abigail se besan, mientras Álvaro los ve.</desc>
   </programme>
   <programme channel="rookie-blue-spa" start="20261203231720 +0100" stop="20261204000540 +0100">
@@ -44763,107 +44351,107 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>Andy se plantea su futuro con Sam tras la sorprendente noticia de que Marlo está embarazada con su bebé (Ep. 512). Pero la idea de una familia perfecta de Andy cambia radicalmente cuando conoce a un descontrolado adolescente que necesita ser protegido de su conservadora familia.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261204032125 +0100" stop="20261204041011 +0100">
+  <programme channel="rookie-blue-spa" start="20261204032125 +0100" stop="20261204041012 +0100">
     <title>S05 : E14 Levantamiento - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Hay un motín en un centro penitenciario para mujeres mientras Andy, Juliet, Nick y Gail están allí para trasladar a varias prisioneras. Los cuatro acaban separados en una cárcel confinada, y Andy y Juliet quedan atrapadas con una mujer desesperada por demostrar su inocencia.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261204041012 +0100" stop="20261204045914 +0100">
+  <programme channel="rookie-blue-spa" start="20261204041013 +0100" stop="20261204045915 +0100">
     <title>S05 : E15 Soltar - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>El hermano desaparecido de Nick llega con nueva información sobre alguien de su trágico pasado y Nick intenta encontrarlo por su cuenta. Pero Juliet no lo pierde de vista y Nick se ve obligado a contarle los secretos de su pasado.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261204045915 +0100" stop="20261204054803 +0100">
+  <programme channel="rookie-blue-spa" start="20261204045916 +0100" stop="20261204054804 +0100">
     <title>S05 : E16 Un verdadero caballero - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Traci no aparece para su primera redada y la División 15 teme que un infame traficante de armas la haya secuestrado. Pero cuando Andy descubre que el violador en serie que no atraparon (Ep. 512) ha vuelto, todos deberán colaborar para encontrar a Traci. Mientras, Traci se enfrenta a su captor e intenta escapar antes de que sea tarde.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261204054804 +0100" stop="20261204063624 +0100">
+  <programme channel="rookie-blue-spa" start="20261204054805 +0100" stop="20261204063625 +0100">
     <title>S05 : E17 Cuadrangular - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La relación de Gail con su hermano Steve Peck es puesta prueba mientras buscan al pistolero que ha disparado desde un coche en un partido de béisbol comunitario. Mientras, Swarek planea una escapada con Andy a la cabaña de Gavin, pero la cosa acaba fatal de todas las maneras posibles menos una.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261204063625 +0100" stop="20261204072527 +0100">
+  <programme channel="rookie-blue-spa" start="20261204063626 +0100" stop="20261204072528 +0100">
     <title>S05 : E18 El mejor - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Andy y Sam se sorprenden al descubrir que Oliver es el principal sospechoso de la investigación de Asuntos Internos sobre la corrupción en la División 15. Y lo que es peor, solo tienen hasta la noche para encontrar a Chris Klem, el vendedor de explosivos desaparecido, y limpiar el nombre de Oliver antes de que cargue con todo.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261204072528 +0100" stop="20261204081430 +0100">
+  <programme channel="rookie-blue-spa" start="20261204072529 +0100" stop="20261204081430 +0100">
     <title>S05 : E19 Prueba de integridad - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Oliver es el principal sospechoso de la bomba en la sala de pruebas de la División 15 y Andy, Dov, Gail y Nick traman un peligroso plan que podría acabar con sus carreras para demostrar que el comisionado Alonso Santana es corrupto. Mientras, Traci sigue a Steve Peck con la esperanza de calmar sus temores sobre su relación con el atentado.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261204081431 +0100" stop="20261204090258 +0100">
+  <programme channel="rookie-blue-spa" start="20261204081431 +0100" stop="20261204090259 +0100">
     <title>S05 : E20 Treinta y dos grados - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Mientras los agentes de la División 15 intentan pasar página tras el escándalo de corrupción, una ola de calor obliga a Jarvis a abrir la división al público para que puedan refrescarse. Andy ayudar a la embarazada Marlo a encontrar a una mujer que ha desaparecido tras una terapia en grupo, pero ni Andy ni Marlo están preparadas cuando la última se pone de parto.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261204090259 +0100" stop="20261204095201 +0100">
+  <programme channel="rookie-blue-spa" start="20261204090300 +0100" stop="20261204095202 +0100">
     <title>S05 : E21 Se separa la banda - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Ahora que ha llegado el bebé de Sam y Marlo (Ep. 520), es evidente que nada podría haber preparado a Andy para este momento. Así que cuando Juliet le ofrece a Andy la oportunidad de participar en una misión encubierta de cuatro meses, esta empieza a pensárselo. Mientras, Jarvis revela la sorprendente noticia de que la División 15 se reestructurará tras el escándalo de corrupción.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261204095202 +0100" stop="20261204104104 +0100">
+  <programme channel="rookie-blue-spa" start="20261204095203 +0100" stop="20261204104105 +0100">
     <title>S05 : E22 74 epifanías - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La reestructuración de la División 15 está al caer y la boda de Andy y Sam llega en el momento justo para celebrar una última fiesta todos juntos. Pero cuando un autoestopista hace desviar a Andy y acaba en una carretera sin salida, con un hombre moribundo y sin modo de pedir ayuda ni de avisar a Sam de que no ha huido, ¿será capaz de salvar la vida al hombre? ¿Llegará a tiempo a su boda?</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261204104105 +0100" stop="20261204112854 +0100">
+  <programme channel="rookie-blue-spa" start="20261204104106 +0100" stop="20261204112855 +0100">
     <title>S01 : E01 Pintura fresca - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>El triunfo se convierte en humillación. Una operación de alto riesgo se tuerce cuando la agente novata Andy McNally pilla a uno de los suyos frustrando una operación encubierta.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261204112855 +0100" stop="20261204121738 +0100">
+  <programme channel="rookie-blue-spa" start="20261204112856 +0100" stop="20261204121739 +0100">
     <title>S01 : E02 Mercurio en retroceso - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Mientras los demás novatos persiguen a un preso fugado, Swarek le cuenta a Andy sus hazañas encubiertas del pasado. Juntos persiguen a un informante desaparecido en peligro y saltan chispas.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261204121739 +0100" stop="20261204130537 +0100">
+  <programme channel="rookie-blue-spa" start="20261204121740 +0100" stop="20261204130537 +0100">
     <title>S01 : E03 Noche de pelea - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Andy debe saltarse el protocolo para ganarse la confianza de una víctima de abusos a la que el sistema ha defraudado. Mientras, los demás novatos se pelean en "La Noche de Combate".</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261204130538 +0100" stop="20261204135350 +0100">
+  <programme channel="rookie-blue-spa" start="20261204130538 +0100" stop="20261204135351 +0100">
     <title>S01 : E04 Señales cruzadas - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Andy se infiltra como prostituta. La tensión se dispara cuando Dov pone en peligro la vida de una informante y Andy tiene que infiltrarse en un arriesgado negocio de armas para salvarla.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261204135351 +0100" stop="20261204144122 +0100">
+  <programme channel="rookie-blue-spa" start="20261204135352 +0100" stop="20261204144122 +0100">
     <title>S01 : E05 A plena luz del día - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Un allanamiento de morada en un barrio de lujo moviliza a todos los novatos, pero una vez despejado el lugar, es Andy quien se queda sola y se enfrenta a un ladrón muy volátil.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261204144123 +0100" stop="20261204152930 +0100">
+  <programme channel="rookie-blue-spa" start="20261204144123 +0100" stop="20261204152931 +0100">
     <title>S01 : E06 A prueba de balas - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Un accidente de tráfico fatal revela una verdad impactante, y el romance de Andy y el inspector Luke Callaghan se complica cuando discrepan sobre el manejo de un testigo de asesinato.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261204152931 +0100" stop="20261204161834 +0100">
+  <programme channel="rookie-blue-spa" start="20261204152932 +0100" stop="20261204161834 +0100">
     <title>S01 : E07 Con los nervios de punta - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Una ola de calor causa estragos en la ciudad, que se multiplican ante el temor de un violador en serie que anda suelto. Mientras, un apagón obliga a Andy a enfrentarse a un cruel agresor.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261204161835 +0100" stop="20261204170636 +0100">
+  <programme channel="rookie-blue-spa" start="20261204161835 +0100" stop="20261204170637 +0100">
     <title>S01 : E08 Cuadro de honor - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Andy y Chris investigan una paliza en un club. Cuando las pistas apuntan a un policía, deben tomar una decisión que pondrá a prueba su lealtad al cuerpo y puede hacer peligrar sus carreras.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261204170637 +0100" stop="20261204175528 +0100">
+  <programme channel="rookie-blue-spa" start="20261204170638 +0100" stop="20261204175529 +0100">
     <title>S01 : E09 La novia del año - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Chris y Gail ven un coche cuya matrícula coincide con una alerta ámbar de una niña de 9 años. Mientras buscan al conductor, el interrogatorio a los padres revela pruebas inquietantes.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261204175529 +0100" stop="20261204184308 +0100">
+  <programme channel="rookie-blue-spa" start="20261204175530 +0100" stop="20261204184309 +0100">
     <title>S01 : E10 Big Nickel - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La tensión entre Andy y Swarek es máxima, pero deben dejar a un lado sus sentimientos cuando el transporte de un preso fallido los obliga a buscar al fugitivo.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261204184309 +0100" stop="20261204193117 +0100">
+  <programme channel="rookie-blue-spa" start="20261204184310 +0100" stop="20261204193118 +0100">
     <title>S01 : E11 Para servir o proteger - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>El padre de Andy, Tommy, expolicía, confiesa que pudo haber cometido un delito estando ebrio. Andy profundiza en el caso y se enfrenta a la posibilidad de enviar a su padre a la cárcel.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261204193118 +0100" stop="20261204202016 +0100">
+  <programme channel="rookie-blue-spa" start="20261204193119 +0100" stop="20261204202016 +0100">
     <title>S01 : E12 El Día del Juicio Final - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Son las evaluaciones de rendimiento, o Día del Juicio Final. ¿Entregará Andy su placa antes de que el sargento Frank dé su opinión? El asesinato de una desconocida conmociona a Andy.</desc>
@@ -44873,17 +44461,17 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>Cuando una detención de Andy y Chris pone en peligro una operación antidroga, Andy intenta salvarla yendo de incógnito con Swarek, pero un cambio de planes pone la vida de ambos en peligro.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261204210920 +0100" stop="20261204215709 +0100">
+  <programme channel="rookie-blue-spa" start="20261204210920 +0100" stop="20261204215710 +0100">
     <title>S02 : E01 Mariposas - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Una universitaria muere en un tiroteo, y una bala acaba en el chaleco de Andy. Esta intenta demostrar que el tiroteo no fue al azar, lo que la enfrenta al nuevo inspector de la 15.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261204215710 +0100" stop="20261204224457 +0100">
+  <programme channel="rookie-blue-spa" start="20261204215711 +0100" stop="20261204224458 +0100">
     <title>S02 : E02 Lo que podría haber sido - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Todo el mundo vive su “pudo haber sido”. Andy y Gail van de incógnito como camareras para limpiar un club infestado de drogas, pero su compañera resulta ser la novia de un criminal.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261204224458 +0100" stop="20261204233358 +0100">
+  <programme channel="rookie-blue-spa" start="20261204224459 +0100" stop="20261204233358 +0100">
     <title>S02 : E03 Mala luna creciente - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La luna llena se cierne sobre la ciudad. Al investigar el robo de tres cabezas cortadas de un laboratorio, Andy y Swarek siguen la pista de un hombre que ha dejado de tomar su medicación.</desc>
@@ -44898,32 +44486,32 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>Utilizando un concesionario de coches local, la 15.ª División lleva a cabo una operación encubierta para detener a sospechosos con órdenes de detención pendientes.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261205010920 +0100" stop="20261205015740 +0100">
+  <programme channel="rookie-blue-spa" start="20261205010920 +0100" stop="20261205015741 +0100">
     <title>S02 : E06 A simple vista - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Cuando un informante de la policía aparece asesinado, la 15 pone sus miras en la búsqueda de un eslabón débil en la banda tristemente famosa y brutal de East Jameson.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261205015741 +0100" stop="20261205024453 +0100">
+  <programme channel="rookie-blue-spa" start="20261205015742 +0100" stop="20261205024454 +0100">
     <title>S02 : E07 El que se escapó - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Cuando una mujer es brutalmente atacada de la misma manera que la fallecida policía novata Zoe Martinelli, el inspector Luke Callaghan está convencido de que se trata del mismo sospechoso.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261205024454 +0100" stop="20261205033353 +0100">
+  <programme channel="rookie-blue-spa" start="20261205024455 +0100" stop="20261205033354 +0100">
     <title>S02 : E08 Monstruo - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Cuando un hombre aparentemente borracho se desploma en el granero, ponen a la 15.º División en cuarentena.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261205033354 +0100" stop="20261205042014 +0100">
+  <programme channel="rookie-blue-spa" start="20261205033355 +0100" stop="20261205042015 +0100">
     <title>S02 : E09 Hermandad - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Dov y Gail trabajan juntos bajo la experta tutela de Swarek en una operación de vigilancia para impedir que una banda asiática mate a un soplón.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261205042015 +0100" stop="20261205050912 +0100">
+  <programme channel="rookie-blue-spa" start="20261205042016 +0100" stop="20261205050913 +0100">
     <title>S02 : E10 Los mejores planes - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La caza de un ladrón armado los lleva al escenario de un accidente de coche. Mientras Andy se ocupa de una mujer inmovilizada en su coche, los demás agentes deben rastrear al fugitivo.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261205050913 +0100" stop="20261205055807 +0100">
+  <programme channel="rookie-blue-spa" start="20261205050914 +0100" stop="20261205055807 +0100">
     <title>S02 : E11 Un poco de fe - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Cuando envían a Traci y Andy a un ejercicio de entrenamiento encubierto, tropiezan con una joven que está a punto de morir de sobredosis.</desc>
@@ -44943,22 +44531,22 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>Una joven desaparece del lugar donde se ha producido un accidente de tráfico, y Andy McNally la relaciona con un caso sin resolver. Andy y el resto de la 15.ª División intentan encontrarla.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261205082337 +0100" stop="20261205091228 +0100">
+  <programme channel="rookie-blue-spa" start="20261205082337 +0100" stop="20261205091229 +0100">
     <title>S03 : E02 Pueden retirarse - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Andy y Swarek siguen el rastro de un adolescente tras robar y agredir a un delincuente que resulta ser el padre de su novia. Andy y Swarek deben encontrar a la pareja antes de que sea tarde.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261205091229 +0100" stop="20261205100129 +0100">
+  <programme channel="rookie-blue-spa" start="20261205091230 +0100" stop="20261205100130 +0100">
     <title>S03 : E03 Buen tiro - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Dov se topa con un atraco en una tienda y dispara a un joven negro. Todo se complica en la 15 cuando la noticia llega a una comunidad muy unida. Dov debe enfrentarse a las consecuencias.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261205100130 +0100" stop="20261205104943 +0100">
+  <programme channel="rookie-blue-spa" start="20261205100131 +0100" stop="20261205104944 +0100">
     <title>S03 : E04 Noche de chicas - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Un coche choca contra otro, matando al conductor. Jerry descubre que este ya estaba muerto. Traci y Andy descubren que la novia oculta algo y deben encontrar al asesino lo antes posible.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261205104944 +0100" stop="20261205113847 +0100">
+  <programme channel="rookie-blue-spa" start="20261205104945 +0100" stop="20261205113847 +0100">
     <title>S03 : E05 Casas desordenadas - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Tras una llamada por problemas domésticos, la vida de Andy cambia: la trabajadora social es su madre. Andy debe trabajar con ella, y Swarek, Nick, Chris y Gail buscan a la madre del caso.</desc>
@@ -44973,32 +44561,32 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>Un vidente, o un estafador, entra en la 15 para ayudar a encontrar al testigo de un caso de crimen organizado, y los agentes se enfrentan a verdades sobre sí mismos y sobre sus compañeros.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261205131639 +0100" stop="20261205140526 +0100">
+  <programme channel="rookie-blue-spa" start="20261205131639 +0100" stop="20261205140527 +0100">
     <title>S03 : E08 El papel de la novia - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Investigan la desaparición de estudiantes convertidas en acompañantes. Gail encaja con la descripción y la envían de incógnito. Pero Dov y Chris descubren el cadáver de una desaparecida.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261205140527 +0100" stop="20261205145425 +0100">
+  <programme channel="rookie-blue-spa" start="20261205140528 +0100" stop="20261205145425 +0100">
     <title>S03 : E09 Fuera de plazo - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Una pista prometedora lleva a la 15 hasta el cuerpo de la mujer desaparecida y el caso da un giro peligroso: parece obra de un asesino en libertad y que podría tener a Gail en el punto de mira.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261205145426 +0100" stop="20261205154327 +0100">
+  <programme channel="rookie-blue-spa" start="20261205145426 +0100" stop="20261205154328 +0100">
     <title>S03 : E10 Triste consuelo - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La 15 sigue conmocionada por la muerte de uno de los suyos. Tras robarles información confidencial, intentan resolver varios casos y buscar a un informante posiblemente descubierto.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261205154328 +0100" stop="20261205163125 +0100">
+  <programme channel="rookie-blue-spa" start="20261205154329 +0100" stop="20261205163126 +0100">
     <title>S03 : E11 Las reglas - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La 15 vuelve a sus orígenes. Una amenaza de muerte a un sacerdote lleva a Andy y Nick a un capo de la droga, y se dan cuenta de que están en una zona de guerra con una relación sorprendente.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261205163126 +0100" stop="20261205172027 +0100">
+  <programme channel="rookie-blue-spa" start="20261205163127 +0100" stop="20261205172028 +0100">
     <title>S03 : E12 Cada uno de nosotros - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La 15 vuelve a sus orígenes. Una amenaza de muerte a un sacerdote lleva a Andy y Nick a un capo de la droga, y se dan cuenta de que están en una zona de guerra con una relación sorprendente.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261205172028 +0100" stop="20261205180930 +0100">
+  <programme channel="rookie-blue-spa" start="20261205172029 +0100" stop="20261205180930 +0100">
     <title>S03 : E13 Yo, nunca - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La 15 busca a un secuestrador de niños, pero descubren que se ha llevado a otra víctima. El instinto de Andy se confirma al localizarlos y descubre a Sam Swarek en un mortal enfrentamiento.</desc>
@@ -45023,32 +44611,32 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>Andy ansía descansar. Pero una comprobación conduce al descubrimiento de un adolescente en un maletero y deben convencerlo de que ningún dolor es eterno para evitar que cometa un error.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261205212412 +0100" stop="20261205221311 +0100">
+  <programme channel="rookie-blue-spa" start="20261205212412 +0100" stop="20261205221312 +0100">
     <title>S04 : E05 Píldora de veneno - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Tras un arresto por drogas, Andy y Marlo están en cuarentena. Mientras, la 15 División entra en emergencia para sacar las drogas contaminadas antes de que un brote mortal se extienda.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261205221312 +0100" stop="20261205230133 +0100">
+  <programme channel="rookie-blue-spa" start="20261205221313 +0100" stop="20261205230134 +0100">
     <title>S04 : E06 Esqueletos - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Al denunciarse la desaparición de una joven, pronto descubren una posible conexión con uno de los casos más angustiosos. Contrarreloj, Gail debe afrontar sus temores para encontrarla.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261205230134 +0100" stop="20261205235034 +0100">
+  <programme channel="rookie-blue-spa" start="20261205230135 +0100" stop="20261205235034 +0100">
     <title>S04 : E07 Martes 13 - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Cuando unos huesos encontrados abren un caso de personas desaparecidas, Swarek se reúne con su antiguo mentor para resolver el caso. Swarek se fija en él y debe decidir si seguir sus pasos.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261205235035 +0100" stop="20261206003914 +0100">
+  <programme channel="rookie-blue-spa" start="20261205235035 +0100" stop="20261206003915 +0100">
     <title>S04 : E08 Para bien, para mal - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Todos, especialmente Andy, quieren un turno fácil para ir a la boda de Frank y Noelle. Pero las cosas se complican cuando secuestran un autobús con personas mayores y la novia desaparece.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261206003915 +0100" stop="20261206012810 +0100">
+  <programme channel="rookie-blue-spa" start="20261206003916 +0100" stop="20261206012811 +0100">
     <title>S04 : E09 Lo que perdí - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La visita de Chris cambia cuando secuestran a su hijo al cuidado de Andy y Nick. Todos se unen para encontrarlo. Pero su vuelta no libra a Chris de una revelación impactante.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261206012811 +0100" stop="20261206021711 +0100">
+  <programme channel="rookie-blue-spa" start="20261206012812 +0100" stop="20261206021711 +0100">
     <title>S04 : E10 Estás aquí - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Una redada es el primer caso de homicidio de Traci y les obliga a trabajar horas extras. Swarek, Oliver, Chris y Dov van a la cabaña de Oliver para confesarse, reparar generadores y unirse.</desc>
@@ -45058,12 +44646,12 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>Cuando se encuentran a un sospechoso pedófilo medio muerto, Andy descubre que Marlo lo ha investigado durante días. Andy y Swarek deben luchar para cubrir a Marlo y encontrar al agresor.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261206030612 +0100" stop="20261206035453 +0100">
+  <programme channel="rookie-blue-spa" start="20261206030612 +0100" stop="20261206035454 +0100">
     <title>S04 : E12 Bajo fuego - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Después de que disparen a Andy y Chloe, los agentes ven que son el objetivo de alguien con rencor. Deben continuar sirviendo y protegiendo mientras están en la línea de fuego.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261206035454 +0100" stop="20261206044353 +0100">
+  <programme channel="rookie-blue-spa" start="20261206035455 +0100" stop="20261206044353 +0100">
     <title>S04 : E13 Mira las estrellas - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Tras un ataque contra los agentes de la 15 División, Andy, Swarek y sus compañeros tienen que reunir la verdad sobre un crimen pasado para encontrar a Oliver Shaw y salvar su vida.</desc>
@@ -45073,37 +44661,37 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>Tras los sucesos traumáticos de la noche (Ep. 413), Andy y Dov intentan tranquilizarse en un restaurante abierto las 24 horas, pero un asalto imprevisto los pilla por sorpresa y fuera de servicio. Mientras, los cansados agentes de la División 15 intentan contener los daños colaterales bajo la vigilancia de un nuevo y duro inspector.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261206053257 +0100" stop="20261206062159 +0100">
+  <programme channel="rookie-blue-spa" start="20261206053257 +0100" stop="20261206062200 +0100">
     <title>S05 : E02 Por su cuenta - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Es un día de sorpresas: Oliver es ascendido a sargento en funciones y Andy debe entrenar a Duncan Moore, el nuevo recluta de la División 15. Pero cuando Andy y Duncan responden a un homicidio en una tienda de empeños, queda claro que el novato va a ser todo un desafío para Andy.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261206062200 +0100" stop="20261206071006 +0100">
+  <programme channel="rookie-blue-spa" start="20261206062201 +0100" stop="20261206071007 +0100">
     <title>S05 : E03 Los rompecorazones ganan dinero - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Se acerca la noche benéfica y el inspector Jarvis envía a los agentes de la División 15 a incautar cualquier cosa obtenida con dinero ilegal. Pero cuando Andy y Nick van a una casa de apuestas ilegal y consiguen una confesión un tanto turbia, Andy pide ayuda a Sam para descubrir quién miente, por qué miente, y dónde está escondido el dinero antes de que nadie salga herido.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261206071007 +0100" stop="20261206075849 +0100">
+  <programme channel="rookie-blue-spa" start="20261206071008 +0100" stop="20261206075849 +0100">
     <title>S05 : E04 Buscado - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Descubren a un jefe mafioso ejecutado tras un tiroteo en un edificio de apartamentos y la División 15 tiene que encontrar al asesino antes de que estalle una guerra de bandas. Mientras el asesino intenta encontrar al único testigo que puede relacionarlo con el crimen, Andy y su novato, Duncan, se enfrentan a una heroica prueba a vida o muerte.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261206075850 +0100" stop="20261206084729 +0100">
+  <programme channel="rookie-blue-spa" start="20261206075850 +0100" stop="20261206084730 +0100">
     <title>S05 : E05 De encubierto - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La División 15 se infiltra en un club que podría ser la tapadera de una tienda de armas, pero el comportamiento errático de Chris y su preocupación por un traficante en concreto provocan las sospechas de Dov. Andy descubre que Duncan ha presentado acusaciones graves contra ella, pero decide ayudar a Sam en un caso de personas desaparecidas con un giro un tanto tenebroso.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261206084730 +0100" stop="20261206093632 +0100">
+  <programme channel="rookie-blue-spa" start="20261206084731 +0100" stop="20261206093633 +0100">
     <title>S05 : E06 Dos verdades y una mentira - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Los agentes de la División 15 intentan encontrar al asesino de Brian Gowdy y Andy Sam viajan hasta la penitenciaria de Millburn para entrevistar a varios reclusos. Todos tienen relación con el sospechoso principal, pero uno resulta ser Jay Swarek, el escurridizo padre de Sam.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261206093633 +0100" stop="20261206102536 +0100">
+  <programme channel="rookie-blue-spa" start="20261206093634 +0100" stop="20261206102537 +0100">
     <title>S05 : E07 Trato con el diablo - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Es un día caótico en comisaría y Oliver tiene que preparar a Andy para defenderse en la vista de la expulsión de Duncan, que es en dos horas. Pero cuando Duncan presenta unas pruebas que culpan directamente a Andy, Oliver deberá decidir si está dispuesto a comprometer su integridad profesional, y su amistad con Andy, para salvarla.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261206102537 +0100" stop="20261206111440 +0100">
+  <programme channel="rookie-blue-spa" start="20261206102538 +0100" stop="20261206111440 +0100">
     <title>S05 : E08 Estrategia de salida - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La adicción de Chris se hace evidente cuando una inocente llamada en una casa obliga a Dov y Chris a investigar un sospechoso allanamiento. El hijo adolescente de las víctimas entra en una depresión a medida que los secretos familiares revelan los problemas de la familia, pero son Chris y Dov los que acaban luchando por sus vidas.</desc>
@@ -45128,22 +44716,22 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>Un mes después de la explosión en la sala de pruebas (Ep. 511), Andy y Sam regresan al trabajo después de unas muy necesarias vacaciones. Pero cuando un intruso ataca a Andy en casa de Traci, la Unidad de Delitos Sexuales se hace cargo del caso a su manera, y la División 15 deberá decidir si toman cartas en el asunto.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261206142958 +0100" stop="20261206151844 +0100">
+  <programme channel="rookie-blue-spa" start="20261206142958 +0100" stop="20261206151845 +0100">
     <title>S05 : E13 Familia perfecta - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Andy se plantea su futuro con Sam tras la sorprendente noticia de que Marlo está embarazada con su bebé (Ep. 512). Pero la idea de una familia perfecta de Andy cambia radicalmente cuando conoce a un descontrolado adolescente que necesita ser protegido de su conservadora familia.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261206151845 +0100" stop="20261206160732 +0100">
+  <programme channel="rookie-blue-spa" start="20261206151846 +0100" stop="20261206160733 +0100">
     <title>S05 : E14 Levantamiento - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Hay un motín en un centro penitenciario para mujeres mientras Andy, Juliet, Nick y Gail están allí para trasladar a varias prisioneras. Los cuatro acaban separados en una cárcel confinada, y Andy y Juliet quedan atrapadas con una mujer desesperada por demostrar su inocencia.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261206160733 +0100" stop="20261206165635 +0100">
+  <programme channel="rookie-blue-spa" start="20261206160734 +0100" stop="20261206165636 +0100">
     <title>S05 : E15 Soltar - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>El hermano desaparecido de Nick llega con nueva información sobre alguien de su trágico pasado y Nick intenta encontrarlo por su cuenta. Pero Juliet no lo pierde de vista y Nick se ve obligado a contarle los secretos de su pasado.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261206165636 +0100" stop="20261206174524 +0100">
+  <programme channel="rookie-blue-spa" start="20261206165637 +0100" stop="20261206174524 +0100">
     <title>S05 : E16 Un verdadero caballero - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Traci no aparece para su primera redada y la División 15 teme que un infame traficante de armas la haya secuestrado. Pero cuando Andy descubre que el violador en serie que no atraparon (Ep. 512) ha vuelto, todos deberán colaborar para encontrar a Traci. Mientras, Traci se enfrenta a su captor e intenta escapar antes de que sea tarde.</desc>
@@ -45163,77 +44751,77 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>Oliver es el principal sospechoso de la bomba en la sala de pruebas de la División 15 y Andy, Dov, Gail y Nick traman un peligroso plan que podría acabar con sus carreras para demostrar que el comisionado Alonso Santana es corrupto. Mientras, Traci sigue a Steve Peck con la esperanza de calmar sus temores sobre su relación con el atentado.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261206201152 +0100" stop="20261206210019 +0100">
+  <programme channel="rookie-blue-spa" start="20261206201152 +0100" stop="20261206210020 +0100">
     <title>S05 : E20 Treinta y dos grados - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Mientras los agentes de la División 15 intentan pasar página tras el escándalo de corrupción, una ola de calor obliga a Jarvis a abrir la división al público para que puedan refrescarse. Andy ayudar a la embarazada Marlo a encontrar a una mujer que ha desaparecido tras una terapia en grupo, pero ni Andy ni Marlo están preparadas cuando la última se pone de parto.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261206210020 +0100" stop="20261206214922 +0100">
+  <programme channel="rookie-blue-spa" start="20261206210021 +0100" stop="20261206214923 +0100">
     <title>S05 : E21 Se separa la banda - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Ahora que ha llegado el bebé de Sam y Marlo (Ep. 520), es evidente que nada podría haber preparado a Andy para este momento. Así que cuando Juliet le ofrece a Andy la oportunidad de participar en una misión encubierta de cuatro meses, esta empieza a pensárselo. Mientras, Jarvis revela la sorprendente noticia de que la División 15 se reestructurará tras el escándalo de corrupción.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261206214923 +0100" stop="20261206223825 +0100">
+  <programme channel="rookie-blue-spa" start="20261206214924 +0100" stop="20261206223826 +0100">
     <title>S05 : E22 74 epifanías - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La reestructuración de la División 15 está al caer y la boda de Andy y Sam llega en el momento justo para celebrar una última fiesta todos juntos. Pero cuando un autoestopista hace desviar a Andy y acaba en una carretera sin salida, con un hombre moribundo y sin modo de pedir ayuda ni de avisar a Sam de que no ha huido, ¿será capaz de salvar la vida al hombre? ¿Llegará a tiempo a su boda?</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261206223826 +0100" stop="20261206232615 +0100">
+  <programme channel="rookie-blue-spa" start="20261206223827 +0100" stop="20261206232616 +0100">
     <title>S01 : E01 Pintura fresca - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>El triunfo se convierte en humillación. Una operación de alto riesgo se tuerce cuando la agente novata Andy McNally pilla a uno de los suyos frustrando una operación encubierta.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261206232616 +0100" stop="20261207001459 +0100">
+  <programme channel="rookie-blue-spa" start="20261206232617 +0100" stop="20261207001500 +0100">
     <title>S01 : E02 Mercurio en retroceso - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Mientras los demás novatos persiguen a un preso fugado, Swarek le cuenta a Andy sus hazañas encubiertas del pasado. Juntos persiguen a un informante desaparecido en peligro y saltan chispas.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261207001500 +0100" stop="20261207010257 +0100">
+  <programme channel="rookie-blue-spa" start="20261207001501 +0100" stop="20261207010258 +0100">
     <title>S01 : E03 Noche de pelea - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Andy debe saltarse el protocolo para ganarse la confianza de una víctima de abusos a la que el sistema ha defraudado. Mientras, los demás novatos se pelean en "La Noche de Combate".</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261207010258 +0100" stop="20261207015111 +0100">
+  <programme channel="rookie-blue-spa" start="20261207010259 +0100" stop="20261207015111 +0100">
     <title>S01 : E04 Señales cruzadas - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Andy se infiltra como prostituta. La tensión se dispara cuando Dov pone en peligro la vida de una informante y Andy tiene que infiltrarse en un arriesgado negocio de armas para salvarla.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261207015112 +0100" stop="20261207023842 +0100">
+  <programme channel="rookie-blue-spa" start="20261207015112 +0100" stop="20261207023843 +0100">
     <title>S01 : E05 A plena luz del día - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Un allanamiento de morada en un barrio de lujo moviliza a todos los novatos, pero una vez despejado el lugar, es Andy quien se queda sola y se enfrenta a un ladrón muy volátil.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261207023843 +0100" stop="20261207032651 +0100">
+  <programme channel="rookie-blue-spa" start="20261207023844 +0100" stop="20261207032652 +0100">
     <title>S01 : E06 A prueba de balas - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Un accidente de tráfico fatal revela una verdad impactante, y el romance de Andy y el inspector Luke Callaghan se complica cuando discrepan sobre el manejo de un testigo de asesinato.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261207032652 +0100" stop="20261207041555 +0100">
+  <programme channel="rookie-blue-spa" start="20261207032653 +0100" stop="20261207041555 +0100">
     <title>S01 : E07 Con los nervios de punta - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Una ola de calor causa estragos en la ciudad, que se multiplican ante el temor de un violador en serie que anda suelto. Mientras, un apagón obliga a Andy a enfrentarse a un cruel agresor.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261207041556 +0100" stop="20261207050357 +0100">
+  <programme channel="rookie-blue-spa" start="20261207041556 +0100" stop="20261207050358 +0100">
     <title>S01 : E08 Cuadro de honor - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Andy y Chris investigan una paliza en un club. Cuando las pistas apuntan a un policía, deben tomar una decisión que pondrá a prueba su lealtad al cuerpo y puede hacer peligrar sus carreras.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261207050358 +0100" stop="20261207055249 +0100">
+  <programme channel="rookie-blue-spa" start="20261207050359 +0100" stop="20261207055250 +0100">
     <title>S01 : E09 La novia del año - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Chris y Gail ven un coche cuya matrícula coincide con una alerta ámbar de una niña de 9 años. Mientras buscan al conductor, el interrogatorio a los padres revela pruebas inquietantes.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261207055250 +0100" stop="20261207064029 +0100">
+  <programme channel="rookie-blue-spa" start="20261207055251 +0100" stop="20261207064030 +0100">
     <title>S01 : E10 Big Nickel - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La tensión entre Andy y Swarek es máxima, pero deben dejar a un lado sus sentimientos cuando el transporte de un preso fallido los obliga a buscar al fugitivo.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261207064030 +0100" stop="20261207072838 +0100">
+  <programme channel="rookie-blue-spa" start="20261207064031 +0100" stop="20261207072839 +0100">
     <title>S01 : E11 Para servir o proteger - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>El padre de Andy, Tommy, expolicía, confiesa que pudo haber cometido un delito estando ebrio. Andy profundiza en el caso y se enfrenta a la posibilidad de enviar a su padre a la cárcel.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261207072839 +0100" stop="20261207081737 +0100">
+  <programme channel="rookie-blue-spa" start="20261207072840 +0100" stop="20261207081737 +0100">
     <title>S01 : E12 El Día del Juicio Final - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Son las evaluaciones de rendimiento, o Día del Juicio Final. ¿Entregará Andy su placa antes de que el sargento Frank dé su opinión? El asesinato de una desconocida conmociona a Andy.</desc>
@@ -45253,12 +44841,12 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>Todo el mundo vive su “pudo haber sido”. Andy y Gail van de incógnito como camareras para limpiar un club infestado de drogas, pero su compañera resulta ser la novia de un criminal.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261207104219 +0100" stop="20261207113118 +0100">
+  <programme channel="rookie-blue-spa" start="20261207104219 +0100" stop="20261207113119 +0100">
     <title>S02 : E03 Mala luna creciente - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La luna llena se cierne sobre la ciudad. Al investigar el robo de tres cabezas cortadas de un laboratorio, Andy y Swarek siguen la pista de un hombre que ha dejado de tomar su medicación.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261207113119 +0100" stop="20261207121820 +0100">
+  <programme channel="rookie-blue-spa" start="20261207113120 +0100" stop="20261207121820 +0100">
     <title>S02 : E04 Chispa y corazón - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Mientras la 15.ª División se recupera del tiroteo al inspector Luke Callaghan, una serie de incendios provocados culmina con una lavandería incenciada.</desc>
@@ -45268,32 +44856,32 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>Utilizando un concesionario de coches local, la 15.ª División lleva a cabo una operación encubierta para detener a sospechosos con órdenes de detención pendientes.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261207130641 +0100" stop="20261207135501 +0100">
+  <programme channel="rookie-blue-spa" start="20261207130641 +0100" stop="20261207135502 +0100">
     <title>S02 : E06 A simple vista - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Cuando un informante de la policía aparece asesinado, la 15 pone sus miras en la búsqueda de un eslabón débil en la banda tristemente famosa y brutal de East Jameson.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261207135502 +0100" stop="20261207144214 +0100">
+  <programme channel="rookie-blue-spa" start="20261207135503 +0100" stop="20261207144215 +0100">
     <title>S02 : E07 El que se escapó - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Cuando una mujer es brutalmente atacada de la misma manera que la fallecida policía novata Zoe Martinelli, el inspector Luke Callaghan está convencido de que se trata del mismo sospechoso.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261207144215 +0100" stop="20261207153114 +0100">
+  <programme channel="rookie-blue-spa" start="20261207144216 +0100" stop="20261207153115 +0100">
     <title>S02 : E08 Monstruo - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Cuando un hombre aparentemente borracho se desploma en el granero, ponen a la 15.º División en cuarentena.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261207153115 +0100" stop="20261207161735 +0100">
+  <programme channel="rookie-blue-spa" start="20261207153116 +0100" stop="20261207161736 +0100">
     <title>S02 : E09 Hermandad - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Dov y Gail trabajan juntos bajo la experta tutela de Swarek en una operación de vigilancia para impedir que una banda asiática mate a un soplón.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261207161736 +0100" stop="20261207170633 +0100">
+  <programme channel="rookie-blue-spa" start="20261207161737 +0100" stop="20261207170634 +0100">
     <title>S02 : E10 Los mejores planes - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La caza de un ladrón armado los lleva al escenario de un accidente de coche. Mientras Andy se ocupa de una mujer inmovilizada en su coche, los demás agentes deben rastrear al fugitivo.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261207170634 +0100" stop="20261207175528 +0100">
+  <programme channel="rookie-blue-spa" start="20261207170635 +0100" stop="20261207175528 +0100">
     <title>S02 : E11 Un poco de fe - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Cuando envían a Traci y Andy a un ejercicio de entrenamiento encubierto, tropiezan con una joven que está a punto de morir de sobredosis.</desc>
@@ -45308,32 +44896,32 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>Mientras Swarek es brutalmente interrogado por Jamie Brennan en el sótano de una granja de Pickering, los novatos ayudan a Andy a resolver un misterio que puede revelar su ubicación.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261207193154 +0100" stop="20261207202056 +0100">
+  <programme channel="rookie-blue-spa" start="20261207193154 +0100" stop="20261207202057 +0100">
     <title>S03 : E01 El primer día del resto de tu vida - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Una joven desaparece del lugar donde se ha producido un accidente de tráfico, y Andy McNally la relaciona con un caso sin resolver. Andy y el resto de la 15.ª División intentan encontrarla.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261207202057 +0100" stop="20261207210949 +0100">
+  <programme channel="rookie-blue-spa" start="20261207202058 +0100" stop="20261207210949 +0100">
     <title>S03 : E02 Pueden retirarse - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Andy y Swarek siguen el rastro de un adolescente tras robar y agredir a un delincuente que resulta ser el padre de su novia. Andy y Swarek deben encontrar a la pareja antes de que sea tarde.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261207210950 +0100" stop="20261207215850 +0100">
+  <programme channel="rookie-blue-spa" start="20261207210950 +0100" stop="20261207215851 +0100">
     <title>S03 : E03 Buen tiro - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Dov se topa con un atraco en una tienda y dispara a un joven negro. Todo se complica en la 15 cuando la noticia llega a una comunidad muy unida. Dov debe enfrentarse a las consecuencias.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261207215851 +0100" stop="20261207224704 +0100">
+  <programme channel="rookie-blue-spa" start="20261207215852 +0100" stop="20261207224705 +0100">
     <title>S03 : E04 Noche de chicas - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Un coche choca contra otro, matando al conductor. Jerry descubre que este ya estaba muerto. Traci y Andy descubren que la novia oculta algo y deben encontrar al asesino lo antes posible.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261207224705 +0100" stop="20261207233607 +0100">
+  <programme channel="rookie-blue-spa" start="20261207224706 +0100" stop="20261207233608 +0100">
     <title>S03 : E05 Casas desordenadas - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Tras una llamada por problemas domésticos, la vida de Andy cambia: la trabajadora social es su madre. Andy debe trabajar con ella, y Swarek, Nick, Chris y Gail buscan a la madre del caso.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261207233608 +0100" stop="20261208002454 +0100">
+  <programme channel="rookie-blue-spa" start="20261207233609 +0100" stop="20261208002455 +0100">
     <title>S03 : E06 De regreso en casa - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Andy y a Swarek descubren una fiesta ilegal en un almacén y a un okupa herido. Gail y Dov interrogan a los asistentes, y Andy y Swarek detienen a una sorprendente testigo: la hija de Oliver.</desc>
@@ -56243,7 +55831,7 @@ Open</desc>
     <desc>El pistolero condenado Clayton recibe un indulto de última hora con la condición de que asesine al ranchero Matthew para una compañía ferroviaria. Visita el rancho de Matthew pero es incapaz de matarlo y se marcha, pero Catherine, la mujer de Matthew, cree que lo ha matado durante una discusión y se une a Clayton.</desc>
   </programme>
   <programme channel="cine-western-es" start="20261204072239 +0100" stop="20261204092501 +0100">
-    <title>Duelo en las profundidades</title>
+    <title>⚠️ [PAS PAD] ⚠️ Duelo en las profundidades</title>
     <desc>On the Canadian border, a small plane tries to land on a lake to search for gold in the mountains, but crashes. When his friends set out to find him, they come across a strange mountaineer obsessed with his treasure, which he has hidden away.</desc>
   </programme>
   <programme channel="cine-western-es" start="20261204092502 +0100" stop="20261204102330 +0100">
@@ -56279,211 +55867,227 @@ Open</desc>
     <title>Los McMasters</title>
     <desc>Cuando Benjie, un hombre negro que luchó en la Guerra Civil, regresa al pueblo sureño de Ironside, su vuelta no es precisamente bien recibida. Los ciudadanos ya están crispados por el color de su piel... pero el hecho de que haya luchado para el Ejército de la Unión y siga vistiendo su uniforme es todo lo que hace falta para que el odio y la violencia se aviven de la mano de un ex soldado confederado llamado Colby. </desc>
   </programme>
-  <programme channel="cine-western-es" start="20261205002406 +0100" stop="20261205012045 +0100">
-    <title>S02 : E06 BonanzaBonanza - S2 EP6 - Denver Mckee - Bonanza - S2 EP6 - Denver Mckee</title>
-    <sub-title>Bonanza - S2 EP6 - Denver Mckee</sub-title>
-    <desc>Las aventuras de Ben Cartwright y sus hijos mientras intentan defender su rancho a la vez que ayudan a la comunidad de los alrededores.</desc>
+  <programme channel="cine-western-es" start="20261205002406 +0100" stop="20261205020443 +0100">
+    <title>Tambores de guerra</title>
+    <desc>Los mejores amigos Clay Clayburn y Will Denning se gradúan en West Point y pronto se encuentran luchando en bandos opuestos de la Guerra Civil. Cuando los dos hombres se encuentran en combate, ninguno lo sabe ya que cada uno se encuentra en una posición de artillería a cientos de metros del otro. Sin embargo, el amor de la vida de Clay, Kathy Summers, sí lo sabe e intenta desesperadamente salvar a sus dos buenos amigos de matarse el uno al otro.</desc>
   </programme>
-  <programme channel="cine-western-es" start="20261205012046 +0100" stop="20261205021907 +0100">
+  <programme channel="cine-western-es" start="20261205020444 +0100" stop="20261205030304 +0100">
     <title>S02 : E09 Bonanza - S2 EP9 - Raza de violencia - Bonanza - S2 EP9 - Raza de violencia</title>
     <sub-title>Bonanza - S2 EP9 - Raza de violencia</sub-title>
     <desc>Las aventuras de Ben Cartwright y sus hijos mientras intentan defender su rancho a la vez que ayudan a la comunidad de los alrededores.</desc>
   </programme>
-  <programme channel="cine-western-es" start="20261205021908 +0100" stop="20261205032310 +0100">
-    <title>Al oeste del limite</title>
-    <desc>Ted Hayden y su amigo Dusty Rhodes se encuentran con un forajido moribundo, Gatt Ganns. En el cuerpo de Ganns, encuentran una carta de presentación dirigida al ranchero Gentry, que implica a Gentry en la desaparición del hermano pequeño de Ted, Jim, y en el asesinato de su padre muchos años atrás. Ted asume la identidad de Ganns y finge ir a trabajar para Gentry, mientras en realidad busca más pruebas de que Gentry realmente asesinó a su padre y secuestró a su hermano.</desc>
-  </programme>
-  <programme channel="cine-western-es" start="20261205032311 +0100" stop="20261205042725 +0100">
-    <title>Sagebrush Trail</title>
-    <desc>Encarcelado por un asesinato que no cometió, John Brant se escapa y acaba en el Oeste, donde, tras dar esquinazo a los agentes de la ley locales, se une a una banda de forajidos. Brant descubre que Jones, uno de los forajidos de los que se ha hecho amigo, cometió el asesinato por el que Brant fue encarcelado, pero no tiene conocimiento de que nadie fuera encarcelado por su crimen. </desc>
-  </programme>
-  <programme channel="cine-western-es" start="20261205042726 +0100" stop="20261205053029 +0100">
-    <title>Randy cabalga solo</title>
-    <desc>Encarcelado por unos asesinatos que no cometió, Randy escapa sólo para tropezar con la guarida de los verdaderos asesinos.</desc>
-  </programme>
-  <programme channel="cine-western-es" start="20261205053030 +0100" stop="20261205062904 +0100">
-    <title>S01 : E25 Bonanza - S1 EP25 - Escape a la ponderosa - Bonanza - S1 EP25 - Escape a la ponderosa</title>
-    <sub-title>Bonanza - S1 EP25 - Escape a la ponderosa</sub-title>
+  <programme channel="cine-western-es" start="20261205030305 +0100" stop="20261205040140 +0100">
+    <title>S01 : E23 Bonanza - S1 EP23 - Justicia del desierto - Bonanza - S1 EP23 - Justicia del desierto</title>
+    <sub-title>Bonanza - S1 EP23 - Justicia del desierto</sub-title>
     <desc>Las aventuras de Ben Cartwright y sus hijos mientras intentan defender su rancho a la vez que ayudan a la comunidad de los alrededores.</desc>
   </programme>
-  <programme channel="cine-western-es" start="20261205062905 +0100" stop="20261205081152 +0100">
-    <title>Tambores de guerra</title>
-    <desc>Los mejores amigos Clay Clayburn y Will Denning se gradúan en West Point y pronto se encuentran luchando en bandos opuestos de la Guerra Civil. Cuando los dos hombres se encuentran en combate, ninguno lo sabe ya que cada uno se encuentra en una posición de artillería a cientos de metros del otro. Sin embargo, el amor de la vida de Clay, Kathy Summers, sí lo sabe e intenta desesperadamente salvar a sus dos buenos amigos de matarse el uno al otro.</desc>
-  </programme>
-  <programme channel="cine-western-es" start="20261205081153 +0100" stop="20261205091027 +0100">
-    <title>S01 : E24 Bonanza - S1 EP24 - El Desconocido - Bonanza - S1 EP24 - El Desconocido</title>
-    <sub-title>Bonanza - S1 EP24 - El Desconocido</sub-title>
-    <desc>Las aventuras de Ben Cartwright y sus hijos mientras intentan defender su rancho a la vez que ayudan a la comunidad de los alrededores.</desc>
-  </programme>
-  <programme channel="cine-western-es" start="20261205091028 +0100" stop="20261205100913 +0100">
-    <title>S01 : E32 Bonanza - S1 EP32 - Muerte al amanecer - Bonanza - S1 EP32 - Muerte al amanecer</title>
-    <sub-title>Bonanza - S1 EP32 - Muerte al amanecer</sub-title>
-    <desc>Las aventuras de Ben Cartwright y sus hijos mientras intentan defender su rancho a la vez que ayudan a la comunidad de los alrededores.</desc>
-  </programme>
-  <programme channel="cine-western-es" start="20261205100914 +0100" stop="20261205110741 +0100">
+  <programme channel="cine-western-es" start="20261205040141 +0100" stop="20261205050008 +0100">
     <title>S02 : E13 Bonanza - S2 EP13 - El Muro del Silencio - Bonanza - S2 EP13 - El Muro del Silencio</title>
     <sub-title>Bonanza - S2 EP13 - El Muro del Silencio</sub-title>
     <desc>Las aventuras de Ben Cartwright y sus hijos mientras intentan defender su rancho a la vez que ayudan a la comunidad de los alrededores.</desc>
   </programme>
-  <programme channel="cine-western-es" start="20261205110742 +0100" stop="20261205125209 +0100">
-    <title>The King Maker</title>
-    <desc>Fernando De Gama, un mercenario portugués, zarpa hacia Oriente, donde llega al reino tailandés de Ayutthaya, con el objetivo de encontrar al hombre que asesinó a su padre.</desc>
+  <programme channel="cine-western-es" start="20261205050009 +0100" stop="20261205064311 +0100">
+    <title>They Call Me Bruce ?</title>
+    <desc>Info not available</desc>
   </programme>
-  <programme channel="cine-western-es" start="20261205125210 +0100" stop="20261205145339 +0100">
-    <title>Corsicana</title>
-    <desc>El ayudante del sheriff Bass Reeves se reencuentra con su antiguo compañero y fugitivo Sam Tanner. Junto con un antiguo francotirador de la Unión, se enfrentan a una carrera contrarreloj para seguir la pista de Jack Donner y su despiadada banda de asesinos.</desc>
-  </programme>
-  <programme channel="cine-western-es" start="20261205145340 +0100" stop="20261205163928 +0100">
-    <title>La calle de los conflictos</title>
-    <desc>En los años posteriores a la Guerra de Secesión, la ciudad de Abilene, Kansas, está al borde de un enfrentamiento explosivo. Se ha trazado una línea en el centro de la ciudad donde los colonos y los ganaderos han llegado a una tregua muy incómoda.</desc>
-  </programme>
-  <programme channel="cine-western-es" start="20261205163929 +0100" stop="20261205173948 +0100">
-    <title>El Hombre de Utah</title>
-    <desc>El Marshal envía a John Weston a un rodeo para ver si puede averiguar quién está matando a los jinetes del rodeo que están a punto de ganar el dinero del premio. Barton ha organizado el rodeo y planea irse con todo el dinero del premio puesto por la gente del pueblo. Cuando parece que Weston va a derrotar al jinete de Barton, éste hace que sus hombres le preparen el mismo destino que a los otros jinetes.</desc>
-  </programme>
-  <programme channel="cine-western-es" start="20261205173949 +0100" stop="20261205191505 +0100">
-    <title>Grito de sangre apache</title>
-    <desc>Un grupo de cinco hombres descubre oro en un pequeño campamento apache. Asesinan a todos los presentes excepto a una joven, a la que mantienen con vida con la esperanza de que les conduzca a más oro. Sólo Pitcalin, de entre los cinco hombres, se muestra amable con la prisionera. Un valiente apache que estaba lejos del campamento descubre la masacre y entierra a los muertos. </desc>
-  </programme>
-  <programme channel="cine-western-es" start="20261205191506 +0100" stop="20261205201900 +0100">
-    <title>Billy the Kid Returns</title>
-    <desc>Tras el asesinato de Billy the Kid a manos de su antiguo amigo, el alguacil Pat Garrett, el ayudante del alguacil Roy Rogers, que se le parece mucho, con la ayuda del vendedor ambulante de instrumentos musicales Frog Millhouse, toma su lugar para defender a los honrados colonos del condado de Lincoln, Nuevo México, de los ganaderos malvados.</desc>
-  </programme>
-  <programme channel="cine-western-es" start="20261205201901 +0100" stop="20261205205735 +0100">
-    <title>El rebelde orgulloso </title>
-    <desc>Un veterano confederado que vive en el norte de los Yankees lucha con el silencio inducido por el shock de su hijo y el odio de los norteños.</desc>
-  </programme>
-  <programme channel="cine-western-es" start="20261205205736 +0100" stop="20261205223203 +0100">
-    <title>Against a Crooked Sky</title>
-    <desc>Cuando Charlotte Sutter es secuestrada por los apaches, su hermano Sam, ayudado por un viejo prospector borracho, va en su busca.</desc>
-  </programme>
-  <programme channel="cine-western-es" start="20261205223204 +0100" stop="20261206001502 +0100">
-    <title>Furia al amanecer </title>
-    <desc>Un agente especial de Chicago es enviado al oeste para atrapar a los tristemente célebres hermanos Reno.</desc>
-  </programme>
-  <programme channel="cine-western-es" start="20261206001503 +0100" stop="20261206011139 +0100">
-    <title>S01 : E21 Bonanza - S1 EP21 - La subvención española - Bonanza - S1 EP21 - La subvención española</title>
-    <sub-title>Bonanza - S1 EP21 - La subvención española</sub-title>
-    <desc>Las aventuras de Ben Cartwright y sus hijos mientras intentan defender su rancho a la vez que ayudan a la comunidad de los alrededores.</desc>
-  </programme>
-  <programme channel="cine-western-es" start="20261206011140 +0100" stop="20261206030814 +0100">
-    <title>Union Bound</title>
-    <desc>Le sergent Hoover est parti à la guerre pour préserver l'Union. Après avoir été capturé et envoyé dans un camp de prisonniers de guerre, il a compris ce que c'était que d'être retenu contre son gré. Avec un ami, il s'est évadé et, aidé par des esclaves, a retrouvé la liberté.</desc>
-  </programme>
-  <programme channel="cine-western-es" start="20261206030815 +0100" stop="20261206051030 +0100">
-    <title>El rebelde orgullos</title>
-    <desc>Para cumplir el último deseo de su madre, un cazarrecompensas intenta encontrar a su hermanastro, un desertor confederado convertido en delincuente, y entregarlo a la ley.</desc>
-  </programme>
-  <programme channel="cine-western-es" start="20261206051031 +0100" stop="20261206071253 +0100">
-    <title>Duelo en las profundidades</title>
-    <desc>On the Canadian border, a small plane tries to land on a lake to search for gold in the mountains, but crashes. When his friends set out to find him, they come across a strange mountaineer obsessed with his treasure, which he has hidden away.</desc>
-  </programme>
-  <programme channel="cine-western-es" start="20261206071254 +0100" stop="20261206081125 +0100">
+  <programme channel="cine-western-es" start="20261205064312 +0100" stop="20261205074142 +0100">
     <title>S02 : E03 Bonanza - S2 EP3 - Insignia sin honor - Bonanza - S2 EP3 - Insignia sin honor</title>
     <sub-title>Bonanza - S2 EP3 - Insignia sin honor</sub-title>
     <desc>Las aventuras de Ben Cartwright y sus hijos mientras intentan defender su rancho a la vez que ayudan a la comunidad de los alrededores.</desc>
   </programme>
-  <programme channel="cine-western-es" start="20261206081126 +0100" stop="20261206091512 +0100">
-    <title>El cañón del paraíso</title>
-    <desc>Un agente encubierto del gobierno es enviado a acorralar a una banda de falsificadores que opera cerca de la frontera con México.</desc>
+  <programme channel="cine-western-es" start="20261205074143 +0100" stop="20261205084009 +0100">
+    <title>S02 : E08 Bonanza - S2 EP8 - El secuestro - Bonanza - S2 EP8 - El secuestro</title>
+    <sub-title>Bonanza - S2 EP8 - El secuestro</sub-title>
+    <desc>Las aventuras de Ben Cartwright y sus hijos mientras intentan defender su rancho a la vez que ayudan a la comunidad de los alrededores.</desc>
   </programme>
-  <programme channel="cine-western-es" start="20261206091513 +0100" stop="20261206111051 +0100">
-    <title>En el oeste se puede hacer... amigo</title>
-    <desc>En el oeste se puede hacer... amigo (en italiano: Si può fare... amigo, en francés: Amigo, mon colt a deux mots à te dire) es una coproducción española, italiana y francesa de 1972 dirigida por Maurizio Lucidi y protagonizada por Bud Spencer y Jack Palance, de género spaghetti western.</desc>
+  <programme channel="cine-western-es" start="20261205084010 +0100" stop="20261205093840 +0100">
+    <title>S02 : E04 Bonanza - S2 EP4 - El Molino - Bonanza - S2 EP4 - El Molino</title>
+    <sub-title>Bonanza - S2 EP4 - El Molino</sub-title>
+    <desc>Las aventuras de Ben Cartwright y sus hijos mientras intentan defender su rancho a la vez que ayudan a la comunidad de los alrededores.</desc>
   </programme>
-  <programme channel="cine-western-es" start="20261206111052 +0100" stop="20261206132654 +0100">
-    <title>EL FORAJIDO </title>
-    <desc>Las leyendas del Oeste Pat Garret, Doc Holliday y Billy el Niño se enfrentan entre sí por la ley y por las atenciones de la vivaz y temperamental Rio McDonald.</desc>
-  </programme>
-  <programme channel="cine-western-es" start="20261206132655 +0100" stop="20261206152305 +0100">
-    <title>Old Henry</title>
-    <desc>Old Henry es un western de acción sobre un agricultor viudo y su hijo que, con cautela, acogen a un hombre misterioso y herido que lleva un bolso lleno de dinero. Cuando un grupo de hombres que dicen ser la ley llega en busca del dinero, el agricultor debe decidir en quién confiar. Defendiendo su hogar bajo asedio, el agricultor demuestra una habilidad con las armas que sorprende a todos y pone en duda su verdadera identidad.</desc>
-  </programme>
-  <programme channel="cine-western-es" start="20261206152306 +0100" stop="20261206171619 +0100">
-    <title>Solo los valientes </title>
-    <desc>Sigue el inquietante viaje a los corazones y las mentes de los héroes olvidados de la Segunda Guerra Mundial, los japoneses-estadounidenses.</desc>
-  </programme>
-  <programme channel="cine-western-es" start="20261206171620 +0100" stop="20261206185413 +0100">
-    <title>Una horca para el Texano</title>
-    <desc>Tensiones crecientes dentro de un pueblo fronterizo asediado por forajidos.</desc>
-  </programme>
-  <programme channel="cine-western-es" start="20261206185414 +0100" stop="20261206205544 +0100">
-    <title>Corsicana</title>
-    <desc>El ayudante del sheriff Bass Reeves se reencuentra con su antiguo compañero y fugitivo Sam Tanner. Junto con un antiguo francotirador de la Unión, se enfrentan a una carrera contrarreloj para seguir la pista de Jack Donner y su despiadada banda de asesinos.</desc>
-  </programme>
-  <programme channel="cine-western-es" start="20261206205545 +0100" stop="20261206223843 +0100">
-    <title>Furia al amanecer </title>
-    <desc>Un agente especial de Chicago es enviado al oeste para atrapar a los tristemente célebres hermanos Reno.</desc>
-  </programme>
-  <programme channel="cine-western-es" start="20261206223844 +0100" stop="20261207001459 +0100">
-    <title>Battle of the Bulge: Winter War</title>
-    <desc>Durante la Segunda Guerra Mundial, los alemanes deciden lanzar una última gran ofensiva. Al teniente Robert Cappa y su pelotón se les asigna la responsabilidad de defender un depósito de suministros vital.</desc>
-  </programme>
-  <programme channel="cine-western-es" start="20261207001500 +0100" stop="20261207014354 +0100">
+  <programme channel="cine-western-es" start="20261205093841 +0100" stop="20261205110945 +0100">
     <title>La vuelta del Mexicano</title>
     <desc>Un estudiante de seminario abandona el sacerdocio para luchar por la justicia social en los territorios del suroeste de EE. UU., antes pertenecientes a México. Secuela de El Mexicano (1966).</desc>
   </programme>
-  <programme channel="cine-western-es" start="20261207014355 +0100" stop="20261207024225 +0100">
-    <title>S01 : E22 Bonanza - S1 EP22 - Pradera sangrienta - Bonanza - S1 EP22 - Pradera sangrienta</title>
-    <sub-title>Bonanza - S1 EP22 - Pradera sangrienta</sub-title>
-    <desc>Las aventuras de Ben Cartwright y sus hijos mientras intentan defender su rancho a la vez que ayudan a la comunidad de los alrededores.</desc>
+  <programme channel="cine-western-es" start="20261205110946 +0100" stop="20261205125412 +0100">
+    <title>The King Maker</title>
+    <desc>Fernando De Gama, un mercenario portugués, zarpa hacia Oriente, donde llega al reino tailandés de Ayutthaya, con el objetivo de encontrar al hombre que asesinó a su padre.</desc>
   </programme>
-  <programme channel="cine-western-es" start="20261207024226 +0100" stop="20261207043505 +0100">
-    <title>1911</title>
-    <desc>A principios del siglo XX, China se encuentra en crisis. El país está dividido en facciones enfrentadas, los ciudadanos pasan hambre y las recientes reformas políticas han empeorado la situación. La dinastía Qing, gobernada por un emperador de siete años y su despiadada madre, la emperatriz viuda Longyu, está completamente desconectada tras 250 años de poder incuestionable. Huang Xing acaba de regresar de Japón, donde estudió el arte de la guerra moderna. Al ver a su país desmoronarse, siente que no tiene otra opción que tomar las armas.</desc>
+  <programme channel="cine-western-es" start="20261205125413 +0100" stop="20261205145543 +0100">
+    <title>Corsicana</title>
+    <desc>El ayudante del sheriff Bass Reeves se reencuentra con su antiguo compañero y fugitivo Sam Tanner. Junto con un antiguo francotirador de la Unión, se enfrentan a una carrera contrarreloj para seguir la pista de Jack Donner y su despiadada banda de asesinos.</desc>
   </programme>
-  <programme channel="cine-western-es" start="20261207043506 +0100" stop="20261207062008 +0100">
-    <title>Territorio hostil </title>
-    <desc>El ex prisionero de guerra Jack Calgrove mueve cielo y tierra para reunirse con sus hijos tras la Guerra Civil. Al regresar a casa, Jack descubre que su esposa ha muerto y que sus hijos, considerados huérfanos, viajan hacia el lejano Oeste en un tren que cruza antiguas líneas enemigas. Calgrove y otro exsoldado se unen a un grupo de tiradores nativos americanos y a un esclavo liberado, mientras corren contra el tiempo para interceptar el tren de los huérfanos antes de que se pierda toda esperanza.</desc>
+  <programme channel="cine-western-es" start="20261205145544 +0100" stop="20261205164131 +0100">
+    <title>La calle de los conflictos</title>
+    <desc>En los años posteriores a la Guerra de Secesión, la ciudad de Abilene, Kansas, está al borde de un enfrentamiento explosivo. Se ha trazado una línea en el centro de la ciudad donde los colonos y los ganaderos han llegado a una tregua muy incómoda.</desc>
   </programme>
-  <programme channel="cine-western-es" start="20261207062009 +0100" stop="20261207071857 +0100">
+  <programme channel="cine-western-es" start="20261205164132 +0100" stop="20261205174152 +0100">
+    <title>El Hombre de Utah</title>
+    <desc>El Marshal envía a John Weston a un rodeo para ver si puede averiguar quién está matando a los jinetes del rodeo que están a punto de ganar el dinero del premio. Barton ha organizado el rodeo y planea irse con todo el dinero del premio puesto por la gente del pueblo. Cuando parece que Weston va a derrotar al jinete de Barton, éste hace que sus hombres le preparen el mismo destino que a los otros jinetes.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261205174153 +0100" stop="20261205191709 +0100">
+    <title>Grito de sangre apache</title>
+    <desc>Un grupo de cinco hombres descubre oro en un pequeño campamento apache. Asesinan a todos los presentes excepto a una joven, a la que mantienen con vida con la esperanza de que les conduzca a más oro. Sólo Pitcalin, de entre los cinco hombres, se muestra amable con la prisionera. Un valiente apache que estaba lejos del campamento descubre la masacre y entierra a los muertos. </desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261205191710 +0100" stop="20261205202104 +0100">
+    <title>Billy the Kid Returns</title>
+    <desc>Tras el asesinato de Billy the Kid a manos de su antiguo amigo, el alguacil Pat Garrett, el ayudante del alguacil Roy Rogers, que se le parece mucho, con la ayuda del vendedor ambulante de instrumentos musicales Frog Millhouse, toma su lugar para defender a los honrados colonos del condado de Lincoln, Nuevo México, de los ganaderos malvados.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261205202105 +0100" stop="20261205205939 +0100">
+    <title>El rebelde orgulloso </title>
+    <desc>Un veterano confederado que vive en el norte de los Yankees lucha con el silencio inducido por el shock de su hijo y el odio de los norteños.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261205205940 +0100" stop="20261205223406 +0100">
+    <title>Against a Crooked Sky</title>
+    <desc>Cuando Charlotte Sutter es secuestrada por los apaches, su hermano Sam, ayudado por un viejo prospector borracho, va en su busca.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261205223407 +0100" stop="20261206001706 +0100">
+    <title>Furia al amanecer </title>
+    <desc>Un agente especial de Chicago es enviado al oeste para atrapar a los tristemente célebres hermanos Reno.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261206001707 +0100" stop="20261206011346 +0100">
     <title>S02 : E06 BonanzaBonanza - S2 EP6 - Denver Mckee - Bonanza - S2 EP6 - Denver Mckee</title>
     <sub-title>Bonanza - S2 EP6 - Denver Mckee</sub-title>
     <desc>Las aventuras de Ben Cartwright y sus hijos mientras intentan defender su rancho a la vez que ayudan a la comunidad de los alrededores.</desc>
   </programme>
-  <programme channel="cine-western-es" start="20261207071858 +0100" stop="20261207082259 +0100">
-    <title>En los días de Jesse James</title>
-    <desc>Un robo a un banco arrancado por los funcionarios bancarios, no la habitual banda de James.</desc>
-  </programme>
-  <programme channel="cine-western-es" start="20261207082300 +0100" stop="20261207092134 +0100">
-    <title>S01 : E25 Bonanza - S1 EP25 - Escape a la ponderosa - Bonanza - S1 EP25 - Escape a la ponderosa</title>
-    <sub-title>Bonanza - S1 EP25 - Escape a la ponderosa</sub-title>
+  <programme channel="cine-western-es" start="20261206011347 +0100" stop="20261206021153 +0100">
+    <title>S01 : E20 Bonanza - S1 EP20 - Los chinos - Bonanza - S1 EP20 - Los chinos</title>
+    <sub-title>Bonanza - S1 EP20 - Los chinos</sub-title>
     <desc>Las aventuras de Ben Cartwright y sus hijos mientras intentan defender su rancho a la vez que ayudan a la comunidad de los alrededores.</desc>
   </programme>
-  <programme channel="cine-western-es" start="20261207092135 +0100" stop="20261207105601 +0100">
+  <programme channel="cine-western-es" start="20261206021154 +0100" stop="20261206031608 +0100">
+    <title>Sagebrush Trail</title>
+    <desc>Encarcelado por un asesinato que no cometió, John Brant se escapa y acaba en el Oeste, donde, tras dar esquinazo a los agentes de la ley locales, se une a una banda de forajidos. Brant descubre que Jones, uno de los forajidos de los que se ha hecho amigo, cometió el asesinato por el que Brant fue encarcelado, pero no tiene conocimiento de que nadie fuera encarcelado por su crimen. </desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261206031609 +0100" stop="20261206041434 +0100">
+    <title>S02 : E11 Bonanza - S2 EP11 - La banda camino - Bonanza - S2 EP11 - La banda camino</title>
+    <sub-title>Bonanza - S2 EP11 - La banda camino</sub-title>
+    <desc>Las aventuras de Ben Cartwright y sus hijos mientras intentan defender su rancho a la vez que ayudan a la comunidad de los alrededores.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261206041435 +0100" stop="20261206051837 +0100">
+    <title>Al oeste del limite</title>
+    <desc>Ted Hayden y su amigo Dusty Rhodes se encuentran con un forajido moribundo, Gatt Ganns. En el cuerpo de Ganns, encuentran una carta de presentación dirigida al ranchero Gentry, que implica a Gentry en la desaparición del hermano pequeño de Ted, Jim, y en el asesinato de su padre muchos años atrás. Ted asume la identidad de Ganns y finge ir a trabajar para Gentry, mientras en realidad busca más pruebas de que Gentry realmente asesinó a su padre y secuestró a su hermano.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261206051838 +0100" stop="20261206061708 +0100">
+    <title>S01 : E22 Bonanza - S1 EP22 - Pradera sangrienta - Bonanza - S1 EP22 - Pradera sangrienta</title>
+    <sub-title>Bonanza - S1 EP22 - Pradera sangrienta</sub-title>
+    <desc>Las aventuras de Ben Cartwright y sus hijos mientras intentan defender su rancho a la vez que ayudan a la comunidad de los alrededores.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261206061709 +0100" stop="20261206071554 +0100">
+    <title>S01 : E21 Bonanza - S1 EP21 - La subvención española - Bonanza - S1 EP21 - La subvención española</title>
+    <sub-title>Bonanza - S1 EP21 - La subvención española</sub-title>
+    <desc>Las aventuras de Ben Cartwright y sus hijos mientras intentan defender su rancho a la vez que ayudan a la comunidad de los alrededores.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261206071555 +0100" stop="20261206081427 +0100">
+    <title>S01 : E31 Bonanza - S1 EP31 - Estrella Negra - Bonanza - S1 EP31 - Estrella Negra</title>
+    <sub-title>Bonanza - S1 EP31 - Estrella Negra</sub-title>
+    <desc>Las aventuras de Ben Cartwright y sus hijos mientras intentan defender su rancho a la vez que ayudan a la comunidad de los alrededores.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261206081428 +0100" stop="20261206091814 +0100">
+    <title>El cañón del paraíso</title>
+    <desc>Un agente encubierto del gobierno es enviado a acorralar a una banda de falsificadores que opera cerca de la frontera con México.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261206091815 +0100" stop="20261206111353 +0100">
+    <title>En el oeste se puede hacer... amigo</title>
+    <desc>En el oeste se puede hacer... amigo (en italiano: Si può fare... amigo, en francés: Amigo, mon colt a deux mots à te dire) es una coproducción española, italiana y francesa de 1972 dirigida por Maurizio Lucidi y protagonizada por Bud Spencer y Jack Palance, de género spaghetti western.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261206111354 +0100" stop="20261206132956 +0100">
+    <title>EL FORAJIDO </title>
+    <desc>Las leyendas del Oeste Pat Garret, Doc Holliday y Billy el Niño se enfrentan entre sí por la ley y por las atenciones de la vivaz y temperamental Rio McDonald.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261206132957 +0100" stop="20261206152607 +0100">
+    <title>Old Henry</title>
+    <desc>Old Henry es un western de acción sobre un agricultor viudo y su hijo que, con cautela, acogen a un hombre misterioso y herido que lleva un bolso lleno de dinero. Cuando un grupo de hombres que dicen ser la ley llega en busca del dinero, el agricultor debe decidir en quién confiar. Defendiendo su hogar bajo asedio, el agricultor demuestra una habilidad con las armas que sorprende a todos y pone en duda su verdadera identidad.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261206152608 +0100" stop="20261206171921 +0100">
+    <title>Solo los valientes </title>
+    <desc>Sigue el inquietante viaje a los corazones y las mentes de los héroes olvidados de la Segunda Guerra Mundial, los japoneses-estadounidenses.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261206171922 +0100" stop="20261206185715 +0100">
+    <title>Una horca para el Texano</title>
+    <desc>Tensiones crecientes dentro de un pueblo fronterizo asediado por forajidos.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261206185716 +0100" stop="20261206205846 +0100">
+    <title>Corsicana</title>
+    <desc>El ayudante del sheriff Bass Reeves se reencuentra con su antiguo compañero y fugitivo Sam Tanner. Junto con un antiguo francotirador de la Unión, se enfrentan a una carrera contrarreloj para seguir la pista de Jack Donner y su despiadada banda de asesinos.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261206205847 +0100" stop="20261206224145 +0100">
+    <title>Furia al amanecer </title>
+    <desc>Un agente especial de Chicago es enviado al oeste para atrapar a los tristemente célebres hermanos Reno.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261206224146 +0100" stop="20261207001801 +0100">
+    <title>Battle of the Bulge: Winter War</title>
+    <desc>Durante la Segunda Guerra Mundial, los alemanes deciden lanzar una última gran ofensiva. Al teniente Robert Cappa y su pelotón se les asigna la responsabilidad de defender un depósito de suministros vital.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261207001802 +0100" stop="20261207020007 +0100">
+    <title>Tulsa</title>
+    <desc>En Tulsa, después de que un ranchero muere durante una disputa con una importante compañía petrolera, su hija, impulsada por la venganza, decide buscar petróleo hasta que su ambición la ciega.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261207020008 +0100" stop="20261207030028 +0100">
+    <title>El Hombre de Utah</title>
+    <desc>El Marshal envía a John Weston a un rodeo para ver si puede averiguar quién está matando a los jinetes del rodeo que están a punto de ganar el dinero del premio. Barton ha organizado el rodeo y planea irse con todo el dinero del premio puesto por la gente del pueblo. Cuando parece que Weston va a derrotar al jinete de Barton, éste hace que sus hombres le preparen el mismo destino que a los otros jinetes.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261207030029 +0100" stop="20261207035856 +0100">
+    <title>S02 : E16 Bonanza - S2 EP16 - El Cortejo - Bonanza - S2 EP16 - El Cortejo</title>
+    <sub-title>Bonanza - S2 EP16 - El Cortejo</sub-title>
+    <desc>Las aventuras de Ben Cartwright y sus hijos mientras intentan defender su rancho a la vez que ayudan a la comunidad de los alrededores.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261207035857 +0100" stop="20261207045710 +0100">
+    <title>S01 : E19 Bonanza - S1 EP19 - Los asesinos a sueldo - Bonanza - S1 EP19 - Los asesinos a sueldo</title>
+    <sub-title>Bonanza - S1 EP19 - Los asesinos a sueldo</sub-title>
+    <desc>Las aventuras de Ben Cartwright y sus hijos mientras intentan defender su rancho a la vez que ayudan a la comunidad de los alrededores.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261207045711 +0100" stop="20261207064117 +0100">
+    <title>China 9, liberty 37</title>
+    <desc>El pistolero condenado Clayton recibe un indulto de última hora con la condición de que asesine al ranchero Matthew para una compañía ferroviaria. Visita el rancho de Matthew pero es incapaz de matarlo y se marcha, pero Catherine, la mujer de Matthew, cree que lo ha matado durante una discusión y se une a Clayton.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261207064118 +0100" stop="20261207071952 +0100">
+    <title>El rebelde orgulloso </title>
+    <desc>Un veterano confederado que vive en el norte de los Yankees lucha con el silencio inducido por el shock de su hijo y el odio de los norteños.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261207071953 +0100" stop="20261207082347 +0100">
+    <title>Billy the Kid Returns</title>
+    <desc>Tras el asesinato de Billy the Kid a manos de su antiguo amigo, el alguacil Pat Garrett, el ayudante del alguacil Roy Rogers, que se le parece mucho, con la ayuda del vendedor ambulante de instrumentos musicales Frog Millhouse, toma su lugar para defender a los honrados colonos del condado de Lincoln, Nuevo México, de los ganaderos malvados.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261207082348 +0100" stop="20261207092216 +0100">
+    <title>S02 : E02 Bonanza - S2 EP2 - La Mision - Bonanza - S2 EP2 - La Mision</title>
+    <sub-title>Bonanza - S2 EP2 - La Mision</sub-title>
+    <desc>Las aventuras de Ben Cartwright y sus hijos mientras intentan defender su rancho a la vez que ayudan a la comunidad de los alrededores.</desc>
+  </programme>
+  <programme channel="cine-western-es" start="20261207092217 +0100" stop="20261207105644 +0100">
     <title>Against a Crooked Sky</title>
     <desc>Cuando Charlotte Sutter es secuestrada por los apaches, su hermano Sam, ayudado por un viejo prospector borracho, va en su busca.</desc>
   </programme>
-  <programme channel="cine-western-es" start="20261207105602 +0100" stop="20261207115428 +0100">
+  <programme channel="cine-western-es" start="20261207105645 +0100" stop="20261207115510 +0100">
     <title>S02 : E17 Bonanza - S2 EP17 - Matar para vivir - Bonanza - S2 EP17 - Matar para vivir</title>
     <sub-title>Bonanza - S2 EP17 - Matar para vivir</sub-title>
     <desc>Las aventuras de Ben Cartwright y sus hijos mientras intentan defender su rancho a la vez que ayudan a la comunidad de los alrededores.</desc>
   </programme>
-  <programme channel="cine-western-es" start="20261207115429 +0100" stop="20261207133855 +0100">
+  <programme channel="cine-western-es" start="20261207115511 +0100" stop="20261207133938 +0100">
     <title>The King Maker</title>
     <desc>Fernando De Gama, un mercenario portugués, zarpa hacia Oriente, donde llega al reino tailandés de Ayutthaya, con el objetivo de encontrar al hombre que asesinó a su padre.</desc>
   </programme>
-  <programme channel="cine-western-es" start="20261207133856 +0100" stop="20261207152628 +0100">
+  <programme channel="cine-western-es" start="20261207133939 +0100" stop="20261207152711 +0100">
     <title>Cassidy Red</title>
     <desc>Cuatro de los forajidos más infames del Oeste llevan a cabo un audaz robo a un banco en la ciudad minera de Bath Water. Mientras la banda es perseguida por la ley, las cosas se complican cuando los bandidos descubren que han sido traicionados, pero ¿por quién?</desc>
   </programme>
-  <programme channel="cine-western-es" start="20261207152629 +0100" stop="20261207170930 +0100">
+  <programme channel="cine-western-es" start="20261207152712 +0100" stop="20261207171013 +0100">
     <title>They Call Me Bruce ?</title>
     <desc>Info not available</desc>
   </programme>
-  <programme channel="cine-western-es" start="20261207170931 +0100" stop="20261207191101 +0100">
+  <programme channel="cine-western-es" start="20261207171014 +0100" stop="20261207191143 +0100">
     <title>Corsicana</title>
     <desc>El ayudante del sheriff Bass Reeves se reencuentra con su antiguo compañero y fugitivo Sam Tanner. Junto con un antiguo francotirador de la Unión, se enfrentan a una carrera contrarreloj para seguir la pista de Jack Donner y su despiadada banda de asesinos.</desc>
   </programme>
-  <programme channel="cine-western-es" start="20261207191102 +0100" stop="20261207205901 +0100">
+  <programme channel="cine-western-es" start="20261207191144 +0100" stop="20261207205944 +0100">
     <title>El último hijo</title>
     <desc>Un forajido intenta acabar con la maldad de su linaje familiar.</desc>
   </programme>
-  <programme channel="cine-western-es" start="20261207205902 +0100" stop="20261207230241 +0100">
+  <programme channel="cine-western-es" start="20261207205945 +0100" stop="20261207230324 +0100">
     <title>Camino de Santa Fe</title>
     <desc>En 1854, Jeb Stuart, George Custer y otros graduados de West Point son destinados a Kansas para ayudar a pacificar el territorio antes de que pueda reanudarse la construcción del ferrocarril a Santa Fe.</desc>
   </programme>
-  <programme channel="cine-western-es" start="20261207230242 +0100" stop="20261208003857 +0100">
+  <programme channel="cine-western-es" start="20261207230325 +0100" stop="20261208003939 +0100">
     <title>Battle of the Bulge: Winter War</title>
     <desc>Durante la Segunda Guerra Mundial, los alemanes deciden lanzar una última gran ofensiva. Al teniente Robert Cappa y su pelotón se les asigna la responsabilidad de defender un depósito de suministros vital.</desc>
   </programme>
@@ -57549,8 +57153,8 @@ Open</desc>
     <desc>Tarzán viaja a Nueva York para rescatar al chimpancé Chita, que ha sido capturado por un malvado experimentador con animales. Allí forma equipo con Jane, taxista e hija de un ex policía detective privado, que ayuda a Tarzán a liberar a Chita y a sus amigos.</desc>
   </programme>
   <programme channel="cine-friki" start="20261204043537 +0100" stop="20261204063309 +0100">
-    <title>Cuestion de Honor</title>
-    <desc>Un Ranger del Ejército se infiltra en una familia mafiosa haciéndose pasar por asesino a sueldo. Junto con su tío, traman una venganza contra los asesinos que mataron a toda su familia cuando él era joven.</desc>
+    <title>⚠️ [PAS PAD] ⚠️ Cuestion de honor</title>
+    <desc>An Army Ranger infiltrates a mob family by posing as a hit man. In conjunction with his uncle, they are plotting revenge against the killers who murdered his entire family when he was young.</desc>
   </programme>
   <programme channel="cine-friki" start="20261204063310 +0100" stop="20261204083206 +0100">
     <title>Buffalo soldiers</title>
@@ -57569,7 +57173,7 @@ Open</desc>
     <desc>Un siglo después del fatídico viaje del original, zarpa el moderno transatlántico de lujo Titanic II. ¿Sufrirá este barco el mismo destino que su homónimo?</desc>
   </programme>
   <programme channel="cine-friki" start="20261204140904 +0100" stop="20261204154317 +0100">
-    <title>AVH: Alien vs. Hunter : NE PAS UTILISER CAR MIRE</title>
+    <title>⚠️ [NE PAS DIFFUSER CAR MIRE] ⚠️ AVH: Alien vs. Hunter</title>
     <desc>Un cazador galáctico persigue a su presa más mortífera del universo.</desc>
   </programme>
   <programme channel="cine-friki" start="20261204154318 +0100" stop="20261204173319 +0100">
@@ -57592,155 +57196,155 @@ Open</desc>
     <title>Fast and Fierce: Death Race</title>
     <desc>Jack Tyson es un joven que participa en una carrera automovilística ilegal de México a California cuando una mujer desesperada, que huye de su abusivo novio gánster que financia el torneo, se sube a su coche pidiendo su ayuda y tiene una unidad USB incriminatoria que podría enviar a su novio matón, entre otros, a prisión.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261205004129 +0100" stop="20261205022707 +0100">
-    <title>San Andreas Mega Seísmo</title>
-    <desc>Los científicos hacen un horrible descubrimiento: El "Big One" se acerca en dos días, con él, California se hundirá en el océano. Su única esperanza es romper un volcán que desplace la energía del terremoto y construya una nueva corteza en la superficie. Pero a medida que las pretemblores convierten California en un caos, se trata de una carrera contrarreloj que los científicos podrían no ganar</desc>
+  <programme channel="cine-friki" start="20261205004129 +0100" stop="20261205015726 +0100">
+    <title>6 Horas: El final</title>
+    <desc>Un joven tiene sólo seis horas para escapar con su mejor amigo de su ciudad natal antes de que explote un reactor nuclear.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261205022708 +0100" stop="20261205041446 +0100">
+  <programme channel="cine-friki" start="20261205015727 +0100" stop="20261205035439 +0100">
+    <title>JCVD</title>
+    <desc>Jean-Claude Van Damme sufre una profunda crisis personal. Inmerso en una batalla legal por recuperar la custodia de su hija, a los 47 años su carrera está muy lejos de los días de gloria. Desesperado y con problemas económicos, regresa a su país natal, Bélgica, donde todavía mantiene su condición de estrella. Aquí se verá involucrado en el atraco a una oficina de correos, con toma de rehenes incluida.</desc>
+  </programme>
+  <programme channel="cine-friki" start="20261205035440 +0100" stop="20261205054419 +0100">
     <title>El Proyecto Supermente</title>
     <desc>El proyecto Supermente es un programa secreto del gobierno en la guerra psicotrónica que sale mal. Ahora hay que eliminar a todos los involucrados. Huyendo por su vida, Jennifer Gaines debe descubrir quién ha robado la tecnología con planes de usarla para poner a Estados Unidos de rodillas. Cuando los desastres comienzan de verdad, el secreto más oscuro del experimento comienza a desvelarse.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261205041447 +0100" stop="20261205060347 +0100">
-    <title>Keoma</title>
-    <desc>Un veterano mestizo de la Unión intenta proteger su pueblo natal, asolado por la peste, de sus hermanastros racistas y de un tirano confederado.</desc>
+  <programme channel="cine-friki" start="20261205054420 +0100" stop="20261205075347 +0100">
+    <title>Speed Asesino</title>
+    <desc>Dos mejores amigos utilizan aviones de alta tecnología construidos por ellos mismos para llevar droga de México a California y financiar así su estilo de vida en Hollywood.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261205060348 +0100" stop="20261205075018 +0100">
-    <title>Colapso Global</title>
-    <desc>El caos reina en nuestro planeta, llueve fuego del cielo y las personas deben matar para sobrevivir. Un grupo de habitantes de Pleasent, Washington, liderados por el alcalde, busca un refugio en un lugar elevado. Mientras la Tierra empieza a quebrarse, entre avalanchas, volcanes y motines, la caravana se enfrenta a un viaje por carretera en un paisaje postapocalíptico que nunca olvidarán.</desc>
-  </programme>
-  <programme channel="cine-friki" start="20261205075019 +0100" stop="20261205093404 +0100">
+  <programme channel="cine-friki" start="20261205075348 +0100" stop="20261205093733 +0100">
     <title>Top Gunner</title>
     <desc>Los graduados de una remota base de las Fuerzas Aéreas estadounidenses deben proteger un arma biológica de edición genética de los militares rusos, que están desesperados por hacerse con el agente vírico a cualquier precio.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261205093405 +0100" stop="20261205112248 +0100">
+  <programme channel="cine-friki" start="20261205093734 +0100" stop="20261205112617 +0100">
     <title>Sherlock Holmes</title>
     <desc>El famoso detective de Sir Arthur Conan Doyle se enfrenta al desafío definitivo cuando enormes monstruos atacan Londres</desc>
   </programme>
-  <programme channel="cine-friki" start="20261205112249 +0100" stop="20261205132521 +0100">
+  <programme channel="cine-friki" start="20261205112618 +0100" stop="20261205132850 +0100">
     <title>Beowul: la leyenda vikinga</title>
     <desc>Danemark, VIᵉ siècle. Le roi danois Hrothgar et ses guerriers tuent un troll dont le fils, Grendel, jure de se venger.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261205132522 +0100" stop="20261205151408 +0100">
+  <programme channel="cine-friki" start="20261205132851 +0100" stop="20261205151736 +0100">
     <title>Triassic World</title>
     <desc>Los científicos consiguen dar vida a los dinosaurios para extraer sus órganos y salvar a los humanos. Pero cuando las criaturas escapan, los científicos tienen que luchar por sus vidas.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261205151409 +0100" stop="20261205170138 +0100">
+  <programme channel="cine-friki" start="20261205151737 +0100" stop="20261205170506 +0100">
     <title>County Line</title>
     <desc>El rudo y directo exmarine Alden Rockwell ha perdido su reelección como sheriff del condado de Maksville. A regañadientes, se adapta a la jubilación, aceptando que Preston, un policía carismático y más hábil políticamente—alguien a quien él mismo entrenó—ha ocupado su lugar. La esposa de Alden ha fallecido y, aún de luto, pasa la mayor parte del tiempo cuidando a las gallinas, cerdos y mascotas que ella amaba en su granja. Ni siquiera su hija Ember, quien sigue sus pasos en el ejército y está a punto de ser desplegada, logra sacarlo de su apatía. Su buen amigo, el sheriff Clint Thorne, ha sido reelegido en el vecino condado de York. Alden y Clint tienen una larga historia juntos,...</desc>
   </programme>
-  <programme channel="cine-friki" start="20261205170139 +0100" stop="20261205185453 +0100">
+  <programme channel="cine-friki" start="20261205170507 +0100" stop="20261205185821 +0100">
     <title>Adormidera</title>
     <desc>Una historia ficticia ambientada a finales del siglo XIV sobre un grupo de cinco soldados que regresan a casa después de la batalla. Durante su viaje de regreso a través de diferentes tierras, hambrientos y exhaustos, piden comida y alojamiento por la noche en un fuerte. Dentro del fuerte experimentan comportamientos peculiares, y mientras cuatro de los soldados deciden ignorarlo, Tristan no puede evitar involucrarse, aunque el problema es que va un paso demasiado lejos.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261205185454 +0100" stop="20261205205240 +0100">
+  <programme channel="cine-friki" start="20261205185822 +0100" stop="20261205205608 +0100">
     <title>Rendel: Cycle of Revenge</title>
     <desc>Cuando Smiley - Christopher Cox - se hace cargo de la Vala Drug Corporation a la sombra de su difunto abuelo Edward Cox, un justiciero enmascarado, Rendel, se venga del asesinato de su familia.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261205205241 +0100" stop="20261205225612 +0100">
+  <programme channel="cine-friki" start="20261205205609 +0100" stop="20261205225940 +0100">
     <title>Rendel: Dark Vengeance</title>
     <desc>La película Rendel cuenta la historia de un hombre cegado por su deseo de venganza y odio. Aunque Rendel puede considerarse un superhéroe, es más oscuro que los representantes tradicionales del género. La película se desarrolla en una versión ficticia de la ciudad finlandesa de Mikkeli.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261205225613 +0100" stop="20261206003849 +0100">
+  <programme channel="cine-friki" start="20261205225941 +0100" stop="20261206004217 +0100">
     <title>Fall of Hyperion</title>
     <desc>Un científico de la NASA descubre que su estación espacial tripulada ha sido alcanzada por un meteoro. La estación ahora se apresura hacia Los Ángeles, llevando consigo un reactor nuclear secreto, poniendo en riesgo millones de vidas.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261206003850 +0100" stop="20261206031502 +0100">
-    <title>El joven detective Dee</title>
-    <desc>China, año 665 d.C. La dinastía Tang está siendo amenazada por el reino coreano de Buyeo. Por ello, se envían barcos de guerra como advertencia. Sin embargo, la flota queda reducida a cenizas antes de llegar a su destino, supuestamente por el ataque del Dragón del Mar. La emperatriz ordena resolver el misterio de la desaparición de la flota de forma inmediata. El joven Dee llega ese mismo día para ocupar un puesto en el Departamento de Justicia.</desc>
+  <programme channel="cine-friki" start="20261206004218 +0100" stop="20261206025222 +0100">
+    <title>Asalto al Cine</title>
+    <desc>Unos jóvenes en México planean un atraco a un cine, sin saber que sus vidas van a cambiar drásticamente tras el crimen.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261206031503 +0100" stop="20261206051150 +0100">
-    <title>War of the world annihilation</title>
-    <desc>Tras una dura invasión alienígena, la única esperanza de supervivencia de una madre y su hijo reside en descubrir una verdad impensable.</desc>
+  <programme channel="cine-friki" start="20261206025223 +0100" stop="20261206051040 +0100">
+    <title>Gagarin, Pionero del Espacio</title>
+    <desc>El 12 de abril de 1961, el cosmonauta soviético Yuri Gagarin despegó en un cohete Vostok y orbitó alrededor de la Tierra durante 108 minutos. Seleccionado entre más de tres mil pilotos de combate de toda la Unión Soviética, Gagarin tuvo que entrenarse rápidamente para realizar el viaje de su vida.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261206051151 +0100" stop="20261206072647 +0100">
+  <programme channel="cine-friki" start="20261206051041 +0100" stop="20261206072537 +0100">
     <title>Yatterman</title>
     <desc>La hermosa y ultra sexy Doronjo y sus malvados esbirros, sedientos de dinero, fama y poder, intentan recuperar los pedazos de una legendaria piedra con poderes misteriosos. Pero sus planes se verán interrumpidos por Gan, Ai y su fiel perro robot gigante, quienes iniciarán una frenética carrera contrarreloj para impedir que la gema caiga en manos de los villanos.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261206072648 +0100" stop="20261206091306 +0100">
+  <programme channel="cine-friki" start="20261206072538 +0100" stop="20261206091155 +0100">
     <title>Asesino de tiburones</title>
     <desc>Los servicios del asesino de tiburones Chase Walker han sido contratados por su hermano Jake, jefe de una banda criminal de la Costa Oeste. El trabajo: matar al tiburón de aleta negra que se tragó un valioso diamante durante una transacción entre bandas. Para vigilar a Chase, se alista a Jasmine, colega de Jake. Pero la relación entre Chase y Jasmine se profundiza con las amenazas de un jefe rival: llevarle el diamante o morir. Pronto, las lealtades cambiarán, y Chase aprenderá que confiar en la sangre es para tontos. Ahora, se enfrentan jefes contra jefes, hermanos contra hermanos y el hombre contra la naturaleza, mientras Chase se esfuerza por rescatar a Jasmine, salvar su propia vida y...</desc>
   </programme>
-  <programme channel="cine-friki" start="20261206091307 +0100" stop="20261206111238 +0100">
+  <programme channel="cine-friki" start="20261206091156 +0100" stop="20261206111127 +0100">
     <title>Sword of the Assassin</title>
     <desc>Nguyen Vu es el único sobreviviente de su familia, ejecutada por la emperatriz de Vietnam. Al descubrir que su familia podría haber sido incriminada por crímenes que no cometieron, se propone hacer justicia y limpiar el nombre de su familia.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261206111239 +0100" stop="20261206130835 +0100">
+  <programme channel="cine-friki" start="20261206111128 +0100" stop="20261206130725 +0100">
     <title>Corrupción policial</title>
     <desc>Un policía negro descubre una célula de vigilantes supremacistas blancos dentro de su departamento.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261206130836 +0100" stop="20261206150432 +0100">
+  <programme channel="cine-friki" start="20261206130726 +0100" stop="20261206150322 +0100">
     <title>A través del ojo</title>
     <desc>1976 es un año peligroso en el estrecho de Yucatán. Jack Hooks, un ex policía traicionado por su socio corrupto, es enviado a la cárcel por un delito relacionado con drogas que no cometió. Tras salir de prisión gracias a un acuerdo de libertad anticipada ofrecido por la DEA, se le asigna una misión de vida o muerte para acabar con el tráfico de drogas de su antiguo socio Frank Rossi y sus contactos.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261206150433 +0100" stop="20261206164722 +0100">
+  <programme channel="cine-friki" start="20261206150323 +0100" stop="20261206164611 +0100">
     <title>Kill 'Em All</title>
     <desc>Tras un tiroteo masivo, un misterioso desconocido (Van Damme) llega a un hospital local al borde de la muerte. Entonces, una banda extranjera se presenta descaradamente al hospital para cazarlo. Su enfermera, la única testigo superviviente del tiroteo posterior, debe enfrentarse a un interrogatorio del FBI que desvela una trama de intriga y venganza internacional. Con suficientes giros inesperados, KILL'EM ALL te mantendrá en vilo hasta el último disparo.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261206164723 +0100" stop="20261206182842 +0100">
+  <programme channel="cine-friki" start="20261206164612 +0100" stop="20261206182731 +0100">
     <title>12 horas</title>
     <desc>Sigue un juego de supervivencia en un mundo virtual similar a Matrix, enfrentando varios desafíos, incluido un monstruo aterrador.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261206182843 +0100" stop="20261206205417 +0100">
+  <programme channel="cine-friki" start="20261206182732 +0100" stop="20261206205307 +0100">
     <title>Skin</title>
     <desc>Un notorio skinhead se enamora de una mujer y sus tres hijas, y se somete a dolorosos tratamientos para eliminar los tatuajes que cubren todo su rostro y cuerpo, la representación física del odio que mostró al mundo durante más de la mitad de su vida. Basada en la historia real de Bryon Widner.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261206205418 +0100" stop="20261206224732 +0100">
+  <programme channel="cine-friki" start="20261206205308 +0100" stop="20261206224621 +0100">
     <title>Adormidera</title>
     <desc>Una historia ficticia ambientada a finales del siglo XIV sobre un grupo de cinco soldados que regresan a casa después de la batalla. Durante su viaje de regreso a través de diferentes tierras, hambrientos y exhaustos, piden comida y alojamiento por la noche en un fuerte. Dentro del fuerte experimentan comportamientos peculiares, y mientras cuatro de los soldados deciden ignorarlo, Tristan no puede evitar involucrarse, aunque el problema es que va un paso demasiado lejos.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261206224733 +0100" stop="20261207003359 +0100">
+  <programme channel="cine-friki" start="20261206224622 +0100" stop="20261207003248 +0100">
     <title>Infidelity in Suburbia</title>
     <desc>Casados desde hace casi diez años, Laura y Greg Halpern aún se aman, pero parecen no estar en sintonía en muchos aspectos: desde la crianza de su hijo Jamie, de siete años, hasta las prioridades en los gastos discrecionales —Laura quiere una cocina nueva, mientras que Greg se enfoca en lo que ella considera el pozo sin fondo de su velero—, pasando por la creencia de Laura de que Greg pasa demasiado tiempo en el trabajo y por su vida sexual. Greg cede ante Laura respecto a la cocina cuando conocen a Elliot Graverston, un contratista y navegante que se ofrece a hacer el proyecto a un precio reducido. Mira, la mejor amiga de Laura, le confiesa abiertamente que estaría dispuesta a engañar a...</desc>
   </programme>
-  <programme channel="cine-friki" start="20261207003400 +0100" stop="20261207022819 +0100">
-    <title>Truth or Die</title>
-    <desc>Un millonario ha sido brutalmente asesinado en su casa y se han llevado un valioso maletín de la caja de seguridad. Cuando el guardaespaldas del millonario regresa a la escena del crimen, se encuentra con tres testigos-sospechosos: el hijo del millonario, una joven aparentemente dulce y un mago bohemio. Los tres relatan las escenas del asesinato desde puntos de vista opuestos, cada uno con una versión diferente de quién cometió el crimen.</desc>
-  </programme>
-  <programme channel="cine-friki" start="20261207022820 +0100" stop="20261207041558 +0100">
-    <title>El Proyecto Supermente</title>
-    <desc>El proyecto Supermente es un programa secreto del gobierno en la guerra psicotrónica que sale mal. Ahora hay que eliminar a todos los involucrados. Huyendo por su vida, Jennifer Gaines debe descubrir quién ha robado la tecnología con planes de usarla para poner a Estados Unidos de rodillas. Cuando los desastres comienzan de verdad, el secreto más oscuro del experimento comienza a desvelarse.</desc>
-  </programme>
-  <programme channel="cine-friki" start="20261207041559 +0100" stop="20261207061054 +0100">
+  <programme channel="cine-friki" start="20261207003249 +0100" stop="20261207022024 +0100">
     <title>Exit Speed</title>
     <desc>Diez pasajeros de autobús quedan atrapados en un depósito de chatarra tras ser sacados de la carretera por unos motoristas. Para sobrevivir deben improvisar armas y tener las agallas suficientes para defenderse de los asesinos motoristas.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261207061055 +0100" stop="20261207075920 +0100">
-    <title>Catástrofe Inminente</title>
-    <desc>Una gran oleada de asteroides atraviesa el Sistema Solar provocando que la Tierra salga de su órbita y sufriendo una gran devastación. La única oportunidad para los supervivientes es que la fuerza del Sol recupere el control sobre la Tierra pero, aunque lo haga, la vida en el planeta habrá cambiado para siempre. Si alguien te dijera que el mundo se acabará mañana, ¿le creerías?</desc>
+  <programme channel="cine-friki" start="20261207022025 +0100" stop="20261207041315 +0100">
+    <title>Vacaciones en el Infierno</title>
+    <desc>Detenido y encarcelado en una prisión mexicana por tráfico de drogas, un hombre aprende a sobrevivir en este entorno hostil con la ayuda de un niño de 9 años.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261207075921 +0100" stop="20261207095435 +0100">
+  <programme channel="cine-friki" start="20261207041316 +0100" stop="20261207060639 +0100">
+    <title>American Yakuza</title>
+    <desc>Un agente americano del FBI es atraído por la mafia japonesa -la Yakuza- en esta película de acción.</desc>
+  </programme>
+  <programme channel="cine-friki" start="20261207060640 +0100" stop="20261207075556 +0100">
+    <title>12 Catástrofes</title>
+    <desc>El día que Jacey cumple 18 años empiezan a suceder cosas extrañas: el agua se vuelve roja, tornados aparecen de la nada y punzantes lanzas de hielo caen del cielo. Pronto se da cuenta que ella es la única que tiene el poder de detener la fatalidad inminente. Usando un antiguo libro de profecías mayas y con la ayuda de su padre, Jacey buscará la manera de frenar los doce desastres que han activado la cuenta atrás para el fin del mundo.</desc>
+  </programme>
+  <programme channel="cine-friki" start="20261207075557 +0100" stop="20261207095111 +0100">
     <title>Adormidera</title>
     <desc>Una historia ficticia ambientada a finales del siglo XIV sobre un grupo de cinco soldados que regresan a casa después de la batalla. Durante su viaje de regreso a través de diferentes tierras, hambrientos y exhaustos, piden comida y alojamiento por la noche en un fuerte. Dentro del fuerte experimentan comportamientos peculiares, y mientras cuatro de los soldados deciden ignorarlo, Tristan no puede evitar involucrarse, aunque el problema es que va un paso demasiado lejos.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261207095436 +0100" stop="20261207114953 +0100">
+  <programme channel="cine-friki" start="20261207095112 +0100" stop="20261207114629 +0100">
     <title>Los Supervivientes</title>
     <desc>Samuel, un hombre que vive en los Alpes italianos, decide ayudar a Chehreh, una mujer afgana, a llegar a Francia. Tendrán que enfrentarse a una naturaleza hostil y a la crueldad de los hombres que habitan este territorio.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261207114954 +0100" stop="20261207133824 +0100">
+  <programme channel="cine-friki" start="20261207114630 +0100" stop="20261207133500 +0100">
     <title>Exoplaneta Dune en Peligro</title>
     <desc>Una tripulación en misión para salvar una base abandonada en un planeta desértico se convierte en mortal cuando son acechados y atacados por los principales depredadores del planeta: gusanos de arena gigantes.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261207133825 +0100" stop="20261207153756 +0100">
+  <programme channel="cine-friki" start="20261207133501 +0100" stop="20261207153432 +0100">
     <title>Sword of the Assassin</title>
     <desc>Nguyen Vu es el único sobreviviente de su familia, ejecutada por la emperatriz de Vietnam. Al descubrir que su familia podría haber sido incriminada por crímenes que no cometieron, se propone hacer justicia y limpiar el nombre de su familia.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261207153757 +0100" stop="20261207172512 +0100">
+  <programme channel="cine-friki" start="20261207153433 +0100" stop="20261207172148 +0100">
     <title>Tren de Bala Abatido</title>
     <desc>En su viaje inaugural, el tren de alta velocidad más rápido del mundo está equipado con una bomba que explotará si desciende por debajo de las 200 mph.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261207172513 +0100" stop="20261207190549 +0100">
+  <programme channel="cine-friki" start="20261207172149 +0100" stop="20261207190225 +0100">
     <title>Fall of Hyperion</title>
     <desc>Un científico de la NASA descubre que su estación espacial tripulada ha sido alcanzada por un meteoro. La estación ahora se apresura hacia Los Ángeles, llevando consigo un reactor nuclear secreto, poniendo en riesgo millones de vidas.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261207190550 +0100" stop="20261207205609 +0100">
+  <programme channel="cine-friki" start="20261207190226 +0100" stop="20261207205245 +0100">
     <title>USS Seaviper</title>
     <desc>El submarino alemán, U-234, del puerto de Kiel está intercambiando carga con los japoneses. USS Seaviper debe localizar y detener este peligroso intercambio.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261207205610 +0100" stop="20261207224220 +0100">
+  <programme channel="cine-friki" start="20261207205246 +0100" stop="20261207223856 +0100">
     <title>Eye of the beast: El monstruo del lago</title>
     <desc>Un joven científico llega a un pequeño pueblo pesquero para luchar contra la criatura que vive bajo el agua.</desc>
   </programme>
-  <programme channel="cine-friki" start="20261207224221 +0100" stop="20261208002512 +0100">
+  <programme channel="cine-friki" start="20261207223857 +0100" stop="20261208002148 +0100">
     <title>Tomb Invader</title>
     <desc>La arqueóloga Alabama Channing es reclutada por un misterioso multimillonario para que le ayude a encontrar una antigua reliquia china. El mismo tesoro que buscaba su madre antes de desaparecer.</desc>
   </programme>
@@ -57805,11 +57409,11 @@ Open</desc>
     <sub-title>En casa con Tori</sub-title>
     <desc>Tori le organiza a su hijo de cinco años una épica fiesta de cumpleaños de Spiderman.</desc>
   </programme>
-  <programme channel="mytime-movie-network-spanish" start="20261205005710 +0100" stop="20261205024021 +0100">
+  <programme channel="mytime-movie-network-spanish" start="20261205005710 +0100" stop="20261205024022 +0100">
     <title>De Nuevo, el Amor</title>
     <desc>Una pareja al borde de una separación debe dejar a un lado sus diferencias para asistir a la boda de su hija.</desc>
   </programme>
-  <programme channel="mytime-movie-network-spanish" start="20261205024022 +0100" stop="20261205042542 +0100">
+  <programme channel="mytime-movie-network-spanish" start="20261205024023 +0100" stop="20261205042542 +0100">
     <title>La Sospechosa</title>
     <desc>Beth ha sido acusada de matar a su marido. Todos creen que es culpable, hasta que aparece Jerry, un investigador de una aseguradora que le da el beneficio de la duda.</desc>
   </programme>
@@ -57896,11 +57500,11 @@ Open</desc>
     <title>La Huida</title>
     <desc>Maggie y Lizzie son dos hermanas que se mudan a vivir con el nuevo marido de su madre. Pero, Maggie que es una joven problemática, huye de casa por culpa de su abusivo padrastro. Sin embargo, su madre hará todo lo posible por recuperarla.</desc>
   </programme>
-  <programme channel="mytime-movie-network-spanish" start="20261206120003 +0100" stop="20261206134504 +0100">
+  <programme channel="mytime-movie-network-spanish" start="20261206120003 +0100" stop="20261206134505 +0100">
     <title>Negociadora, A</title>
     <desc>Um agente do FBI tem que negociar com uma mulher que tem um hospital como seu refém para conseguir uma droga experimental.</desc>
   </programme>
-  <programme channel="mytime-movie-network-spanish" start="20261206134505 +0100" stop="20261206153039 +0100">
+  <programme channel="mytime-movie-network-spanish" start="20261206134506 +0100" stop="20261206153039 +0100">
     <title>Intrusos en Lake Pines</title>
     <desc>Una madre soltera restaura una casa y abre un B&amp;B pero un huésped con una agenda oculta rompe la paz.</desc>
   </programme>
@@ -57916,11 +57520,11 @@ Open</desc>
     <title>HerMagicalChristmas-feature-eng-spa</title>
     <desc>Info not available</desc>
   </programme>
-  <programme channel="mytime-movie-network-spanish" start="20261206204039 +0100" stop="20261206221554 +0100">
+  <programme channel="mytime-movie-network-spanish" start="20261206204039 +0100" stop="20261206221555 +0100">
     <title>Todo es relativo</title>
     <desc>Harry y Grace están enamorados, hasta que la madre de Grace pone patas arriba el mundo de Harry.</desc>
   </programme>
-  <programme channel="mytime-movie-network-spanish" start="20261206221555 +0100" stop="20261207000000 +0100">
+  <programme channel="mytime-movie-network-spanish" start="20261206221556 +0100" stop="20261207000000 +0100">
     <title>El secreto de Sally</title>
     <desc>Info not available</desc>
   </programme>
