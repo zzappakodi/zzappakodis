@@ -13518,12 +13518,12 @@
     <sub-title>Cómo Resolver Un Crimen</sub-title>
     <desc>El 11 de mayo de 1995, Marc Van Beers, un abogado fiscalista de Bruselas de 36 años, muere en un accidente de tráfico durante su luna de miel. Su esposa Aurore sale ilesa de la tragedia.</desc>
   </programme>
-  <programme channel="todo-crimen" start="20261211053827 +0100" stop="20261211064411 +0100">
+  <programme channel="todo-crimen" start="20261211053827 +0100" stop="20261211064410 +0100">
     <title>S01 : E06 Cómo Resolver Un Crimen - Cómo Resolver Un Crimen</title>
     <sub-title>Cómo Resolver Un Crimen</sub-title>
     <desc>El 29 de junio de 2012, Marina Ciampi, de 52 años, aparece muerta en su casa de Marsella.</desc>
   </programme>
-  <programme channel="todo-crimen" start="20261211064412 +0100" stop="20261211080928 +0100">
+  <programme channel="todo-crimen" start="20261211064411 +0100" stop="20261211080928 +0100">
     <title>S01 : E03 El Lector de Huesos - El Lector de Huesos</title>
     <sub-title>El Lector de Huesos</sub-title>
     <desc>Sacar a la luz huesos que se encuentran bajo tierra y cerrar historias de personas desaparecidas durante la Guerra Civil.</desc>
@@ -40003,8 +40003,9 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <desc>Rafa Márquez recuerda con nosotros su etapa en el Barça</desc>
   </programme>
   <programme channel="top-barca-es" start="20261210013329 +0100" stop="20261210020328 +0100">
-    <title>HIGHLIGHTS | Màlaga - Barça | Liga 2004/2005</title>
-    <desc>HIGHLIGHTS | Màlaga - Barça | Liga 2004/2005</desc>
+    <title>S200405 : E33 HIGHLIGHTS | Málaga - FC Barcelona | La Liga 2004-05 - LaLiga</title>
+    <sub-title>LaLiga</sub-title>
+    <desc>Disfruta del partido de la liga 2004-05 entre Málaga y Barça</desc>
   </programme>
   <programme channel="top-barca-es" start="20261210020329 +0100" stop="20261210030526 +0100">
     <title>S200910 : E90 TODOS LOS GOLES | Temporada 200910 - Todos los goles</title>
@@ -44316,1025 +44317,533 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Los asesinatos de Midsomer</sub-title>
     <desc>Conflictos surgen en Midsomer por Swanscombe House, revelando estafas, riñas y escándalos.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261207233814 +0100" stop="20261208000443 +0100">
-    <title>S01 : E92 Pagani Huayra Story - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>Z Pagani Huayra motyw wiatru miał rysować estetyczne linie samochodu i odzwierciedlać jego charakter. Huayra wydaje się agresywna, ale elegancka.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208000444 +0100" stop="20261208003201 +0100">
-    <title>S01 : E93 Morgan Plus 8 - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>The second generation of the BMW M6, a dream car between sports car and luxury. Also: with the C-X75, the Jaguar shows how the dynamic future could look like. And: after eight years the Morgan Plus 8 is back.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208003202 +0100" stop="20261208010153 +0100">
-    <title>S03 : E74 Rallye Le Jog - Classic Ride</title>
-    <sub-title>Classic Ride</sub-title>
-    <desc>The 1947 Triumph 1800 Roadster provides space for 5 fresh air fans. Also: Le Jog, the toughest classic car rally in Europe. A German women's team takes on the challenge in their VW Iltis. And: a charming oldie, the 1919 Wolseley Stellite.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208010154 +0100" stop="20261208012442 +0100">
-    <title>S01 : E16 Episode 16 - Trackmasters</title>
-    <sub-title>Trackmasters</sub-title>
-    <desc>In this episode we invite you to witness the progress of driver Uwe Nittle as he got ready for qualifying at the Truck Grand Prix.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208012443 +0100" stop="20261208014854 +0100">
-    <title>S01 : E08 Sabine Schmitz - Motorheads</title>
-    <sub-title>Motorheads</sub-title>
-    <desc>People called her the "Queen of the Nordschleife" when she used to drive her Porsche or BMW racing cars at the Nürburgring's famous Nordschleife. Sabine Schmitz was a successful racing driver before she took a career turn by working as a TV presenter.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208014855 +0100" stop="20261208021521 +0100">
-    <title>S01 : E14 Deutsche Tourenwagen Meisterschaft 1995 - Classic Races</title>
-    <sub-title>Classic Races</sub-title>
-    <desc>The 1995 Deutsche Tourenwagen Meisterschaft was exciting, tough and thrilling, with a strong international competition. Despite this great challenge, Mercedes driver Bernd Schneider dominated the race and won the title.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208021522 +0100" stop="20261208024624 +0100">
-    <title>S01 : E15 Le Mans 1952 - Classic Races</title>
-    <sub-title>Classic Races</sub-title>
-    <desc>Rok 1952 przyniósł kilka premier w legendarnym wyścigu wytrzymałościowym 24 godziny Le Mans. Po 22 latach Mercedes-Benz powrócił na słynny tor, a Ferrari po raz pierwszy użyło samochodów fabrycznego zespołu.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208024625 +0100" stop="20261208031533 +0100">
-    <title>S03 : E76 50 years of Opel KAD - Classic Ride</title>
-    <sub-title>Classic Ride</sub-title>
-    <desc>The year 1964 marked Opel's foray into the upper class market. The company presented its KAD series with the Kapitän, Admiral and Diplomat models, combining US design with solid German technology.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208031534 +0100" stop="20261208034528 +0100">
-    <title>S03 : E77 Convertibles for a Country Outing - Classic Ride</title>
-    <sub-title>Classic Ride</sub-title>
-    <desc>The BMW 507 Roadster was cherished by superstars like Elvis Presley. Today, the 150 HP sports car from 1955 is one of the most valuable classics of all time. Also: following the footsteps of the iconic Porsche brand in a 356 Cabrio.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208034529 +0100" stop="20261208041557 +0100">
-    <title>S01 : E17 Topless on the road - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>Convertibles suggest to the feeling of freedom while driving a car. We took a look at what Opel's Cascada and Adam convertible models had to offer. Also: what does the BMW 3 series Gran Turismo have in common with its bigger brother from the 5 series?</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208041558 +0100" stop="20261208044252 +0100">
-    <title>S01 : E14 Mechatronics - Made in ...</title>
-    <sub-title>Made in ...</sub-title>
-    <desc>Pleidelsheim, near Stuttgart. The Mechatronik company specialises in classics from Mercedes. Since 1997, engineers, electricians and mechanics has dedicated itself to the restoration and refinement of classic models.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208044253 +0100" stop="20261208050729 +0100">
-    <title>S01 : E15 MAN - Made in ...</title>
-    <sub-title>Made in ...</sub-title>
-    <desc>Machine works Augsburg Nuremberg, Incorporated. MAN, for short. The enterprise has existed for more than 250 years and is among the leading European manufacturers of commercial vehicles, engines and machines.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208050730 +0100" stop="20261208053729 +0100">
-    <title>S02 : E41 Charged! Electricity - not fuel - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>What happens with the range of electric cars if the stereo and heating are in continuous use? We tested Volkswagen's e-up! and Renault's Zoe in every-day situations. Also: the Opel's hybrid model Ampera. And: the BMW i3, the Bavarian electric hatchback.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208053730 +0100" stop="20261208060548 +0100">
-    <title>S01 : E26 Fascination offroad - 4x4</title>
-    <sub-title>4x4</sub-title>
-    <desc>We test drove the Rallye Defender and examined how a Jeep Wrangler with only few modifications can double in price. Also: how does the Fiat Panda 4x4 fare in Iceland? Also: Land Rover's Bowler Defender and Volvo's 6-wheeler, the Laplander.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208060549 +0100" stop="20261208063342 +0100">
-    <title>S01 : E27 All-Wheel-Drive on snow - 4x4</title>
-    <sub-title>4x4</sub-title>
-    <desc>We spent a day in snowy Austria with rally professional Niki Schelle in a Suzuki SX4 S-Cross. Also: why is the Mitsubishi Lancer Evolution perfect for drifting? And: Mercedes and Chrysler present their all-wheel concept cars.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208063343 +0100" stop="20261208070137 +0100">
-    <title>S01 : E94 Audi at Le Mans - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>At the 2012 Le Mans 24 Hours, Audi entered the R18 e-tron quattro for the first time. Also: the Porsche Cayenne GTS, the model between the S and the Turbo. And: the Mercedes-Benz CLS Shooting Brake.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208070138 +0100" stop="20261208072851 +0100">
-    <title>S01 : E95 AC Schnitzer ACS5 - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>Car tuner AC Schnitzer presents its ACS5 Sport model based on the BMW M5. Also: Audi's R8 models Coupe, Spyder and V10 Plus. And: a comparison between four super sports cars.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208072852 +0100" stop="20261208075713 +0100">
-    <title>S01 : E96 Red Bull Show Run - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>Red Bull takes a Formula One car on a city tour to promote the New Jersey Grand Prix. Also: Bentley proves that a V8 engine can also set elegant accents. And: McLaren presents the MP4-12 C Spider.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208075714 +0100" stop="20261208082646 +0100">
-    <title>S01 : E19 Class reunion - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>Rozpoczęliśmy dość niezwykły wyścig między S-pociągiem a Audi S3. Również: niektóre z najciekawszych momentów Targów Motoryzacyjnych w Szanghaju. A: Mercedes-Benz zainwestował dużo pieniędzy w lifting swojej klasy E, aby ustawić konkurentów na miejscu.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208082647 +0100" stop="20261208085212 +0100">
-    <title>S01 : E18 Episode 18 - Trackmasters</title>
-    <sub-title>Trackmasters</sub-title>
-    <desc>After the 24-hour race was over we left the Nuerburgring and moved to Büren, Germany, where the Raeder Motorsport company is based. They are famous for front-wheel drives with a great performance that put a lot of horsepower to the track.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208085213 +0100" stop="20261208091437 +0100">
-    <title>S01 : E10 Henry Ford - Motorheads</title>
-    <sub-title>Motorheads</sub-title>
-    <desc>Na początku XX wieku, pionier motoryzacji Henry Ford zrewolucjonizował świat produkcji samochodów, zakładając Ford Motor Company i wprowadzając technikę linii montażowej w swojej fabryce oraz ikoniczny model T.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208091438 +0100" stop="20261208094209 +0100">
-    <title>S01 : E18 Rally Munich-Marrakesh 1990 - Classic Races</title>
-    <sub-title>Classic Races</sub-title>
-    <desc>Extreme heat and treacherous water hazards weren't the only challenges that the amateur drivers at the Rally Munich-Marrakesh in 1990 had to face. This endeavour over more than 3,000 kilometres demanded everything from all the participants.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208094210 +0100" stop="20261208101313 +0100">
-    <title>S01 : E19 Porsche Carrera Cup 1990 - Classic Races</title>
-    <sub-title>Classic Races</sub-title>
-    <desc>1990 was an extremely thrilling year at the Porsche Carrera Cup, the fastest and most exciting one-make racing event. Porsche started with the new Carrera 2 Cup Coupe with 265hp generated by a powerful 6-cylinder engine.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208101314 +0100" stop="20261208104321 +0100">
-    <title>S03 : E82 Saalbach Classic 2014 - Classic Ride</title>
-    <sub-title>Classic Ride</sub-title>
-    <desc>At the 2014 Saalbach Classic rally 80 teams raced their automobile rarities through the Austrian Alps. In addition: rally legend Walter Röhrl in a Porsche 911 RSR at the Cologne-Ahrweiler rally. And: the infamous Group B vehicle category.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208104322 +0100" stop="20261208111254 +0100">
-    <title>S01 : E23 Feel the Power - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>The Ford Focus ST 5 Turnier and the Volvo V40 T5 R-Design in our comparison. Also: we put Mercedes-Benz' S-Class to the test. And: the Ariel Atom, ultimate accelleration and maximum corner speed in a car reduced to the bare minimum.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208111255 +0100" stop="20261208114038 +0100">
-    <title>S01 : E25 Innovations - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>Duel of the city runabouts: the Audi A1 Quattro versus the Renault Clio RS. Also: the Morgan Plus 8 roadster with its combination of retro design and modern tech. And: the Swiss think-tank Rinspeed's vision of tomorrow's big city traffic.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208114039 +0100" stop="20261208120834 +0100">
-    <title>S01 : E19 PG Bikes - Made in ...</title>
-    <sub-title>Made in ...</sub-title>
-    <desc>A plain, industrial building in the Bavarian town of Regensburg. It's the home of the most innovative German bike workshop: PG Bikes. Regensburg develops and produces electric bikes, with retro-appearance.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208120835 +0100" stop="20261208123456 +0100">
-    <title>S01 : E20 Knaus-Tabbert - Made in ...</title>
-    <sub-title>Made in ...</sub-title>
-    <desc>Knaus-Tabbert in Jandelsbrunn/Bavaria is one of the leading manufacturers of high-quality caravans and motor homes.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208123457 +0100" stop="20261208130525 +0100">
-    <title>S02 : E45 Hot, hotter, hot hatches - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>Audi introduced their powerful compact car S1 in 2014. In the 1980s, the company already used this model name for their champion car at the Pikes Peak Race. Also: the Mercedes-AMG A 45 vs. the Audi S3. And: Peugeot's compact power pack, the 208 GTI.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208130526 +0100" stop="20261208133246 +0100">
-    <title>S02 : E46 Front-wheel driven power models - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>The Renault Megane R.S. was long regarded as the benchmark among sporty front-wheel driven cars, but the competition doesn't sleep. Peugeot sent their RCZ-R and Seat the Leon Cupra 280 to the race.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208133247 +0100" stop="20261208140311 +0100">
-    <title>S01 : E30 Extreme offroad cars - 4x4</title>
-    <sub-title>4x4</sub-title>
-    <desc>We present some of the more extreme specimens in the offroad world: a Fiat Panda monster truck, a Ford Raptor, a conversion of a Mercedes G-class Edition, a modified Volkswagen Touareg, a Jeep Grand Cherokee SRT8 and the Fiat Panda Cross.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208140312 +0100" stop="20261208143421 +0100">
-    <title>S01 : E31 Luxury All Wheelers - 4x4</title>
-    <sub-title>4x4</sub-title>
-    <desc>The luxury SUV Infiniti QX70 doesn't need to shy away from a comparison with the Porsche Panamera Turbo S. Also: the unveiling of the Land Rover Discovery Vision Concept in New York. And: test driving the Volkswagen Touareg V6 TDI Terrain Tech.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208143422 +0100" stop="20261208150359 +0100">
-    <title>S02 : E100 Paris Motor Show 2012 - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>Na Salon Samochodowy w Paryżu 2012 Aston Martin wykorzystał okazję, aby uczcić 100-lecie marki. Inne prezentowane samochody to Maserati GranCabrio, Bentley GT3, koncepcja sportowego samochodu Peugeot Onyx oraz McLaren P1.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208150400 +0100" stop="20261208153329 +0100">
-    <title>S02 : E101 40 Years of BMW M - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>Several years ago, BMW celebrated the 40th anniversary of their successful M GmbH subsidiary. It all began in 1972 with the introduction of the BMW M1. Still today, the M models are the go-to for car enthusiasts.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208153330 +0100" stop="20261208160302 +0100">
-    <title>S02 : E103 Asian Bestsellers - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>The Lexus IS-F, Nissan's GTR and Juke R and the Infiniti FX 50 are rather exotic models. Not only the futuristic design but also the performance of these Asian power packs made European car manufacturers quiver in their boots.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208160303 +0100" stop="20261208162551 +0100">
-    <title>S01 : E16 Episode 16 - Trackmasters</title>
-    <sub-title>Trackmasters</sub-title>
-    <desc>In this episode we invite you to witness the progress of driver Uwe Nittle as he got ready for qualifying at the Truck Grand Prix.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208162552 +0100" stop="20261208165003 +0100">
-    <title>S01 : E08 Sabine Schmitz - Motorheads</title>
-    <sub-title>Motorheads</sub-title>
-    <desc>People called her the "Queen of the Nordschleife" when she used to drive her Porsche or BMW racing cars at the Nürburgring's famous Nordschleife. Sabine Schmitz was a successful racing driver before she took a career turn by working as a TV presenter.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208165004 +0100" stop="20261208171630 +0100">
-    <title>S01 : E14 Deutsche Tourenwagen Meisterschaft 1995 - Classic Races</title>
-    <sub-title>Classic Races</sub-title>
-    <desc>The 1995 Deutsche Tourenwagen Meisterschaft was exciting, tough and thrilling, with a strong international competition. Despite this great challenge, Mercedes driver Bernd Schneider dominated the race and won the title.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208171631 +0100" stop="20261208174731 +0100">
-    <title>S01 : E15 Le Mans 1952 - Classic Races</title>
-    <sub-title>Classic Races</sub-title>
-    <desc>The year 1952 saw several premieres at the legendary 24-hour endurance race of Le Mans. After 22 years Mercedes-Benz returned to the famous circuit, and Ferrari started to use factory works team cars for the first time.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208174732 +0100" stop="20261208181640 +0100">
-    <title>S03 : E76 50 years of Opel KAD - Classic Ride</title>
-    <sub-title>Classic Ride</sub-title>
-    <desc>The year 1964 marked Opel's foray into the upper class market. The company presented its KAD series with the Kapitän, Admiral and Diplomat models, combining US design with solid German technology.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208181641 +0100" stop="20261208184635 +0100">
-    <title>S03 : E77 Convertibles for a Country Outing - Classic Ride</title>
-    <sub-title>Classic Ride</sub-title>
-    <desc>The BMW 507 Roadster was cherished by superstars like Elvis Presley. Today, the 150 HP sports car from 1955 is one of the most valuable classics of all time. Also: following the footsteps of the iconic Porsche brand in a 356 Cabrio.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208184636 +0100" stop="20261208191704 +0100">
-    <title>S01 : E17 Topless on the road - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>Convertibles suggest to the feeling of freedom while driving a car. We took a look at what Opel's Cascada and Adam convertible models had to offer. Also: what does the BMW 3 series Gran Turismo have in common with its bigger brother from the 5 series?</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208191705 +0100" stop="20261208194359 +0100">
-    <title>S01 : E14 Mechatronics - Made in ...</title>
-    <sub-title>Made in ...</sub-title>
-    <desc>Pleidelsheim, near Stuttgart. The Mechatronik company specialises in classics from Mercedes. Since 1997, engineers, electricians and mechanics has dedicated itself to the restoration and refinement of classic models.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208194400 +0100" stop="20261208200836 +0100">
-    <title>S01 : E15 MAN - Made in ...</title>
-    <sub-title>Made in ...</sub-title>
-    <desc>Machine works Augsburg Nuremberg, Incorporated. MAN, for short. The enterprise has existed for more than 250 years and is among the leading European manufacturers of commercial vehicles, engines and machines.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208200837 +0100" stop="20261208203836 +0100">
-    <title>S02 : E41 Charged! Electricity - not fuel - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>What happens with the range of electric cars if the stereo and heating are in continuous use? We tested Volkswagen's e-up! and Renault's Zoe in every-day situations. Also: the Opel's hybrid model Ampera. And: the BMW i3, the Bavarian electric hatchback.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208203837 +0100" stop="20261208210732 +0100">
-    <title>S02 : E42 The second generation - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>Some cars' first generation model is so convincing that a second is a no-brainer. We examined the second-generation Nissan Qashqai, Volvo XC70 and Suzuki Sx4 S-Cross in order to see which manufacturers succeeded with their make-over.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208210733 +0100" stop="20261208213551 +0100">
-    <title>S01 : E26 Fascination offroad - 4x4</title>
-    <sub-title>4x4</sub-title>
-    <desc>We test drove the Rallye Defender and examined how a Jeep Wrangler with only few modifications can double in price. Also: how does the Fiat Panda 4x4 fare in Iceland? Also: Land Rover's Bowler Defender and Volvo's 6-wheeler, the Laplander.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208213552 +0100" stop="20261208220345 +0100">
-    <title>S01 : E27 All-Wheel-Drive on snow - 4x4</title>
-    <sub-title>4x4</sub-title>
-    <desc>We spent a day in snowy Austria with rally professional Niki Schelle in a Suzuki SX4 S-Cross. Also: why is the Mitsubishi Lancer Evolution perfect for drifting? And: Mercedes and Chrysler present their all-wheel concept cars.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208220346 +0100" stop="20261208223138 +0100">
-    <title>S01 : E94 Audi at Le Mans - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>At the 2012 Le Mans 24 Hours, Audi entered the R18 e-tron quattro for the first time. Also: the Porsche Cayenne GTS, the model between the S and the Turbo. And: the Mercedes-Benz CLS Shooting Brake.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208223139 +0100" stop="20261208225852 +0100">
-    <title>S01 : E95 AC Schnitzer ACS5 - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>Car tuner AC Schnitzer presents its ACS5 Sport model based on the BMW M5. Also: Audi's R8 models Coupe, Spyder and V10 Plus. And: a comparison between four super sports cars.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208225853 +0100" stop="20261208232716 +0100">
-    <title>S01 : E96 Red Bull Show Run - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>Red Bull takes a Formula One car on a city tour to promote the New Jersey Grand Prix. Also: Bentley proves that a V8 engine can also set elegant accents. And: McLaren presents the MP4-12 C Spider.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208232717 +0100" stop="20261208235649 +0100">
-    <title>S01 : E19 Class reunion - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>We started a rather unusual race between an S-train and an Audi S3. Also: some of the highlights of the Shanghai Auto Show. And: Mercedes-Benz invested a lot of money in the facelift of their E-Class in order to put their competitors in place.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261208235650 +0100" stop="20261209002328 +0100">
-    <title>S01 : E17 Episode 17 - Trackmasters</title>
-    <sub-title>Trackmasters</sub-title>
-    <desc>The RCN Challenge is the ultimate BMW driving experience. We also paid a visit to the Devils Diner, the track's indoor meeting place for drivers.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209002329 +0100" stop="20261209005256 +0100">
-    <title>S01 : E09 Prince Leopold von Bayern - Motorheads</title>
-    <sub-title>Motorheads</sub-title>
-    <desc>Coming from a famous noble family, Prince Leopold of Bavaria started a career as a rally driver in the 1960s before switching to touring cars. He successfully took part in several international races for the Porsche and BMW brands.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209005257 +0100" stop="20261209012335 +0100">
-    <title>S01 : E16 Rally Sport 1983 - Classic Races</title>
-    <sub-title>Classic Races</sub-title>
-    <desc>In 1983 Audi introduced the Quattro 4x4 drive to the rally world, adding a new dimension to rally racing. The races became tougher and more brutal. The strain on drivers, vehicles and mechanics alike was extremely intense.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209012336 +0100" stop="20261209015407 +0100">
-    <title>S01 : E17 Rallye Sport 1984 - Classic Races</title>
-    <sub-title>Classic Races</sub-title>
-    <desc>In Europe and Africa in 1984, the rally veterans and drifting artists, Hannu Mikkola, Walter Roehrl, Bjoern Waldegaard, Marku Alen and the rally amazon, Michele Mouton, fought fiercly for the World Championship title.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209015408 +0100" stop="20261209022451 +0100">
-    <title>S03 : E78 Iconic Racing Classics - Classic Ride</title>
-    <sub-title>Classic Ride</sub-title>
-    <desc>Cars like the Ford GT 40, the Jaguar D-Type or the Mercedes 300 SL wrote history on the race track and now break records at auctions. A sumptuously restored 300 SL will start at the most famous classic car rally in the world, the Mille Miglia.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209022452 +0100" stop="20261209025510 +0100">
-    <title>S01 : E20 Tuning World - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>For more than 20 years the Tuning World Bodensee has been one of the top events in the European car tuning scene. Also: with their i-models BMW started to explore alternative drive technologies. And: taking the Nissan Leaf to Oslo.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209025511 +0100" stop="20261209032115 +0100">
-    <title>S01 : E16 Volkswagen Beetle - Made in ...</title>
-    <sub-title>Made in ...</sub-title>
-    <desc>A success story that was made in Germany: The Volkswagen Beetle. No other car has ever moved the masses so much, both in distances, as well as emotions.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209032116 +0100" stop="20261209034836 +0100">
-    <title>S01 : E18 Schuberth Helmets - Made in ...</title>
-    <sub-title>Made in ...</sub-title>
-    <desc>The death rate  for motorcycle accidents in Germany has steadily declined, due to the improved quality of safety-helmets. A significant role in these developments has been played by the helmet producer Schuberth.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209034837 +0100" stop="20261209042031 +0100">
-    <title>S02 : E43 More power - less consumption - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>Chip tuning promises more power with less fuel consumption. We sent two identical BMWs on a road trip in order to see the effects of this manipulation. Also: does the SkyActiv technology improve the Mazda 3's efficiency? And: shock absorbers by Koni.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209042032 +0100" stop="20261209044848 +0100">
-    <title>S02 : E44 The battle - cheap vs. Expensive - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>The Dacia Logan MCV is a very affordable station wagon. We made a cheap vs. expensive comparison between the Logan and the Golf Variant, the supermini cars Audi A1 quattro and Renault Clio R.S. and the Korean SUVs SsangYong Rexton and Hyundai Santa Fe.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209044849 +0100" stop="20261209051833 +0100">
-    <title>S01 : E28 Rallye Fun - 4x4</title>
-    <sub-title>4x4</sub-title>
-    <desc>Pokażemy, jak świetnie bawić się na szutrowych drogach w Subaru WRX STI. Także: w latach 90-tych Ford odniósł sukces w zawodach rajdowych z Fordem Escort RS Cosworth. A także: Volkswagen Polo WRC pokazuje swoje umiejętności 4x4.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209051834 +0100" stop="20261209054715 +0100">
-    <title>S01 : E29 All-Wheel-Drive on station wagons - 4x4</title>
-    <sub-title>4x4</sub-title>
-    <desc>The Skoda Octavia, the Opel Insignia Country Tourer, the Subaru Outback, the Audi S4 allroad quattro and the Seat Leon x-perience want to be more than roomy family cars. Their offroad features show that it doesn't always have to be an SUV.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209054716 +0100" stop="20261209061642 +0100">
-    <title>S01 : E97 British Car Empire - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>The McLaren MP4-12C isn't just a high-performance sports car, it can also be used as an everyday car - for those who can afford it. In addition: a Rolls Royce Silver Cloud that is covered with Swarowski crystals. Also: the Jaguar XFR and Lotus Evora S.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209061643 +0100" stop="20261209064617 +0100">
-    <title>S01 : E98 Ferrari - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>Ferrari cars are legendary. We took a look at this brand's history. In addition: at the Ferrari Challenge, owners get the chance to show off their beloved wheels and let them run. And: the grand tourer Ferrari FF.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209064618 +0100" stop="20261209071610 +0100">
-    <title>S01 : E99 AMG - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>The letters AMG sound rather magical in the ears of car enthusiasts. We took a look at some of the company's construction and racing history, their recent creations like the ML 63 SUV, as well as their "Black Series" range of vehicles.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209071611 +0100" stop="20261209074647 +0100">
-    <title>S01 : E21 All New! - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>Obchodząc rocznicę Porsche 911, przyglądamy się historii tego ikonicznego modelu. Ponadto: pierwszy na świecie produkowany seryjnie hybrydowy pojazd plug-in z silnikiem diesla, Volvo V60. A także: środki bezpieczeństwa w świecie samochodów, od pasów bezpieczeństwa po testy zderzeniowe.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209074648 +0100" stop="20261209081607 +0100">
-    <title>S03 : E79 Classic Technology Carriers - Classic Ride</title>
-    <sub-title>Classic Ride</sub-title>
-    <desc>We followed the restoration of the unique Bayer K67 research vehicle, the first all-plastic car in the world, developed in 1967 by the pharmaceutical giant Bayer.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209081608 +0100" stop="20261209084411 +0100">
-    <title>S01 : E12 Episode 12 - Trackmasters</title>
-    <sub-title>Trackmasters</sub-title>
-    <desc>Once again it was time for the VLN Endurance Racing Championship. While the drivers were doing their test laps, we had a look behind the scenes and explored what went on in the pit lanes.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209084412 +0100" stop="20261209090839 +0100">
-    <title>S01 : E01 Ferruccio Lamborghini - Motorheads</title>
-    <sub-title>Motorheads</sub-title>
-    <desc>In 1964, Ferruccio Lamborghini set himself the goal to build the best sports cars in the world, a bold move, being located only a few kilometers from Ferrari.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209090840 +0100" stop="20261209093717 +0100">
-    <title>S01 : E05 Touring Car Grand Prix Argentina 1964 - Classic Races</title>
-    <sub-title>Classic Races</sub-title>
-    <desc>Tropical temperatures, clouds of dust and breathtaking curves were some of the many challenges for man and machine during the 1964 Touring Car Grand Prix in Argentina. This race took the Mercedes brand to the top of the international racing teams.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209093718 +0100" stop="20261209100527 +0100">
-    <title>S01 : E06 The 1994 Indy 500 - Classic Races</title>
-    <sub-title>Classic Races</sub-title>
-    <desc>The Indy 500 is one of the most spectacular racing events in the world. More than 400.000 spectators watch this mixture of show and motorsports competition at the Indianapolis Motor Speedway each year. We take a look back at the 1994 Indy 500.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209100528 +0100" stop="20261209103429 +0100">
-    <title>S03 : E65 Forgotten Car Brands - Classic Ride</title>
-    <sub-title>Classic Ride</sub-title>
-    <desc>At the end of the 1960s, under adverse conditions, Heinz Melkus built the GDR's only sports car, the Melkus RS 1000 with lightweight plastic bodywork and gullwing doors. Also: Audi resurrects the Wanderer streamline racing cars.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209103430 +0100" stop="20261209110245 +0100">
-    <title>S03 : E66 Space Savers - Classic Ride</title>
-    <sub-title>Classic Ride</sub-title>
-    <desc>The Volkswagen Samba transforms from pack mule into high-priced classic. And: a former letter box with 37 seats. The 1962 'Graf and Stift' post bus now takes tourists to their hotel.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209110246 +0100" stop="20261209113122 +0100">
-    <title>S01 : E07 To the Top! - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>The Audi Sport Quattro S1 was a rally legend. We checked how the company's series vehicle A1 Quattro fares in comparison. Also: the Stuck brothers take the Ford Focus ST to the test track. And: the spacey, but cute electric microcar Renault Twizy.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209113123 +0100" stop="20261209120244 +0100">
-    <title>S01 : E08 Ready for Action - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>Behind the scenes of some of the exciting stunts at Action Concept, the biggest action movie production company in Europe. Also: Johannes and Ferdinand Stuck with the BMW Alpina D5 Twin Turbo at the test track. And: the Volkswagen Up city car.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209120245 +0100" stop="20261209122934 +0100">
-    <title>S01 : E05 BMW sustainability - Made in ...</title>
-    <sub-title>Made in ...</sub-title>
-    <desc>By putting a lot of thought into their production process BMW drastically reduce their amount of waste. Production in the the Rolls-Royce facility in Goodwood, which also belongs to BMW, is based on the same principles of sustainability and efficiency.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209122935 +0100" stop="20261209125347 +0100">
-    <title>S01 : E07 Kiekert - Made in ...</title>
-    <sub-title>Made in ...</sub-title>
-    <desc>The German company Kiekert is a supplier for locking systems and the market leader in side door locks. Their products keep cars secure against theft, prevent doors from opening while driving and have a life-saving function in case of an accident.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209125348 +0100" stop="20261209132521 +0100">
-    <title>S01 : E16 Wildly through the desert - 4x4</title>
-    <sub-title>4x4</sub-title>
-    <desc>BMW and the German racing team X-Raid take part in the Dakar Rally with a transformed Mini Countryman. Also: the Mercedes G63 AMG 6x6, a 6-wheel off-road monster. And: the Kia Sportage feels both at home in the rocky terrain of Sicily and the city.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209132522 +0100" stop="20261209135520 +0100">
-    <title>S01 : E17 Trendy City - SUVs - 4x4</title>
-    <sub-title>4x4</sub-title>
-    <desc>City-SUVs are the latest trend in the automotive world. The Subaru XV shows its offroad skills, and the Nissan Juke is taken to the race track in Dubai. And: the Mercedes-AMG and the Audi RS Q3 GLA face each other in the mountains.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209135521 +0100" stop="20261209142512 +0100">
-    <title>S02 : E33 Sportscars for the Masses - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>The Ford Mustang has been an icon for decades. What makes this car so special? In addition: the Nissan 370 Z Nismo is half as expensive as a Porsche 911, but its power is on par with the German flagship. And: the 7th generation Volkswagen Golf GTI and R.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209142513 +0100" stop="20261209145358 +0100">
-    <title>S02 : E34 The Advantages of All-wheel Drive - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>We took the all-wheel model of the Mazda CX-5 off the road in order to test its terrain capabilities. In addition: what does the third generation of BMW's so-called SAV X5 have to offer? And: Kia's compact SUV, the Sportage.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209145359 +0100" stop="20261209152038 +0100">
-    <title>S01 : E80 Ferrari FF - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>The Ferrari Four, also called Ferrari FF, is the first four-wheel family car from Maranello. Also: the BMW M5 shines both as a family and business car. And: the Mercedes-Benz SL is a roadster drivers' dream.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209152039 +0100" stop="20261209154716 +0100">
-    <title>S01 : E81 Porsche Cayman R - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>Nie tylko fani Porsche będą lubić najbardziej sportowy model Cayman. Również: Juke-R, Nissan połączył sportowy samochód GT-R i crossover. A: BMW G-Power to najszybsze kombi na tej planecie.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209154717 +0100" stop="20261209161442 +0100">
-    <title>S01 : E82 Bugatti Galibier - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>Despite its size the Audi A1 MTM is a real high speed monster. Also: the Bugatti Galibier is one of the fastest sedans in the world. And: only 77 units worldwide, the exclusive Aston Martin One-77.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209161443 +0100" stop="20261209164121 +0100">
-    <title>S01 : E17 Episode 17 - Trackmasters</title>
-    <sub-title>Trackmasters</sub-title>
-    <desc>The RCN Challenge is the ultimate BMW driving experience. We also paid a visit to the Devils Diner, the track's indoor meeting place for drivers.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209164122 +0100" stop="20261209171049 +0100">
-    <title>S01 : E09 Prince Leopold von Bayern - Motorheads</title>
-    <sub-title>Motorheads</sub-title>
-    <desc>Coming from a famous noble family, Prince Leopold of Bavaria started a career as a rally driver in the 1960s before switching to touring cars. He successfully took part in several international races for the Porsche and BMW brands.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209171050 +0100" stop="20261209174128 +0100">
-    <title>S01 : E16 Rally Sport 1983 - Classic Races</title>
-    <sub-title>Classic Races</sub-title>
-    <desc>In 1983 Audi introduced the Quattro 4x4 drive to the rally world, adding a new dimension to rally racing. The races became tougher and more brutal. The strain on drivers, vehicles and mechanics alike was extremely intense.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209174129 +0100" stop="20261209181200 +0100">
-    <title>S01 : E17 Rallye Sport 1984 - Classic Races</title>
-    <sub-title>Classic Races</sub-title>
-    <desc>In Europe and Africa in 1984, the rally veterans and drifting artists, Hannu Mikkola, Walter Roehrl, Bjoern Waldegaard, Marku Alen and the rally amazon, Michele Mouton, fought fiercly for the World Championship title.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209181201 +0100" stop="20261209184244 +0100">
-    <title>S03 : E78 Iconic Racing Classics - Classic Ride</title>
-    <sub-title>Classic Ride</sub-title>
-    <desc>Samochody takie jak Ford GT 40, Jaguar D-Type czy Mercedes 300 SL zapisały się w historii torów wyścigowych i teraz biją rekordy na aukcjach. Starannie odrestaurowany 300 SL weźmie udział w najsłynniejszym rajdzie samochodów klasycznych na świecie, Mille Miglia.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209184245 +0100" stop="20261209191303 +0100">
-    <title>S01 : E20 Tuning World - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>For more than 20 years the Tuning World Bodensee has been one of the top events in the European car tuning scene. Also: with their i-models BMW started to explore alternative drive technologies. And: taking the Nissan Leaf to Oslo.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209191304 +0100" stop="20261209193910 +0100">
-    <title>S01 : E16 Volkswagen Beetle - Made in ...</title>
-    <sub-title>Made in ...</sub-title>
-    <desc>A success story that was made in Germany: The Volkswagen Beetle. No other car has ever moved the masses so much, both in distances, as well as emotions.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209193911 +0100" stop="20261209200631 +0100">
-    <title>S01 : E18 Schuberth Helmets - Made in ...</title>
-    <sub-title>Made in ...</sub-title>
-    <desc>The death rate  for motorcycle accidents in Germany has steadily declined, due to the improved quality of safety-helmets. A significant role in these developments has been played by the helmet producer Schuberth.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209200632 +0100" stop="20261209203824 +0100">
-    <title>S02 : E43 More power - less consumption - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>Chip tuning promises more power with less fuel consumption. We sent two identical BMWs on a road trip in order to see the effects of this manipulation. Also: does the SkyActiv technology improve the Mazda 3's efficiency? And: shock absorbers by Koni.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209203825 +0100" stop="20261209210641 +0100">
-    <title>S02 : E44 The battle - cheap vs. Expensive - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>The Dacia Logan MCV is a very affordable station wagon. We made a cheap vs. expensive comparison between the Logan and the Golf Variant, the supermini cars Audi A1 quattro and Renault Clio R.S. and the Korean SUVs SsangYong Rexton and Hyundai Santa Fe.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209210642 +0100" stop="20261209213628 +0100">
-    <title>S01 : E28 Rallye Fun - 4x4</title>
-    <sub-title>4x4</sub-title>
-    <desc>We show how to have a lot of fun on gravel roads in a Subaru WRX STI. Also: in the 1990s, Ford had a successful go at rally competitions with the Ford Escort RS Cosworth. And: the Volkswagen Polo WRC shows its 4x4 skills.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209213629 +0100" stop="20261209220510 +0100">
-    <title>S01 : E29 All-Wheel-Drive on station wagons - 4x4</title>
-    <sub-title>4x4</sub-title>
-    <desc>The Skoda Octavia, the Opel Insignia Country Tourer, the Subaru Outback, the Audi S4 allroad quattro and the Seat Leon x-perience want to be more than roomy family cars. Their offroad features show that it doesn't always have to be an SUV.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209220511 +0100" stop="20261209223437 +0100">
-    <title>S01 : E97 British Car Empire - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>The McLaren MP4-12C isn't just a high-performance sports car, it can also be used as an everyday car - for those who can afford it. In addition: a Rolls Royce Silver Cloud that is covered with Swarowski crystals. Also: the Jaguar XFR and Lotus Evora S.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209223438 +0100" stop="20261209230412 +0100">
-    <title>S01 : E98 Ferrari - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>Samochody Ferrari są legendarne. Przyjrzeliśmy się historii tej marki. Dodatkowo: podczas Ferrari Challenge, właściciele mają szansę zaprezentować swoje ukochane pojazdy i dać im możliwość rozwoju. A także: grand tourer Ferrari FF.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209230413 +0100" stop="20261209233405 +0100">
-    <title>S01 : E99 AMG - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>The letters AMG sound rather magical in the ears of car enthusiasts. We took a look at some of the company's construction and racing history, their recent creations like the ML 63 SUV, as well as their "Black Series" range of vehicles.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261209233406 +0100" stop="20261210000442 +0100">
-    <title>S01 : E21 All New! - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>Following the Porsche 911's anniversary we take a look back at this iconic model's history. Also: the world's first series-produced plug-in hybrid with a diesel engine, the Volvo V60. And: safety measures in the car world, from seatbelts to crash tests.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210000443 +0100" stop="20261210003402 +0100">
-    <title>S03 : E79 Classic Technology Carriers - Classic Ride</title>
-    <sub-title>Classic Ride</sub-title>
-    <desc>We followed the restoration of the unique Bayer K67 research vehicle, the first all-plastic car in the world, developed in 1967 by the pharmaceutical giant Bayer.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210003403 +0100" stop="20261210005739 +0100">
-    <title>S01 : E19 Episode 19 - Trackmasters</title>
-    <sub-title>Trackmasters</sub-title>
-    <desc>The roaring sounds of engines and exhausts usually dominate the Nuerburgring, but we focused on something a bit quieter this time. How about taking part in a 15 mile bike ride around the ring, or perhaps a 16 mile run?</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210005740 +0100" stop="20261210012820 +0100">
-    <title>S01 : E21 Rally de Portugal 1997 - Classic Races</title>
-    <sub-title>Classic Races</sub-title>
-    <desc>In 1997, after the hot dusty plains of Africa the WRC series returned to Europe for the fourth round, the first real gravel race of the year. Based in the seaside resort of Figueira da Foz the rally featured some of Portugal's most picturesque locations.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210012821 +0100" stop="20261210015628 +0100">
-    <title>S01 : E22 Rally Argentina 1997 - Classic Races</title>
-    <sub-title>Classic Races</sub-title>
-    <desc>The 1997 Rally Argentina took the drivers and teams to the dusty winding roads of the Andes Mountains in the province of Cordoba. Over the course of 3 days spectators on horseback or on foot watched the 23 stages of the race with excitement.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210015629 +0100" stop="20261210022659 +0100">
-    <title>S01 : E28 IAA Special - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>The IAA in Frankfurt, Germany, is the most important car show in the world. Manufacturers from all over the world present their newest models and their take on alternative drives and new technologies. We took a look at the 2013 show's highlights.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210022700 +0100" stop="20261210025512 +0100">
-    <title>S01 : E21 ABT - Made in ...</title>
-    <sub-title>Made in ...</sub-title>
-    <desc>Kempten in Allgau. The ABT Sportsline company with ? 115 year tradition resides at the foot of the Alps. ABT Sportsline is the largest Volkswagen group-tuning company in the world and works closely with Audi.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210025513 +0100" stop="20261210032212 +0100">
-    <title>S01 : E22 Artega - Made in ...</title>
-    <sub-title>Made in ...</sub-title>
-    <desc>Artega - nazwa, która podnosi ducha miłośników niemieckiej motoryzacji. Pięknie zaprojektowany sportowy samochód z silnikiem umieszczonym w środku z prowincji Wschodnia-Westfalia, przyciąga wzrok. Artega to rzadko spotykany gatunek.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210032213 +0100" stop="20261210034921 +0100">
-    <title>S02 : E47 Close to the ground - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>In their 4 series BMW took into account that sporty vehicles need a low center of gravity. In the manufacturer's range of vehicles this model is closest to the asphalt. We compared the BMW 435i and Porsche's Cayman S and took a look at the Alfa Romeo 4C.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210034922 +0100" stop="20261210041550 +0100">
-    <title>S02 : E49 Athletes on stilts - Power SUVs - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>Since the rising popularity of SUVs compact models have become a new trend, so the manufacturers started offering more models and pushing their performance. We took a look at the competitors Audi RS Q3, Mercedes-AMG GLA 45 and Porsche Macan Turbo.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210041551 +0100" stop="20261210044600 +0100">
-    <title>S01 : E32 The Four Elements - 4x4</title>
-    <sub-title>4x4</sub-title>
-    <desc>Four elements, four 4x4's. The Audi Q3 feels at home on city streets and gravel roads, the Nissan Qashqai defeats the wind, the Porsche Macan Turbo clashes with the desert heat, and the amphibian car Volkswagen Schwimmwagen crosses the Danube river.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210044601 +0100" stop="20261210051603 +0100">
-    <title>S01 : E33 Pickups - 4x4</title>
-    <sub-title>4x4</sub-title>
-    <desc>In Europe pickups are mainly used commercially. In the US these trucks are as common as SUVs. We compared the Volkswagen Amarok to the Toyota Hilux. Also: current US pickups, the Chevrolet Colorado and GMC's Sierra and Canyon.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210051604 +0100" stop="20261210054530 +0100">
-    <title>S02 : E104 Lamborghini - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>Sant'Agata Bolognese, the home of the iconic Italian sports car manufacturer Lamborghini, is the perfect place to take a look under the hood of the different Gallardo models. Also: cruising through Rome in an Aventador LP700-4.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210054531 +0100" stop="20261210061354 +0100">
-    <title>S02 : E105 Best of 2012 - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>Racing driver Patrick Simon presents a few of his personal highlights, like the Ferrari FF, McLaren's British super car MP4 12C, the Lamborghinis Gallardo Performante and Superleggera and the versatile Lexus IS-F.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210061355 +0100" stop="20261210064442 +0100">
-    <title>S02 : E106 Porsche to the Max - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>The Techart Grand GT by Porsche's house tuner is a souped-up Panamera. But the off-the-shelf GTS model also has its treats. Patrick Simon took this monster to the track. In addition: Ruf's anniversary model RT 35. And: the 911 Carrera 4.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210064443 +0100" stop="20261210071206 +0100">
-    <title>S01 : E20 Episode 20 - Trackmasters</title>
-    <sub-title>Trackmasters</sub-title>
-    <desc>At the old-timer grand prix at the Nuerburgring you for example can see the Mercedes S with 160 horsepower that lead Rudolf Caracciola to victory in the 1927 opening race.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210071207 +0100" stop="20261210074311 +0100">
-    <title>S01 : E24 Can-Am Series 1972 - Classic Races</title>
-    <sub-title>Classic Races</sub-title>
-    <desc>Since 1967 the Canadian American Challenge Cup Series for Group 7 cars had been dominated by the orange machines of the McLaren team. In 1972 however, the Porsche 917/10 appeared, posing a definite threat to the McLaren supremacy.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210074312 +0100" stop="20261210081150 +0100">
-    <title>S01 : E25 The Golden Age of Rally Sports - Classic Races</title>
-    <sub-title>Classic Races</sub-title>
-    <desc>The late 1950s saw the dawn of the Golden Age of rally motorsports. Rally racing became a professional sport and the automotive industry began to build tougher cars, whereas drivers started to specialize in competitive motorsports.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210081151 +0100" stop="20261210083910 +0100">
-    <title>S02 : E51 Open Air Concert - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>As an homage to driving top-down we took a look at three of the most beautiful convertibles. The animalistic sound of the Audi S3 convertible's 4-cylinder is astonishing. But what about the Nissan 370 Z Roadster? Or Porsche's Boxster GTS?</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210083911 +0100" stop="20261210090701 +0100">
-    <title>S02 : E52 The big journey - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>The Mercedes-AMG E63 S is a wolf in sheep's clothing. This station wagon has more power than the Nissan GTR 'Godzilla'. Also: the Porsche Panamera GTS feels at home on the motorway and on the race track. And: Audi's powerful all-purpose executive car RS6.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210090702 +0100" stop="20261210093645 +0100">
-    <title>S02 : E108 The Pagani Story - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>To sports car fans the name Pagani is connected with the manufacturer's thunderous 12-cylinder high-performance engine. Their Huayra model isn't comparable to any other sports car, it’s one of the most exclusive cars available.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210093646 +0100" stop="20261210100752 +0100">
-    <title>S02 : E110 German Supercars - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>With the A8, Audi didn't exactly follow the concept of downsizing. Same goes for the large executive cars by BMW, like the 750i. And it was the same song and dance with Volkswagen, who developed the luxury version of their Phaeton.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210100753 +0100" stop="20261210103424 +0100">
-    <title>S02 : E111 Motor Show Geneva - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>The elegance of an Aston Martin Vanquish met the brute force of a Lamborghini Veneno at the 2013 Geneva Motor Show. There is one thing that united all the super cars at this international event: exclusivity.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210103425 +0100" stop="20261210110400 +0100">
-    <title>S01 : E31 BMW F 800 R - Motocicletas</title>
-    <sub-title>Motocicletas</sub-title>
-    <desc>Stunt world champion Chris Pfeiffer test drives the BMW F 800 R and explains why he is rather excited about the performance and handling of this robust and agile roadster. Also: a look behind the scenes of German helmet manufacturer Schuberth Helme's testing and development procedures. And: German actor Jürgen Vogel puts his new Ducati 1198 SP to the test at the Nürburgring.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210110401 +0100" stop="20261210113237 +0100">
-    <title>S01 : E32 Stereotypes on Two Wheels - Motocicletas</title>
-    <sub-title>Motocicletas</sub-title>
-    <desc>Skutery, stereotypy na dwóch kółkach? Nie zawsze musi to być klasyczna Vespa! Przyglądamy się trzem alternatywom: dużemu skuterowi Kymco xciting 500 i, który przypomina jazdę na sofie, trójkołowemu skuterowi Piaggio MP3 500 z dwoma przednimi kołami, który obiecuje więcej dynamicznej przyjemności z jazdy oraz mocnemu elektrycznemu skuterowi e-max z Chin.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210113238 +0100" stop="20261210120217 +0100">
-    <title>S01 : E33 Triumph Speed Triple Carbon - Motocicletas</title>
-    <sub-title>Motocicletas</sub-title>
-    <desc>Flagowiec all-rounder Suzkiego, V-Strom, przeszedł zabieg odmładzania. Czy nowy V-Strom 650 będzie w stanie przewyższyć swoich wszechstronnych poprzedników? A także: Czy zastosowanie węgla ma sens w produkcji motocykli? I: wycieczka rowerowa na Deutsche Alpenstraße, Niemiecką Drogę Alpejską, w ślad za bajkowym królem Bawarii Ludwigiem II.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210120218 +0100" stop="20261210123039 +0100">
-    <title>S01 : E34 KTM 990 Adventure - Motocicletas</title>
-    <sub-title>Motocicletas</sub-title>
-    <desc>The big KTM 990 Adventure is Austria’s answer to BMW's bestselling R 1200 GS. Is KTM's allrounder for streets, gravel roads and long distance travels a worthy opponent for the dominating Bavarian bike? Also: travel enduros are put to the test as we accompany two German adventurers on their 31-day, 5800-kilometre bike tour through Thailand, Laos and Cambodia.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210123040 +0100" stop="20261210125837 +0100">
-    <title>S01 : E06 Alois Ruf - Motorheads</title>
-    <sub-title>Motorheads</sub-title>
-    <desc>Alois Ruf is the founder of a small, but well-known car manufacturing company in Bavaria that specialises in building their own vision of street legal super sports cars on the foundation of Porsche bodys.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210125838 +0100" stop="20261210132805 +0100">
-    <title>S01 : E09 Prince Leopold von Bayern - Motorheads</title>
-    <sub-title>Motorheads</sub-title>
-    <desc>Coming from a famous noble family, Prince Leopold of Bavaria started a career as a rally driver in the 1960s before switching to touring cars. He successfully took part in several international races for the Porsche and BMW brands.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210132806 +0100" stop="20261210135544 +0100">
-    <title>S01 : E10 Melkus RS 1000 - Classic Ride</title>
-    <sub-title>Classic Ride</sub-title>
-    <desc>The Melkus RS 1000 is considered the Ferrari of the East. The extremely flat two-seater with its mid-engine and gullwing doors was the only real sports car ever built in the GDR and is hardly known outside the former country's borders.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210135545 +0100" stop="20261210142455 +0100">
-    <title>S01 : E14 Historic Ice Trophy - Classic Ride</title>
-    <sub-title>Classic Ride</sub-title>
-    <desc>We accompanied former professional rally driver and European Rally Cross Champion Herbert Gruensteidl when he participated in  the Historic Ice Trophy in Austria with an original car rebuilt in 2002 by BMW tuner Schnitzer.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210142456 +0100" stop="20261210145620 +0100">
-    <title>S03 : E63 Fun Factor - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>The top-of-the-line specimens of a car model range are built for pure driving pleasure. We put the VW Golf R, the Audi TTS and the BMW M 235i to the test in order to see if they are worthy of bearing the crown of their model range.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210145621 +0100" stop="20261210152545 +0100">
-    <title>S03 : E66 Parking Wars - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>Not only in the big cities it's a growing struggle for parking spots. . We took the BMW X6, the Citroen Cactus and the Smart forfour to town in order to find out how these cars would cope in this situation and surrounding.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210152546 +0100" stop="20261210155617 +0100">
-    <title>S03 : E61 Driving pleasure in winter - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>Śliskie lub błotniste drogi oraz słaba widoczność to okoliczności, które często psują przyjemność z jazdy zimą. Przeprowadziliśmy test dwóch niemal identycznych Porsche 911 na lodowym torze. Również: radość z driftu w śniegu z Suzuki SX4 S-Cross.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210155618 +0100" stop="20261210162143 +0100">
-    <title>S01 : E18 Episode 18 - Trackmasters</title>
-    <sub-title>Trackmasters</sub-title>
-    <desc>After the 24-hour race was over we left the Nuerburgring and moved to Büren, Germany, where the Raeder Motorsport company is based. They are famous for front-wheel drives with a great performance that put a lot of horsepower to the track.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210162144 +0100" stop="20261210164406 +0100">
-    <title>S01 : E10 Henry Ford - Motorheads</title>
-    <sub-title>Motorheads</sub-title>
-    <desc>In the early 20th century, automotive pioneer Henry Ford revolutionized the world of car manufacturing with the foundation of the Ford Motor Company and his introduction of the assembly line technique in his factory and the iconic Model T.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210164407 +0100" stop="20261210171138 +0100">
-    <title>S01 : E18 Rally Munich-Marrakesh 1990 - Classic Races</title>
-    <sub-title>Classic Races</sub-title>
-    <desc>Extreme heat and treacherous water hazards weren't the only challenges that the amateur drivers at the Rally Munich-Marrakesh in 1990 had to face. This endeavour over more than 3,000 kilometres demanded everything from all the participants.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210171139 +0100" stop="20261210174246 +0100">
-    <title>S01 : E19 Porsche Carrera Cup 1990 - Classic Races</title>
-    <sub-title>Classic Races</sub-title>
-    <desc>1990 was an extremely thrilling year at the Porsche Carrera Cup, the fastest and most exciting one-make racing event. Porsche started with the new Carrera 2 Cup Coupe with 265hp generated by a powerful 6-cylinder engine.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210174247 +0100" stop="20261210181254 +0100">
-    <title>S03 : E82 Saalbach Classic 2014 - Classic Ride</title>
-    <sub-title>Classic Ride</sub-title>
-    <desc>At the 2014 Saalbach Classic rally 80 teams raced their automobile rarities through the Austrian Alps. In addition: rally legend Walter Röhrl in a Porsche 911 RSR at the Cologne-Ahrweiler rally. And: the infamous Group B vehicle category.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210181255 +0100" stop="20261210184227 +0100">
-    <title>S01 : E23 Feel the Power - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>Porównanie Forda Focus ST 5 Turnier i Volvo V40 T5 R-Design. Ponadto: testujemy klasę S Mercedesa. A także: Ariel Atom, ostateczne przyspieszenie i maksymalna prędkość w zakrętach w samochodzie ograniczonym do minimum.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210184228 +0100" stop="20261210191011 +0100">
-    <title>S01 : E25 Innovations - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>Duel of the city runabouts: the Audi A1 Quattro versus the Renault Clio RS. Also: the Morgan Plus 8 roadster with its combination of retro design and modern tech. And: the Swiss think-tank Rinspeed's vision of tomorrow's big city traffic.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210191012 +0100" stop="20261210193807 +0100">
-    <title>S01 : E19 PG Bikes - Made in ...</title>
-    <sub-title>Made in ...</sub-title>
-    <desc>A plain, industrial building in the Bavarian town of Regensburg. It's the home of the most innovative German bike workshop: PG Bikes. Regensburg develops and produces electric bikes, with retro-appearance.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210193808 +0100" stop="20261210200427 +0100">
-    <title>S01 : E20 Knaus-Tabbert - Made in ...</title>
-    <sub-title>Made in ...</sub-title>
-    <desc>Knaus-Tabbert in Jandelsbrunn/Bavaria is one of the leading manufacturers of high-quality caravans and motor homes.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210200428 +0100" stop="20261210203454 +0100">
-    <title>S02 : E45 Hot, hotter, hot hatches - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>Audi introduced their powerful compact car S1 in 2014. In the 1980s, the company already used this model name for their champion car at the Pikes Peak Race. Also: the Mercedes-AMG A 45 vs. the Audi S3. And: Peugeot's compact power pack, the 208 GTI.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210203455 +0100" stop="20261210210215 +0100">
-    <title>S02 : E46 Front-wheel driven power models - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>The Renault Megane R.S. was long regarded as the benchmark among sporty front-wheel driven cars, but the competition doesn't sleep. Peugeot sent their RCZ-R and Seat the Leon Cupra 280 to the race.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210210216 +0100" stop="20261210213240 +0100">
-    <title>S01 : E30 Extreme offroad cars - 4x4</title>
-    <sub-title>4x4</sub-title>
-    <desc>We present some of the more extreme specimens in the offroad world: a Fiat Panda monster truck, a Ford Raptor, a conversion of a Mercedes G-class Edition, a modified Volkswagen Touareg, a Jeep Grand Cherokee SRT8 and the Fiat Panda Cross.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210213241 +0100" stop="20261210220350 +0100">
-    <title>S01 : E31 Luxury All Wheelers - 4x4</title>
-    <sub-title>4x4</sub-title>
-    <desc>The luxury SUV Infiniti QX70 doesn't need to shy away from a comparison with the Porsche Panamera Turbo S. Also: the unveiling of the Land Rover Discovery Vision Concept in New York. And: test driving the Volkswagen Touareg V6 TDI Terrain Tech.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210220351 +0100" stop="20261210223328 +0100">
-    <title>S02 : E100 Paris Motor Show 2012 - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>At the Paris Motor Show 2012 Aston Martin took the opportunity to celebrate the brand's 100th anniversary. Other featured cars included the Maserati GranCabrio, Bentley's GT3, Peugeot's sports car concept Onyx, and McLaren's P1.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210223329 +0100" stop="20261210230258 +0100">
-    <title>S02 : E101 40 Years of BMW M - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>Several years ago, BMW celebrated the 40th anniversary of their successful M GmbH subsidiary. It all began in 1972 with the introduction of the BMW M1. Still today, the M models are the go-to for car enthusiasts.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210230259 +0100" stop="20261210233227 +0100">
-    <title>S02 : E103 Asian Bestsellers - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>The Lexus IS-F, Nissan's GTR and Juke R and the Infiniti FX 50 are rather exotic models. Not only the futuristic design but also the performance of these Asian power packs made European car manufacturers quiver in their boots.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210233228 +0100" stop="20261210235951 +0100">
-    <title>S01 : E20 Episode 20 - Trackmasters</title>
-    <sub-title>Trackmasters</sub-title>
-    <desc>At the old-timer grand prix at the Nuerburgring you for example can see the Mercedes S with 160 horsepower that lead Rudolf Caracciola to victory in the 1927 opening race.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261210235952 +0100" stop="20261211003058 +0100">
-    <title>S01 : E24 Can-Am Series 1972 - Classic Races</title>
-    <sub-title>Classic Races</sub-title>
-    <desc>Since 1967 the Canadian American Challenge Cup Series for Group 7 cars had been dominated by the orange machines of the McLaren team. In 1972 however, the Porsche 917/10 appeared, posing a definite threat to the McLaren supremacy.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211003059 +0100" stop="20261211005939 +0100">
-    <title>S01 : E25 The Golden Age of Rally Sports - Classic Races</title>
-    <sub-title>Classic Races</sub-title>
-    <desc>The late 1950s saw the dawn of the Golden Age of rally motorsports. Rally racing became a professional sport and the automotive industry began to build tougher cars, whereas drivers started to specialize in competitive motorsports.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211005940 +0100" stop="20261211012659 +0100">
-    <title>S02 : E51 Open Air Concert - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>As an homage to driving top-down we took a look at three of the most beautiful convertibles. The animalistic sound of the Audi S3 convertible's 4-cylinder is astonishing. But what about the Nissan 370 Z Roadster? Or Porsche's Boxster GTS?</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211012700 +0100" stop="20261211015450 +0100">
-    <title>S02 : E52 The big journey - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>The Mercedes-AMG E63 S is a wolf in sheep's clothing. This station wagon has more power than the Nissan GTR 'Godzilla'. Also: the Porsche Panamera GTS feels at home on the motorway and on the race track. And: Audi's powerful all-purpose executive car RS6.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211015451 +0100" stop="20261211022436 +0100">
-    <title>S02 : E108 The Pagani Story - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>To sports car fans the name Pagani is connected with the manufacturer's thunderous 12-cylinder high-performance engine. Their Huayra model isn't comparable to any other sports car, it’s one of the most exclusive cars available.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211022437 +0100" stop="20261211025543 +0100">
-    <title>S02 : E110 German Supercars - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>With the A8, Audi didn't exactly follow the concept of downsizing. Same goes for the large executive cars by BMW, like the 750i. And it was the same song and dance with Volkswagen, who developed the luxury version of their Phaeton.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211025544 +0100" stop="20261211032215 +0100">
-    <title>S02 : E111 Motor Show Geneva - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>The elegance of an Aston Martin Vanquish met the brute force of a Lamborghini Veneno at the 2013 Geneva Motor Show. There is one thing that united all the super cars at this international event: exclusivity.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211032216 +0100" stop="20261211035149 +0100">
-    <title>S01 : E31 BMW F 800 R - Motocicletas</title>
-    <sub-title>Motocicletas</sub-title>
-    <desc>Stunt world champion Chris Pfeiffer test drives the BMW F 800 R and explains why he is rather excited about the performance and handling of this robust and agile roadster. Also: a look behind the scenes of German helmet manufacturer Schuberth Helme's testing and development procedures. And: German actor Jürgen Vogel puts his new Ducati 1198 SP to the test at the Nürburgring.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211035150 +0100" stop="20261211042024 +0100">
-    <title>S01 : E32 Stereotypes on Two Wheels - Motocicletas</title>
-    <sub-title>Motocicletas</sub-title>
-    <desc>Scooters, stereotypes on two wheels? It doesn't always have to be a classic Vespa! We take a look at three alternatives: Kymco's big scooter xciting 500 i that feels like riding on a sofa, Piaggio's three-wheeler MP3 500 with two front wheels that promises more dynamic driving pleasure and the powerful electric scooter e-max from China.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211042025 +0100" stop="20261211045004 +0100">
-    <title>S01 : E33 Triumph Speed Triple Carbon - Motocicletas</title>
-    <sub-title>Motocicletas</sub-title>
-    <desc>Suzuki's all-rounder flagship, the V-Strom, underwent a rejuvenation treatment. Will the new V-Strom 650 be able to surpass its versatile predecessors? Also: does the use of carbon make sense in the manufacturing of motorcycles? And: a bike tour on the Deutsche Alpenstraße, the German Alpine Road, in the footsteps of Bavaria's fairy tale king Ludwig II.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211045005 +0100" stop="20261211051828 +0100">
-    <title>S01 : E34 KTM 990 Adventure - Motocicletas</title>
-    <sub-title>Motocicletas</sub-title>
-    <desc>The big KTM 990 Adventure is Austria’s answer to BMW's bestselling R 1200 GS. Is KTM's allrounder for streets, gravel roads and long distance travels a worthy opponent for the dominating Bavarian bike? Also: travel enduros are put to the test as we accompany two German adventurers on their 31-day, 5800-kilometre bike tour through Thailand, Laos and Cambodia.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211051829 +0100" stop="20261211054626 +0100">
-    <title>S01 : E06 Alois Ruf - Motorheads</title>
-    <sub-title>Motorheads</sub-title>
-    <desc>Alois Ruf is the founder of a small, but well-known car manufacturing company in Bavaria that specialises in building their own vision of street legal super sports cars on the foundation of Porsche bodys.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211054627 +0100" stop="20261211060000 +0100">
-    <title>S01 : E09 Prince Leopold von Bayern - Motorheads</title>
-    <sub-title>Motorheads</sub-title>
-    <desc>Coming from a famous noble family, Prince Leopold of Bavaria started a career as a rally driver in the 1960s before switching to touring cars. He successfully took part in several international races for the Porsche and BMW brands.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211060001 +0100" stop="20261211061554 +0100">
-    <title>S01 : E09 Prince Leopold von Bayern - Motorheads</title>
-    <sub-title>Motorheads</sub-title>
-    <desc>Coming from a famous noble family, Prince Leopold of Bavaria started a career as a rally driver in the 1960s before switching to touring cars. He successfully took part in several international races for the Porsche and BMW brands.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211061555 +0100" stop="20261211064333 +0100">
-    <title>S01 : E10 Melkus RS 1000 - Classic Ride</title>
-    <sub-title>Classic Ride</sub-title>
-    <desc>Melkus RS 1000 jest uważany za Ferrari Wschodu. Ten ekstremalnie niski dwuosobowy samochód ze środkowym silnikiem i drzwiami skrzydłowymi był jedynym prawdziwym samochodem sportowym kiedykolwiek zbudowanym w NRD i jest praktycznie nieznany poza granicami byłego kraju.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211064334 +0100" stop="20261211071246 +0100">
-    <title>S01 : E14 Historic Ice Trophy - Classic Ride</title>
-    <sub-title>Classic Ride</sub-title>
-    <desc>We accompanied former professional rally driver and European Rally Cross Champion Herbert Gruensteidl when he participated in  the Historic Ice Trophy in Austria with an original car rebuilt in 2002 by BMW tuner Schnitzer.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211071247 +0100" stop="20261211074411 +0100">
-    <title>S03 : E63 Fun Factor - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>The top-of-the-line specimens of a car model range are built for pure driving pleasure. We put the VW Golf R, the Audi TTS and the BMW M 235i to the test in order to see if they are worthy of bearing the crown of their model range.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211074412 +0100" stop="20261211081336 +0100">
-    <title>S03 : E66 Parking Wars - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>Not only in the big cities it's a growing struggle for parking spots. . We took the BMW X6, the Citroen Cactus and the Smart forfour to town in order to find out how these cars would cope in this situation and surrounding.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211081337 +0100" stop="20261211084406 +0100">
-    <title>S03 : E61 Driving pleasure in winter - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>Slippery or muddy roads and bad visibility are circumstances that often spoil driving pleasure in winter. We took two almost identical Porsche 911's to an icy test track. Also: drifting fun in the snow with the Suzuki SX4 S-Cross.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211084407 +0100" stop="20261211090905 +0100">
-    <title>S01 : E21 Episode 21 - Trackmasters</title>
-    <sub-title>Trackmasters</sub-title>
-    <desc>In this episode, we focused on Phoenix Racing, the successful team from the Eifel Region that rocked the DTM.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211090906 +0100" stop="20261211093311 +0100">
-    <title>S01 : E22 Episode 22 - Trackmasters</title>
-    <sub-title>Trackmasters</sub-title>
-    <desc>At the Nuerburgring Patrick chased a 12-cylinder Aston Martin Zagato down the track. Also on the show: a Hummer, a Renault Clio and a Frenchman in a Ferrari.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211093312 +0100" stop="20261211095705 +0100">
-    <title>S01 : E01 The Fastest Cars in the World - Top 10 Show</title>
-    <sub-title>Top 10 Show</sub-title>
-    <desc>Speed has always been one of the most important criteria when it comes to owning or driving a car. We show you our top 10 list of the fastest cars in the world.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211095706 +0100" stop="20261211102205 +0100">
-    <title>S01 : E04 The Most Expensive Production Cars - Top 10 Show</title>
-    <sub-title>Top 10 Show</sub-title>
-    <desc>Everyone knows that vehicles made by hand or in small numbers can be extremely expensive. But that can also be true for production vehicles. Here are our top 10 most expensive production cars.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211102206 +0100" stop="20261211104836 +0100">
-    <title>S01 : E06 The Ten Slowest Cars - Top 10 Show</title>
-    <sub-title>Top 10 Show</sub-title>
-    <desc>Cars are often defined by their speed, but we chose to decelerate things and take a look at our top 10 selection of the most sluggish cars.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211104837 +0100" stop="20261211111612 +0100">
-    <title>S01 : E01 Pikes Peak - Classic Races</title>
-    <sub-title>Classic Races</sub-title>
-    <desc>The Pikes Peak Hill Climb is a rather unique type of car race in the mountains of Colorado, USA. It's exciting, tough and dangerous, and in 1987, two-time world rally champion Walter Roehrl took his Audi Sport Quattro S1 to the top.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211111613 +0100" stop="20261211114449 +0100">
-    <title>S01 : E03 Rally Year 1972 - A Ford success story - Classic Races</title>
-    <sub-title>Classic Races</sub-title>
-    <desc>The International Championship for Manufacturers was a rally series which was run from 1970 to 1972. Car manufacturers such as Porsche, Renault, Opel and Ford took part in this competition, with Ford having an exceptionally successful year in 1972.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211114450 +0100" stop="20261211121259 +0100">
-    <title>S01 : E06 The 1994 Indy 500 - Classic Races</title>
-    <sub-title>Classic Races</sub-title>
-    <desc>The Indy 500 is one of the most spectacular racing events in the world. More than 400.000 spectators watch this mixture of show and motorsports competition at the Indianapolis Motor Speedway each year. We take a look back at the 1994 Indy 500.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211121300 +0100" stop="20261211124338 +0100">
-    <title>S01 : E14 Pedal to the metal - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>We sent Benedikt Weber to Finland, where he was introduced to handling a rally car on ice and snow by world rally champion Armin Schwarz. Also: high-tech in the automotive world at CES, the Consumer Electronics Show in Vegas. And: the Volvo R-Design.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211124339 +0100" stop="20261211131401 +0100">
-    <title>S01 : E15 Highlights Geneva Motor Show - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>The Geneva Motor Show is the first European auto show of the year where manufacturers from all over the world showcase their newest design studies, concept cars and production models. Also: a closer look at Volkswagen's Eco Up!.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211131402 +0100" stop="20261211134310 +0100">
-    <title>S01 : E16 SUVs - On The Fast Lane! - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>The SUV trend has been going on for many years. We took a look at some of the competitors, like the Porsche Cayenne with its S, GTS and Turbo models, Subaru's updated Forrester and Audi's RS Q3. Also: the Mini Countryman.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211134311 +0100" stop="20261211141014 +0100">
-    <title>S01 : E28 Blacktrail E-Bike - Motocicletas</title>
-    <sub-title>Motocicletas</sub-title>
-    <desc>Blacktrail od PG Bikes to najszybszy i najlżejszy E-rower na świecie, ale także najdroższy. Co kryje się za tym ekscytującym pakietem mocy z Regensburga w Niemczech? Co więcej: Czy nowy flagowy motocykl BMW, K 1600 GT z 6 cylindrami, jest naprawdę wart swojej ceny i czy potrafi stawić czoła konkurencji ze strony Hondy, Kawasaki i Benelli?</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211141015 +0100" stop="20261211143905 +0100">
-    <title>S01 : E36 Harley Challenger - Motocicletas</title>
-    <sub-title>Motocicletas</sub-title>
-    <desc>Najlżejszy cruiser mocy, produkcyjny motocykl z największą pojemnością skokową na świecie oraz fenomenalny uniwersalny motocykl: Ducati Diavel o mocy 162 KM i wadze nieco ponad 200 kg, Triumph Rocket III Touring z silnikiem 2.3 litra oraz KTM 990 SM-T, zaskakująca, wielofunkcyjna mieszanka supermoto i motocykla turystycznego.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211143906 +0100" stop="20261211150656 +0100">
-    <title>S01 : E35 Custombike - Motocicletas</title>
-    <sub-title>Motocicletas</sub-title>
-    <desc>The Custombike show in Bad Salzuflen, Germany, is one of the leading fairs for exclusive motorcycles in Europe and a hub for news and trends in the motorbike scene. From choppers, to cruisers, street fighters to classic bikes, Harleys to Japanese motorcycles, this show always offers something exciting for every taste and age.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211150657 +0100" stop="20261211153416 +0100">
-    <title>S01 : E03 Walter Röhrl - Motorheads</title>
-    <sub-title>Motorheads</sub-title>
-    <desc>One cannot talk about rally sports without mentioning the name Walter Röhrl. From an early age, Röhrl showed his talent in rally sports and won the European, World and other international rally championships several times in his career.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211153417 +0100" stop="20261211155805 +0100">
-    <title>S01 : E04 Hans-Joachim Stuck - Motorheads</title>
-    <sub-title>Motorheads</sub-title>
-    <desc>Hans-Joachim Stuck is one of the best racing drivers in Germany. Over his long career he not only won the Formula II and several international touring car championships multiple times but also the famous 24-hour race of Le Mans twice.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211155806 +0100" stop="20261211162142 +0100">
-    <title>S01 : E19 Episode 19 - Trackmasters</title>
-    <sub-title>Trackmasters</sub-title>
-    <desc>The roaring sounds of engines and exhausts usually dominate the Nuerburgring, but we focused on something a bit quieter this time. How about taking part in a 15 mile bike ride around the ring, or perhaps a 16 mile run?</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211162143 +0100" stop="20261211165221 +0100">
-    <title>S01 : E21 Rally de Portugal 1997 - Classic Races</title>
-    <sub-title>Classic Races</sub-title>
-    <desc>In 1997, after the hot dusty plains of Africa the WRC series returned to Europe for the fourth round, the first real gravel race of the year. Based in the seaside resort of Figueira da Foz the rally featured some of Portugal's most picturesque locations.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211165222 +0100" stop="20261211172027 +0100">
-    <title>S01 : E22 Rally Argentina 1997 - Classic Races</title>
-    <sub-title>Classic Races</sub-title>
-    <desc>W 1997 roku na Rally Argentyna kierowcy i zespoły stawili czoła zakurzonym i krętym drogą Andów w Cordobie. Fani, jeżdżący na koniach lub pieszo, z ekscytacją obserwowali 23 odcinki rozgrywające się przez trzy dni.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211172028 +0100" stop="20261211175056 +0100">
-    <title>S01 : E28 IAA Special - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>The IAA in Frankfurt, Germany, is the most important car show in the world. Manufacturers from all over the world present their newest models and their take on alternative drives and new technologies. We took a look at the 2013 show's highlights.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211175057 +0100" stop="20261211181909 +0100">
-    <title>S01 : E21 ABT - Made in ...</title>
-    <sub-title>Made in ...</sub-title>
-    <desc>Kempten in Allgau. The ABT Sportsline company with ? 115 year tradition resides at the foot of the Alps. ABT Sportsline is the largest Volkswagen group-tuning company in the world and works closely with Audi.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211181910 +0100" stop="20261211184609 +0100">
-    <title>S01 : E22 Artega - Made in ...</title>
-    <sub-title>Made in ...</sub-title>
-    <desc>Artega - the name, which raises the spirits of German automotive lovers. The beautifully designed mid-engine sports car from the East-Westphalian province, is an eye-catcher. The Artega is a rare-looking species.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211184610 +0100" stop="20261211191314 +0100">
-    <title>S02 : E47 Close to the ground - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>In their 4 series BMW took into account that sporty vehicles need a low center of gravity. In the manufacturer's range of vehicles this model is closest to the asphalt. We compared the BMW 435i and Porsche's Cayman S and took a look at the Alfa Romeo 4C.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211191315 +0100" stop="20261211193945 +0100">
-    <title>S02 : E49 Athletes on stilts - Power SUVs - El coche perfecto</title>
-    <sub-title>El coche perfecto</sub-title>
-    <desc>Since the rising popularity of SUVs compact models have become a new trend, so the manufacturers started offering more models and pushing their performance. We took a look at the competitors Audi RS Q3, Mercedes-AMG GLA 45 and Porsche Macan Turbo.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211193946 +0100" stop="20261211200953 +0100">
-    <title>S01 : E32 The Four Elements - 4x4</title>
-    <sub-title>4x4</sub-title>
-    <desc>Cztery żywioły, cztery 4x4. Audi Q3 czuje się jak u siebie na ulicach miasta i żwirowych drogach, Nissan Qashqai pokonuje wiatr, Porsche Macan Turbo zmaga się z pustynnym upałem, a samochód amfibijny Volkswagen Schwimmwagen przekracza rzekę Dunaj.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211200954 +0100" stop="20261211203956 +0100">
-    <title>S01 : E33 Pickups - 4x4</title>
-    <sub-title>4x4</sub-title>
-    <desc>In Europe pickups are mainly used commercially. In the US these trucks are as common as SUVs. We compared the Volkswagen Amarok to the Toyota Hilux. Also: current US pickups, the Chevrolet Colorado and GMC's Sierra and Canyon.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211203957 +0100" stop="20261211210921 +0100">
-    <title>S02 : E104 Lamborghini - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>Sant'Agata Bolognese, the home of the iconic Italian sports car manufacturer Lamborghini, is the perfect place to take a look under the hood of the different Gallardo models. Also: cruising through Rome in an Aventador LP700-4.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211210922 +0100" stop="20261211213743 +0100">
-    <title>S02 : E105 Best of 2012 - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>Kierowca wyścigowy Patrick Simon prezentuje kilka swoich osobistych osiągnięć, takich jak Ferrari FF, brytyjski supersamochód McLaren MP4 12C, Lamborghini Gallardo Performante i Superleggera oraz wszechstronny Lexus IS-F.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211213744 +0100" stop="20261211220831 +0100">
-    <title>S02 : E106 Porsche to the Max - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>Techart Grand GT, tuning od Porsche, to wzmocniona wersja Panamery. Jednak standardowy model GTS również ma swoje atuty. Patrick Simon zabrał tego potwora na tor. Dodatkowo: jubileuszowy model Ruf RT 35. A także: 911 Carrera 4.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211220832 +0100" stop="20261211223907 +0100">
-    <title>S01 : E02 Salto Mortale - Stunt Heroes</title>
-    <sub-title>Stunt Heroes</sub-title>
-    <desc>The Stunt Heroes face a new mission: performing a front-flip through the air with a stuntman behind the wheel of an estate wagon. Stuntmen Daniel and Lars display a brilliant fight choreography in some spectacular driving scenes.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211223908 +0100" stop="20261211231033 +0100">
-    <title>S01 : E03 The Remote Control - Stunt Heroes</title>
-    <sub-title>Stunt Heroes</sub-title>
-    <desc>Stuntman Tobi operates an Artega GT at full speed via remote control. This is just a warm-up before the big stunt, in which he drives a car up a steep ramp at 68 mph. The question is: How high can remote-controlled cars fly?</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211231034 +0100" stop="20261211233917 +0100">
-    <title>S03 : E155 Porsche 911 GTS - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>Porsche's 911 GTS closed the gap between the S and the GT3 in their sports car model range. Also: the Roding Roadster, a handcrafted lightweight sports car with technology by BMW at its core.</desc>
-  </programme>
-  <programme channel="wedotv-amor" start="20261211233918 +0100" stop="20261212000812 +0100">
-    <title>S03 : E167 Porsche GT3 Streetracer - Supercoches</title>
-    <sub-title>Supercoches</sub-title>
-    <desc>How do you top the already in many ways superior iconic Porsche 911? You come up with the GT3. It's the ultimate melange of road suitability and race track compatibility. And Porsche's RS model is even more intense.</desc>
+  <programme channel="wedotv-amor" start="20261207234621 +0100" stop="20261208003645 +0100">
+    <title>Abigail - S05:E007  - Konfrontasi</title>
+    <desc>Carlos Alfredo reprocha a Abigail el haber permitido que Álvaro adopte a su hijo. Cheito lleno de ira, después de enterarse que intentó matar a Abigail, ataca a María Begoña y trata de ahorcarla. Carlos Alfredo y Abigail se besan, mientras Álvaro los ve.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208003646 +0100" stop="20261208013035 +0100">
+    <title>S01 : E58 Corazón Traicionado - S01:E58- Kidnapping of Lorena - Corazon Traicionado</title>
+    <sub-title>Corazon Traicionado</sub-title>
+    <desc>Pedro, seguro de que Lorena fue su delatora, envía a dos de sus sicarios a hacerse cargo de la enfermera - Lorena va rumbo a la universidad, cuando una camioneta frena violentamente delante de ella y se bajan Quique y Emilio, los secuaces de Pedro, con el rostro cubierto con unos pasamontañas; con pericia someten a la joven y luego se pierden a toda velocidad. Lorena ha sido secuestrada.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208013036 +0100" stop="20261208022426 +0100">
+    <title>S01 : E58 Corazón Traicionado - S01:E58- Kidnapping of Lorena - Corazon Traicionado</title>
+    <sub-title>Corazon Traicionado</sub-title>
+    <desc>Pedro, seguro de que Lorena fue su delatora, envía a dos de sus sicarios a hacerse cargo de la enfermera - Lorena va rumbo a la universidad, cuando una camioneta frena violentamente delante de ella y se bajan Quique y Emilio, los secuaces de Pedro, con el rostro cubierto con unos pasamontañas; con pericia someten a la joven y luego se pierden a toda velocidad. Lorena ha sido secuestrada.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208022427 +0100" stop="20261208032030 +0100">
+    <title>S01 : E111 El Desprecio - S01:E111 - El Desprecio</title>
+    <sub-title>El Desprecio</sub-title>
+    <desc>Illis pretende poner un micrófono en casa de su hermana pero el aparato se le cae; lo busca y Elisenda se acerca.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208032031 +0100" stop="20261208041833 +0100">
+    <title>S01 : E112 El Desprecio - S01:E112 - El Desprecio</title>
+    <sub-title>El Desprecio</sub-title>
+    <desc>Israel exige a Pastora que salga de su casa; la mujer hace saber que Illis se hizo pasar por ella.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208041834 +0100" stop="20261208051427 +0100">
+    <title>S01 : E63 La Trepadora - S01:E063- Discoveries and Conflicts - La Trepadora</title>
+    <sub-title>La Trepadora</sub-title>
+    <desc>Hilario se sorprende cuando al cavar la tumba descubre que el cadáver de Rosendo ya no se encuentra en el lugar; Fernanda y Nicolás también se desconciertan porque se supone que ahí iban a encontrar el cuerpo de Leopoldo. Yosmir y Chabeto están frente a la casa de Eugenia cuando el cantante del grupo musical les avisa que no va a poder ir a dar la serenata a la muchacha. Victoria le da una bofetada a Nicolás cuando él asegura que no puede sentir nada por la mujer que mató a su querido tío; la joven le exige que se marche cuanto antes de su casa y le manda a decir a Florencia que se aleje lo mas que pueda de su padre y de ella. Leopoldo asegura a Marisa que no está muy seguro de que haya...</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208051428 +0100" stop="20261208060511 +0100">
+    <title>S01 : E64 La Trepadora - S01:E064- Conflicts and Revelations - La Trepadora</title>
+    <sub-title>La Trepadora</sub-title>
+    <desc>Hilario asegura a Moncho que piensa asistir a la cita que le hicieron a Florencia para enfrentar a esa persona misteriosa que se ha atrevido a esconderse de él en sus propias tierras. Leopoldo pide a Marisa averigüe todo lo que esté pasando entre su familia y los Guanipa, pues necesita estar informado al respecto. Nicolás avisa a Victoria y a Adelaida que Hilario está herido, pero ya fue llevado al hospital; Victoria está convencida de que fue la familia del joven Del Casal quienes lo atacaron a pesar de que Nicolás asegura que no es así. Florencia les revela a Victoria, Adelaida y Nicolás que Hilario le dijo que fue Zambrano, su antiguo capataz, quien lo hirió; además, la joven Zapata...</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208060512 +0100" stop="20261208070007 +0100">
+    <title>S01 : E40 Te Tengo en Salsa - S01:E40- Adriana's Escape - Te Tengo en Salsa</title>
+    <sub-title>Te Tengo en Salsa</sub-title>
+    <desc>Adriana se escapa de su habitación y al ver el estado en que se encuentra César estalla en llanto.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208070008 +0100" stop="20261208075435 +0100">
+    <title>S01 : E59 Corazón Traicionado - S01:E59- Betrayal in the Darkness - Corazon Traicionado</title>
+    <sub-title>Corazon Traicionado</sub-title>
+    <desc>Luego de ser sometida y secuestrada, ya dentro de la camioneta, Lorena se encuentra de frente con Pedro Lobo quien la acusa de traidora; ella sabe que está en peligro de muerte. Alberto y su tío llegan al anticuario; al ver a este último la empleada intenta avisarle a Pedro, pero Claudio se adelanta y se muestra como un cliente cualquiera que pisa por primera vez la tienda.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208075436 +0100" stop="20261208084820 +0100">
+    <title>S01 : E60 Corazón Traicionado - S01:E60- The Confrontation of Ricardo and Paulina - Corazon Traicionado</title>
+    <sub-title>Corazon Traicionado</sub-title>
+    <desc>Ricardo por primera vez se impone ante Paulina, defendiendo con firmeza lo que siente por María Bonita - Culminado el interrogatorio de Isabel, Janet le espeta que no cree en su inocencia ni en la de Malena – Magda, por cuenta propia, decide y habla con Omar del video-confesión que grabó Lorena.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208084821 +0100" stop="20261208094409 +0100">
+    <title>S01 : E112 El Desprecio - S01:E112 - El Desprecio</title>
+    <sub-title>El Desprecio</sub-title>
+    <desc>Israel exige a Pastora que salga de su casa; la mujer hace saber que Illis se hizo pasar por ella.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208094410 +0100" stop="20261208103925 +0100">
+    <title>S01 : E113 El Desprecio - S01:E113 - El Desprecio</title>
+    <sub-title>El Desprecio</sub-title>
+    <desc>Una seductora Pastora recibe a Amado, pero luego se torna agresiva; desea saber cuánto ha pagado al abogado por traicionarla.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208103926 +0100" stop="20261208113009 +0100">
+    <title>S01 : E64 La Trepadora - S01:E064- Conflicts and Revelations - La Trepadora</title>
+    <sub-title>La Trepadora</sub-title>
+    <desc>Hilario asegura a Moncho que piensa asistir a la cita que le hicieron a Florencia para enfrentar a esa persona misteriosa que se ha atrevido a esconderse de él en sus propias tierras. Leopoldo pide a Marisa averigüe todo lo que esté pasando entre su familia y los Guanipa, pues necesita estar informado al respecto. Nicolás avisa a Victoria y a Adelaida que Hilario está herido, pero ya fue llevado al hospital; Victoria está convencida de que fue la familia del joven Del Casal quienes lo atacaron a pesar de que Nicolás asegura que no es así. Florencia les revela a Victoria, Adelaida y Nicolás que Hilario le dijo que fue Zambrano, su antiguo capataz, quien lo hirió; además, la joven Zapata...</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208113010 +0100" stop="20261208122043 +0100">
+    <title>S01 : E65 La Trepadora - S01:E065- Dramatization Episode - La Trepadora</title>
+    <sub-title>La Trepadora</sub-title>
+    <desc>Adelaida informa a Hilario que los médicos indican que debe ser trasladado a la capital para operarlo. Jonás visita a Liliana para invitarla a su matrimonio con Antonieta; aunque el joven asegura estar contento con el evento, la muchacha percibe que Jonás no está muy convencido con el paso que va a dar. Victoria agradece a Nicolás que salvara a Hilario; la pareja se sorprende al ver a Federico, pues Del Casal creía que su primo ya no estaba en el llano; al quedarse a solas de nuevo, Victoria abraza a Nicolás en un gesto de agradecimiento; momento en el cual Florencia los sorprende y evidencia su molestia al verlos tan juntos. Fernanda asegura a Nicolás que ya tiene las pruebas que...</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208122044 +0100" stop="20261208131216 +0100">
+    <title>S01 : E41 Te Tengo en Salsa - S01:E41- Adriana's Care - Te Tengo en Salsa</title>
+    <sub-title>Te Tengo en Salsa</sub-title>
+    <desc>Ya en la habitación, Adriana se deshace en atenciones hacia el gordo. Carlos Raúl, devastado, se retira.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208131217 +0100" stop="20261208140345 +0100">
+    <title>S01 : E42 Te Tengo en Salsa - S01:E42- César's Critical Injury - Te Tengo en Salsa</title>
+    <sub-title>Te Tengo en Salsa</sub-title>
+    <desc>El médico le comunica a Carlos Raúl que la severa lesión que padece César en la cabeza podría causarle la muerte tarde o temprano.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208140346 +0100" stop="20261208145409 +0100">
+    <title>Abigail - S05:E007  - Episode 7</title>
+    <desc>Carlos Alfredo reprocha a Abigail el haber permitido que Álvaro adopte a su hijo. Cheito lleno de ira, después de enterarse que intentó matar a Abigail, ataca a María Begoña y trata de ahorcarla. Carlos Alfredo y Abigail se besan, mientras Álvaro los ve.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208145410 +0100" stop="20261208154259 +0100">
+    <title>Abigail - S05:E008  - Episode 8</title>
+    <desc>Cheito asegura que María Begoña no merece estar viva y pierde su reloj. Carlos Alfredo le exige a María Begoña que no se involucre más con Cheito y ésta llorando le pide perdón. María Begoña engaña a María Clara y la hace usar su peluca.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208154300 +0100" stop="20261208163727 +0100">
+    <title>S01 : E59 Corazón Traicionado - S01:E59- Betrayal in the Darkness - Corazon Traicionado</title>
+    <sub-title>Corazon Traicionado</sub-title>
+    <desc>Luego de ser sometida y secuestrada, ya dentro de la camioneta, Lorena se encuentra de frente con Pedro Lobo quien la acusa de traidora; ella sabe que está en peligro de muerte. Alberto y su tío llegan al anticuario; al ver a este último la empleada intenta avisarle a Pedro, pero Claudio se adelanta y se muestra como un cliente cualquiera que pisa por primera vez la tienda.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208163728 +0100" stop="20261208173156 +0100">
+    <title>S01 : E59 Corazón Traicionado - S01:E59- Betrayal in the Darkness - Corazon Traicionado</title>
+    <sub-title>Corazon Traicionado</sub-title>
+    <desc>Luego de ser sometida y secuestrada, ya dentro de la camioneta, Lorena se encuentra de frente con Pedro Lobo quien la acusa de traidora; ella sabe que está en peligro de muerte. Alberto y su tío llegan al anticuario; al ver a este último la empleada intenta avisarle a Pedro, pero Claudio se adelanta y se muestra como un cliente cualquiera que pisa por primera vez la tienda.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208173157 +0100" stop="20261208182744 +0100">
+    <title>S01 : E112 El Desprecio - S01:E112 - El Desprecio</title>
+    <sub-title>El Desprecio</sub-title>
+    <desc>Israel exige a Pastora que salga de su casa; la mujer hace saber que Illis se hizo pasar por ella.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208182745 +0100" stop="20261208192301 +0100">
+    <title>S01 : E113 El Desprecio - S01:E113 - El Desprecio</title>
+    <sub-title>El Desprecio</sub-title>
+    <desc>Una seductora Pastora recibe a Amado, pero luego se torna agresiva; desea saber cuánto ha pagado al abogado por traicionarla.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208192302 +0100" stop="20261208201558 +0100">
+    <title>S01 : E64 La Trepadora - S01:E064- Conflicts and Revelations - La Trepadora</title>
+    <sub-title>La Trepadora</sub-title>
+    <desc>Hilario asegura a Moncho que piensa asistir a la cita que le hicieron a Florencia para enfrentar a esa persona misteriosa que se ha atrevido a esconderse de él en sus propias tierras. Leopoldo pide a Marisa averigüe todo lo que esté pasando entre su familia y los Guanipa, pues necesita estar informado al respecto. Nicolás avisa a Victoria y a Adelaida que Hilario está herido, pero ya fue llevado al hospital; Victoria está convencida de que fue la familia del joven Del Casal quienes lo atacaron a pesar de que Nicolás asegura que no es así. Florencia les revela a Victoria, Adelaida y Nicolás que Hilario le dijo que fue Zambrano, su antiguo capataz, quien lo hirió; además, la joven Zapata...</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208201559 +0100" stop="20261208210847 +0100">
+    <title>S01 : E65 La Trepadora - S01:E065- Dramatization Episode - La Trepadora</title>
+    <sub-title>La Trepadora</sub-title>
+    <desc>Adelaida informa a Hilario que los médicos indican que debe ser trasladado a la capital para operarlo. Jonás visita a Liliana para invitarla a su matrimonio con Antonieta; aunque el joven asegura estar contento con el evento, la muchacha percibe que Jonás no está muy convencido con el paso que va a dar. Victoria agradece a Nicolás que salvara a Hilario; la pareja se sorprende al ver a Federico, pues Del Casal creía que su primo ya no estaba en el llano; al quedarse a solas de nuevo, Victoria abraza a Nicolás en un gesto de agradecimiento; momento en el cual Florencia los sorprende y evidencia su molestia al verlos tan juntos. Fernanda asegura a Nicolás que ya tiene las pruebas que...</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208210848 +0100" stop="20261208220020 +0100">
+    <title>S01 : E41 Te Tengo en Salsa - S01:E41- Adriana's Care - Te Tengo en Salsa</title>
+    <sub-title>Te Tengo en Salsa</sub-title>
+    <desc>Ya en la habitación, Adriana se deshace en atenciones hacia el gordo. Carlos Raúl, devastado, se retira.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208220021 +0100" stop="20261208225148 +0100">
+    <title>S01 : E42 Te Tengo en Salsa - S01:E42- César's Critical Injury - Te Tengo en Salsa</title>
+    <sub-title>Te Tengo en Salsa</sub-title>
+    <desc>El médico le comunica a Carlos Raúl que la severa lesión que padece César en la cabeza podría causarle la muerte tarde o temprano.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208225149 +0100" stop="20261208234213 +0100">
+    <title>Abigail - S05:E007  - Konfrontasi</title>
+    <desc>Carlos Alfredo reprocha a Abigail el haber permitido que Álvaro adopte a su hijo. Cheito lleno de ira, después de enterarse que intentó matar a Abigail, ataca a María Begoña y trata de ahorcarla. Carlos Alfredo y Abigail se besan, mientras Álvaro los ve.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261208234214 +0100" stop="20261209003103 +0100">
+    <title>Abigail - S05:E008  - خيانة و deception</title>
+    <desc>Cheito asegura que María Begoña no merece estar viva y pierde su reloj. Carlos Alfredo le exige a María Begoña que no se involucre más con Cheito y ésta llorando le pide perdón. María Begoña engaña a María Clara y la hace usar su peluca.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209003104 +0100" stop="20261209012531 +0100">
+    <title>S01 : E59 Corazón Traicionado - S01:E59- Betrayal in the Darkness - Corazon Traicionado</title>
+    <sub-title>Corazon Traicionado</sub-title>
+    <desc>Luego de ser sometida y secuestrada, ya dentro de la camioneta, Lorena se encuentra de frente con Pedro Lobo quien la acusa de traidora; ella sabe que está en peligro de muerte. Alberto y su tío llegan al anticuario; al ver a este último la empleada intenta avisarle a Pedro, pero Claudio se adelanta y se muestra como un cliente cualquiera que pisa por primera vez la tienda.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209012532 +0100" stop="20261209022000 +0100">
+    <title>S01 : E59 Corazón Traicionado - S01:E59- Betrayal in the Darkness - Corazon Traicionado</title>
+    <sub-title>Corazon Traicionado</sub-title>
+    <desc>Luego de ser sometida y secuestrada, ya dentro de la camioneta, Lorena se encuentra de frente con Pedro Lobo quien la acusa de traidora; ella sabe que está en peligro de muerte. Alberto y su tío llegan al anticuario; al ver a este último la empleada intenta avisarle a Pedro, pero Claudio se adelanta y se muestra como un cliente cualquiera que pisa por primera vez la tienda.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209022001 +0100" stop="20261209031548 +0100">
+    <title>S01 : E112 El Desprecio - S01:E112 - El Desprecio</title>
+    <sub-title>El Desprecio</sub-title>
+    <desc>Israel exige a Pastora que salga de su casa; la mujer hace saber que Illis se hizo pasar por ella.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209031549 +0100" stop="20261209041319 +0100">
+    <title>S01 : E113 El Desprecio - S01:E113 - El Desprecio</title>
+    <sub-title>El Desprecio</sub-title>
+    <desc>Una seductora Pastora recibe a Amado, pero luego se torna agresiva; desea saber cuánto ha pagado al abogado por traicionarla.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209041320 +0100" stop="20261209050830 +0100">
+    <title>S01 : E64 La Trepadora - S01:E064- Conflicts and Revelations - La Trepadora</title>
+    <sub-title>La Trepadora</sub-title>
+    <desc>Hilario asegura a Moncho que piensa asistir a la cita que le hicieron a Florencia para enfrentar a esa persona misteriosa que se ha atrevido a esconderse de él en sus propias tierras. Leopoldo pide a Marisa averigüe todo lo que esté pasando entre su familia y los Guanipa, pues necesita estar informado al respecto. Nicolás avisa a Victoria y a Adelaida que Hilario está herido, pero ya fue llevado al hospital; Victoria está convencida de que fue la familia del joven Del Casal quienes lo atacaron a pesar de que Nicolás asegura que no es así. Florencia les revela a Victoria, Adelaida y Nicolás que Hilario le dijo que fue Zambrano, su antiguo capataz, quien lo hirió; además, la joven Zapata...</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209050831 +0100" stop="20261209055905 +0100">
+    <title>S01 : E65 La Trepadora - S01:E065- Dramatization Episode - La Trepadora</title>
+    <sub-title>La Trepadora</sub-title>
+    <desc>Adelaida informa a Hilario que los médicos indican que debe ser trasladado a la capital para operarlo. Jonás visita a Liliana para invitarla a su matrimonio con Antonieta; aunque el joven asegura estar contento con el evento, la muchacha percibe que Jonás no está muy convencido con el paso que va a dar. Victoria agradece a Nicolás que salvara a Hilario; la pareja se sorprende al ver a Federico, pues Del Casal creía que su primo ya no estaba en el llano; al quedarse a solas de nuevo, Victoria abraza a Nicolás en un gesto de agradecimiento; momento en el cual Florencia los sorprende y evidencia su molestia al verlos tan juntos. Fernanda asegura a Nicolás que ya tiene las pruebas que...</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209055906 +0100" stop="20261209070007 +0100">
+    <title>S01 : E41 Te Tengo en Salsa - S01:E41- Adriana's Care - Te Tengo en Salsa</title>
+    <sub-title>Te Tengo en Salsa</sub-title>
+    <desc>Ya en la habitación, Adriana se deshace en atenciones hacia el gordo. Carlos Raúl, devastado, se retira.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209070008 +0100" stop="20261209075352 +0100">
+    <title>S01 : E60 Corazón Traicionado - S01:E60- The Confrontation of Ricardo and Paulina - Corazon Traicionado</title>
+    <sub-title>Corazon Traicionado</sub-title>
+    <desc>Ricardo por primera vez se impone ante Paulina, defendiendo con firmeza lo que siente por María Bonita - Culminado el interrogatorio de Isabel, Janet le espeta que no cree en su inocencia ni en la de Malena – Magda, por cuenta propia, decide y habla con Omar del video-confesión que grabó Lorena.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209075353 +0100" stop="20261209084649 +0100">
+    <title>S01 : E61 Corazón Traicionado - S01:E61- Revelation of Lorena's Video - Corazon Traicionado</title>
+    <sub-title>Corazon Traicionado</sub-title>
+    <desc>Magda le habla a Omar de la existencia de un video-confesión de Lorena y éste le exige revelar el contenido del mismo. Omar se presenta ante Pedro y le habla del video que lo incrimina en la muerte de Marco Aurelio Corona; Lobo casi no logra disimular su sorpresa y su furia.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209084650 +0100" stop="20261209094206 +0100">
+    <title>S01 : E113 El Desprecio - S01:E113 - El Desprecio</title>
+    <sub-title>El Desprecio</sub-title>
+    <desc>Una seductora Pastora recibe a Amado, pero luego se torna agresiva; desea saber cuánto ha pagado al abogado por traicionarla.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209094207 +0100" stop="20261209103705 +0100">
+    <title>S01 : E114 El Desprecio - S01:E114 - El Desprecio</title>
+    <sub-title>El Desprecio</sub-title>
+    <desc>Pastora, en el cuarto de Illis, analiza en que frasco diluir un ácido con el que piensa deformar a su gemela.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209103706 +0100" stop="20261209112740 +0100">
+    <title>S01 : E65 La Trepadora - S01:E065- Dramatization Episode - La Trepadora</title>
+    <sub-title>La Trepadora</sub-title>
+    <desc>Adelaida informa a Hilario que los médicos indican que debe ser trasladado a la capital para operarlo. Jonás visita a Liliana para invitarla a su matrimonio con Antonieta; aunque el joven asegura estar contento con el evento, la muchacha percibe que Jonás no está muy convencido con el paso que va a dar. Victoria agradece a Nicolás que salvara a Hilario; la pareja se sorprende al ver a Federico, pues Del Casal creía que su primo ya no estaba en el llano; al quedarse a solas de nuevo, Victoria abraza a Nicolás en un gesto de agradecimiento; momento en el cual Florencia los sorprende y evidencia su molestia al verlos tan juntos. Fernanda asegura a Nicolás que ya tiene las pruebas que...</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209112741 +0100" stop="20261209121832 +0100">
+    <title>S01 : E66 La Trepadora - S01:E066- The Impossible Wedding - La Trepadora</title>
+    <sub-title>La Trepadora</sub-title>
+    <desc>Fernanda, Nicolás y en especial Antonieta no pueden creer que sea cierto que Jonás no se va a presentar en el matrimonio como asegura Felipe; la señora le prohíbe a su hija que se ponga a llorar y les ordena a su sobrino y a Felipe que vayan en busca del novio y lo traigan aunque sea a empujones. La furia de Adelaida contra Hilario aumenta cuando el hombre sugiere que ella quiere irse a la ciudad para escuchar las palabras de amor de Hansen; la mujer exige a su esposo la respete. En la habitación de Nicolás en la mansión Alcoy, él y Victoria se dejan arrastrar por el amor que los une y se entregan a la pasión.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209121833 +0100" stop="20261209131000 +0100">
+    <title>S01 : E42 Te Tengo en Salsa - S01:E42- César's Critical Injury - Te Tengo en Salsa</title>
+    <sub-title>Te Tengo en Salsa</sub-title>
+    <desc>El médico le comunica a Carlos Raúl que la severa lesión que padece César en la cabeza podría causarle la muerte tarde o temprano.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209131001 +0100" stop="20261209140138 +0100">
+    <title>S01 : E43 Te Tengo en Salsa - S01:E43- Family Negotiations - Te Tengo en Salsa</title>
+    <sub-title>Te Tengo en Salsa</sub-title>
+    <desc>Salvatore intenta evadir la pregunta de su hijo sobre las nuevas negociaciones alegando que deben viajar. En un estallido, César le pregunta a su padre si se va a morir.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209140139 +0100" stop="20261209145028 +0100">
+    <title>Abigail - S05:E008  - Episode 8</title>
+    <desc>Cheito asegura que María Begoña no merece estar viva y pierde su reloj. Carlos Alfredo le exige a María Begoña que no se involucre más con Cheito y ésta llorando le pide perdón. María Begoña engaña a María Clara y la hace usar su peluca.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209145029 +0100" stop="20261209154214 +0100">
+    <title>Abigail - S05:E010  - Episode 10</title>
+    <desc>María Begoña luce afectada y Carlos Alfredo la consuela. Lucía sospecha que María Begoña tuvo algo que ver con la muerte de María Clara. Abigail le dice a Cheito que debe escoger entre ella o Carlos Alfredo.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209154215 +0100" stop="20261209163559 +0100">
+    <title>S01 : E60 Corazón Traicionado - S01:E60- The Confrontation of Ricardo and Paulina - Corazon Traicionado</title>
+    <sub-title>Corazon Traicionado</sub-title>
+    <desc>Ricardo por primera vez se impone ante Paulina, defendiendo con firmeza lo que siente por María Bonita - Culminado el interrogatorio de Isabel, Janet le espeta que no cree en su inocencia ni en la de Malena – Magda, por cuenta propia, decide y habla con Omar del video-confesión que grabó Lorena.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209163600 +0100" stop="20261209172944 +0100">
+    <title>S01 : E60 Corazón Traicionado - S01:E60- The Confrontation of Ricardo and Paulina - Corazon Traicionado</title>
+    <sub-title>Corazon Traicionado</sub-title>
+    <desc>Ricardo por primera vez se impone ante Paulina, defendiendo con firmeza lo que siente por María Bonita - Culminado el interrogatorio de Isabel, Janet le espeta que no cree en su inocencia ni en la de Malena – Magda, por cuenta propia, decide y habla con Omar del video-confesión que grabó Lorena.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209172945 +0100" stop="20261209182501 +0100">
+    <title>S01 : E113 El Desprecio - S01:E113 - El Desprecio</title>
+    <sub-title>El Desprecio</sub-title>
+    <desc>Una seductora Pastora recibe a Amado, pero luego se torna agresiva; desea saber cuánto ha pagado al abogado por traicionarla.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209182502 +0100" stop="20261209192000 +0100">
+    <title>S01 : E114 El Desprecio - S01:E114 - El Desprecio</title>
+    <sub-title>El Desprecio</sub-title>
+    <desc>Pastora, en el cuarto de Illis, analiza en que frasco diluir un ácido con el que piensa deformar a su gemela.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209192001 +0100" stop="20261209201249 +0100">
+    <title>S01 : E65 La Trepadora - S01:E065- Dramatization Episode - La Trepadora</title>
+    <sub-title>La Trepadora</sub-title>
+    <desc>Adelaida informa a Hilario que los médicos indican que debe ser trasladado a la capital para operarlo. Jonás visita a Liliana para invitarla a su matrimonio con Antonieta; aunque el joven asegura estar contento con el evento, la muchacha percibe que Jonás no está muy convencido con el paso que va a dar. Victoria agradece a Nicolás que salvara a Hilario; la pareja se sorprende al ver a Federico, pues Del Casal creía que su primo ya no estaba en el llano; al quedarse a solas de nuevo, Victoria abraza a Nicolás en un gesto de agradecimiento; momento en el cual Florencia los sorprende y evidencia su molestia al verlos tan juntos. Fernanda asegura a Nicolás que ya tiene las pruebas que...</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209201250 +0100" stop="20261209210555 +0100">
+    <title>S01 : E66 La Trepadora - S01:E066- The Impossible Wedding - La Trepadora</title>
+    <sub-title>La Trepadora</sub-title>
+    <desc>Fernanda, Nicolás y en especial Antonieta no pueden creer que sea cierto que Jonás no se va a presentar en el matrimonio como asegura Felipe; la señora le prohíbe a su hija que se ponga a llorar y les ordena a su sobrino y a Felipe que vayan en busca del novio y lo traigan aunque sea a empujones. La furia de Adelaida contra Hilario aumenta cuando el hombre sugiere que ella quiere irse a la ciudad para escuchar las palabras de amor de Hansen; la mujer exige a su esposo la respete. En la habitación de Nicolás en la mansión Alcoy, él y Victoria se dejan arrastrar por el amor que los une y se entregan a la pasión.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209210556 +0100" stop="20261209215724 +0100">
+    <title>S01 : E42 Te Tengo en Salsa - S01:E42- César's Critical Injury - Te Tengo en Salsa</title>
+    <sub-title>Te Tengo en Salsa</sub-title>
+    <desc>El médico le comunica a Carlos Raúl que la severa lesión que padece César en la cabeza podría causarle la muerte tarde o temprano.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209215725 +0100" stop="20261209224901 +0100">
+    <title>S01 : E43 Te Tengo en Salsa - S01:E43- Family Negotiations - Te Tengo en Salsa</title>
+    <sub-title>Te Tengo en Salsa</sub-title>
+    <desc>Salvatore intenta evadir la pregunta de su hijo sobre las nuevas negociaciones alegando que deben viajar. En un estallido, César le pregunta a su padre si se va a morir.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209224902 +0100" stop="20261209233751 +0100">
+    <title>Abigail - S05:E008  - خيانة و deception</title>
+    <desc>Cheito asegura que María Begoña no merece estar viva y pierde su reloj. Carlos Alfredo le exige a María Begoña que no se involucre más con Cheito y ésta llorando le pide perdón. María Begoña engaña a María Clara y la hace usar su peluca.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261209233752 +0100" stop="20261210002937 +0100">
+    <title>Abigail - S05:E010  - Rahsia dan Pengorbanan</title>
+    <desc>María Begoña luce afectada y Carlos Alfredo la consuela. Lucía sospecha que María Begoña tuvo algo que ver con la muerte de María Clara. Abigail le dice a Cheito que debe escoger entre ella o Carlos Alfredo.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210002938 +0100" stop="20261210012322 +0100">
+    <title>S01 : E60 Corazón Traicionado - S01:E60- The Confrontation of Ricardo and Paulina - Corazon Traicionado</title>
+    <sub-title>Corazon Traicionado</sub-title>
+    <desc>Ricardo por primera vez se impone ante Paulina, defendiendo con firmeza lo que siente por María Bonita - Culminado el interrogatorio de Isabel, Janet le espeta que no cree en su inocencia ni en la de Malena – Magda, por cuenta propia, decide y habla con Omar del video-confesión que grabó Lorena.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210012323 +0100" stop="20261210021708 +0100">
+    <title>S01 : E60 Corazón Traicionado - S01:E60- The Confrontation of Ricardo and Paulina - Corazon Traicionado</title>
+    <sub-title>Corazon Traicionado</sub-title>
+    <desc>Ricardo por primera vez se impone ante Paulina, defendiendo con firmeza lo que siente por María Bonita - Culminado el interrogatorio de Isabel, Janet le espeta que no cree en su inocencia ni en la de Malena – Magda, por cuenta propia, decide y habla con Omar del video-confesión que grabó Lorena.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210021709 +0100" stop="20261210031224 +0100">
+    <title>S01 : E113 El Desprecio - S01:E113 - El Desprecio</title>
+    <sub-title>El Desprecio</sub-title>
+    <desc>Una seductora Pastora recibe a Amado, pero luego se torna agresiva; desea saber cuánto ha pagado al abogado por traicionarla.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210031225 +0100" stop="20261210040938 +0100">
+    <title>S01 : E114 El Desprecio - S01:E114 - El Desprecio</title>
+    <sub-title>El Desprecio</sub-title>
+    <desc>Pastora, en el cuarto de Illis, analiza en que frasco diluir un ácido con el que piensa deformar a su gemela.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210040939 +0100" stop="20261210050440 +0100">
+    <title>S01 : E65 La Trepadora - S01:E065- Dramatization Episode - La Trepadora</title>
+    <sub-title>La Trepadora</sub-title>
+    <desc>Adelaida informa a Hilario que los médicos indican que debe ser trasladado a la capital para operarlo. Jonás visita a Liliana para invitarla a su matrimonio con Antonieta; aunque el joven asegura estar contento con el evento, la muchacha percibe que Jonás no está muy convencido con el paso que va a dar. Victoria agradece a Nicolás que salvara a Hilario; la pareja se sorprende al ver a Federico, pues Del Casal creía que su primo ya no estaba en el llano; al quedarse a solas de nuevo, Victoria abraza a Nicolás en un gesto de agradecimiento; momento en el cual Florencia los sorprende y evidencia su molestia al verlos tan juntos. Fernanda asegura a Nicolás que ya tiene las pruebas que...</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210050441 +0100" stop="20261210055533 +0100">
+    <title>S01 : E66 La Trepadora - S01:E066- The Impossible Wedding - La Trepadora</title>
+    <sub-title>La Trepadora</sub-title>
+    <desc>Fernanda, Nicolás y en especial Antonieta no pueden creer que sea cierto que Jonás no se va a presentar en el matrimonio como asegura Felipe; la señora le prohíbe a su hija que se ponga a llorar y les ordena a su sobrino y a Felipe que vayan en busca del novio y lo traigan aunque sea a empujones. La furia de Adelaida contra Hilario aumenta cuando el hombre sugiere que ella quiere irse a la ciudad para escuchar las palabras de amor de Hansen; la mujer exige a su esposo la respete. En la habitación de Nicolás en la mansión Alcoy, él y Victoria se dejan arrastrar por el amor que los une y se entregan a la pasión.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210055534 +0100" stop="20261210070007 +0100">
+    <title>S01 : E42 Te Tengo en Salsa - S01:E42- César's Critical Injury - Te Tengo en Salsa</title>
+    <sub-title>Te Tengo en Salsa</sub-title>
+    <desc>El médico le comunica a Carlos Raúl que la severa lesión que padece César en la cabeza podría causarle la muerte tarde o temprano.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210070008 +0100" stop="20261210075304 +0100">
+    <title>S01 : E61 Corazón Traicionado - S01:E61- Revelation of Lorena's Video - Corazon Traicionado</title>
+    <sub-title>Corazon Traicionado</sub-title>
+    <desc>Magda le habla a Omar de la existencia de un video-confesión de Lorena y éste le exige revelar el contenido del mismo. Omar se presenta ante Pedro y le habla del video que lo incrimina en la muerte de Marco Aurelio Corona; Lobo casi no logra disimular su sorpresa y su furia.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210075305 +0100" stop="20261210084707 +0100">
+    <title>S01 : E62 Corazón Traicionado - S01:E62- Moments of Tension - Corazon Traicionado</title>
+    <sub-title>Corazon Traicionado</sub-title>
+    <desc>Alberto lleva a Ignacio al hospital para que sea atendido por el Dr. Olimpo, mientras continúa intentando contactar telefónicamente a Lorena. Sin conmiseración alguna, Pedro asesina a sangre fría a Magda ante los ojos de Lorena.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210084708 +0100" stop="20261210094207 +0100">
+    <title>S01 : E114 El Desprecio - S01:E114 - El Desprecio</title>
+    <sub-title>El Desprecio</sub-title>
+    <desc>Pastora, en el cuarto de Illis, analiza en que frasco diluir un ácido con el que piensa deformar a su gemela.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210094208 +0100" stop="20261210103818 +0100">
+    <title>S01 : E115 El Desprecio - S01:E115 - El Desprecio</title>
+    <sub-title>El Desprecio</sub-title>
+    <desc>Fingiéndose ofendida, Tamara reclama a los gritos el tener que dormir con Gabriel al entrar a su cuarto, Barón la besa con el fin de hacerla callar.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210103819 +0100" stop="20261210112911 +0100">
+    <title>S01 : E66 La Trepadora - S01:E066- The Impossible Wedding - La Trepadora</title>
+    <sub-title>La Trepadora</sub-title>
+    <desc>Fernanda, Nicolás y en especial Antonieta no pueden creer que sea cierto que Jonás no se va a presentar en el matrimonio como asegura Felipe; la señora le prohíbe a su hija que se ponga a llorar y les ordena a su sobrino y a Felipe que vayan en busca del novio y lo traigan aunque sea a empujones. La furia de Adelaida contra Hilario aumenta cuando el hombre sugiere que ella quiere irse a la ciudad para escuchar las palabras de amor de Hansen; la mujer exige a su esposo la respete. En la habitación de Nicolás en la mansión Alcoy, él y Victoria se dejan arrastrar por el amor que los une y se entregan a la pasión.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210112912 +0100" stop="20261210122014 +0100">
+    <title>S01 : E67 La Trepadora - S01:E067 - Episodio 67 - La Trepadora</title>
+    <sub-title>La Trepadora</sub-title>
+    <desc>Melihat Hilario yang sakit, Florencia mengaku bahwa, untuk pertama kalinya, dia tidak melihatnya dengan kebencian yang biasanya dia rasakan. Nicolás dan Victoria mengucapkan selamat tinggal dengan ciuman manis dan harapan bahwa ketika mereka bertemu lagi, tidak ada yang perlu ditakuti, sebelum mereka meninggalkan rumah besar Alcoy, Victoria berpura-pura di hadapan pembantu bahwa dia melupakan sesuatu dan kembali ke kamar kekasihnya, di mana dia mendapatkan video yang menunjukkan namanya. Kecemasan bertambah di dalam diri Victoria ketika Nicolás membiarkan beberapa polisi masuk yang berniat menangkapnya dan Nicolás menunjuknya sebagai pembunuh Leopoldo Alcoy. Hilario meyakinkan Florencia...</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210122015 +0100" stop="20261210131151 +0100">
+    <title>S01 : E43 Te Tengo en Salsa - S01:E43- Family Negotiations - Te Tengo en Salsa</title>
+    <sub-title>Te Tengo en Salsa</sub-title>
+    <desc>Salvatore intenta evadir la pregunta de su hijo sobre las nuevas negociaciones alegando que deben viajar. En un estallido, César le pregunta a su padre si se va a morir.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210131152 +0100" stop="20261210140327 +0100">
+    <title>S01 : E44 Te Tengo en Salsa - S01:E44- A New Day - Te Tengo en Salsa</title>
+    <sub-title>Te Tengo en Salsa</sub-title>
+    <desc>En un nuevo día, un deprimido César es sorprendido por Adriana quien ha ido a visitarlo acompañado de la pequeña Tatianita.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210140328 +0100" stop="20261210145513 +0100">
+    <title>Abigail - S05:E010  - Episode 10</title>
+    <desc>María Begoña luce afectada y Carlos Alfredo la consuela. Lucía sospecha que María Begoña tuvo algo que ver con la muerte de María Clara. Abigail le dice a Cheito que debe escoger entre ella o Carlos Alfredo.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210145514 +0100" stop="20261210154608 +0100">
+    <title>Abigail - S05:E011  - Episode 11</title>
+    <desc>Carlos Alfredo y Abigail se avergüenzan ante la madurez de su hijo quien sólo quiere verlos juntos. Abigail es capaz de culparse para que su hijo no vaya a la cárcel.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210154609 +0100" stop="20261210163905 +0100">
+    <title>S01 : E61 Corazón Traicionado - S01:E61- Revelation of Lorena's Video - Corazon Traicionado</title>
+    <sub-title>Corazon Traicionado</sub-title>
+    <desc>Magda le habla a Omar de la existencia de un video-confesión de Lorena y éste le exige revelar el contenido del mismo. Omar se presenta ante Pedro y le habla del video que lo incrimina en la muerte de Marco Aurelio Corona; Lobo casi no logra disimular su sorpresa y su furia.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210163906 +0100" stop="20261210173202 +0100">
+    <title>S01 : E61 Corazón Traicionado - S01:E61- Revelation of Lorena's Video - Corazon Traicionado</title>
+    <sub-title>Corazon Traicionado</sub-title>
+    <desc>Magda le habla a Omar de la existencia de un video-confesión de Lorena y éste le exige revelar el contenido del mismo. Omar se presenta ante Pedro y le habla del video que lo incrimina en la muerte de Marco Aurelio Corona; Lobo casi no logra disimular su sorpresa y su furia.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210173203 +0100" stop="20261210182702 +0100">
+    <title>S01 : E114 El Desprecio - S01:E114 - El Desprecio</title>
+    <sub-title>El Desprecio</sub-title>
+    <desc>Pastora, en el cuarto de Illis, analiza en que frasco diluir un ácido con el que piensa deformar a su gemela.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210182703 +0100" stop="20261210192313 +0100">
+    <title>S01 : E115 El Desprecio - S01:E115 - El Desprecio</title>
+    <sub-title>El Desprecio</sub-title>
+    <desc>Fingiéndose ofendida, Tamara reclama a los gritos el tener que dormir con Gabriel al entrar a su cuarto, Barón la besa con el fin de hacerla callar.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210192314 +0100" stop="20261210201620 +0100">
+    <title>S01 : E66 La Trepadora - S01:E066- The Impossible Wedding - La Trepadora</title>
+    <sub-title>La Trepadora</sub-title>
+    <desc>Fernanda, Nicolás y en especial Antonieta no pueden creer que sea cierto que Jonás no se va a presentar en el matrimonio como asegura Felipe; la señora le prohíbe a su hija que se ponga a llorar y les ordena a su sobrino y a Felipe que vayan en busca del novio y lo traigan aunque sea a empujones. La furia de Adelaida contra Hilario aumenta cuando el hombre sugiere que ella quiere irse a la ciudad para escuchar las palabras de amor de Hansen; la mujer exige a su esposo la respete. En la habitación de Nicolás en la mansión Alcoy, él y Victoria se dejan arrastrar por el amor que los une y se entregan a la pasión.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210201621 +0100" stop="20261210210937 +0100">
+    <title>S01 : E67 La Trepadora - S01:E067 - Episodio 67 - La Trepadora</title>
+    <sub-title>La Trepadora</sub-title>
+    <desc>Seeing Hilario ill, Florencia confesses that, for the first time, she does not see him with the same hatred she usually has for him. Nicolás and Victoria say goodbye with a sweet kiss and the hope that the next time they see each other neither will have anything to fear. Before leaving the Alcoy mansion, Victoria pretends to the butler that she has left something behind and returns to her beloved's room, where she gets a video with his name on it. The impression grows on Victoria when Nicolás lets in some policemen who pretend to arrest her and Nicolás points her out as the murderer of Leopoldo Alcoy. Hilario assures Florencia that, when she recovers, she will deserve the kiss he just...</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210210938 +0100" stop="20261210220115 +0100">
+    <title>S01 : E43 Te Tengo en Salsa - S01:E43- Family Negotiations - Te Tengo en Salsa</title>
+    <sub-title>Te Tengo en Salsa</sub-title>
+    <desc>Salvatore intenta evadir la pregunta de su hijo sobre las nuevas negociaciones alegando que deben viajar. En un estallido, César le pregunta a su padre si se va a morir.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210220116 +0100" stop="20261210225250 +0100">
+    <title>S01 : E44 Te Tengo en Salsa - S01:E44- A New Day - Te Tengo en Salsa</title>
+    <sub-title>Te Tengo en Salsa</sub-title>
+    <desc>En un nuevo día, un deprimido César es sorprendido por Adriana quien ha ido a visitarlo acompañado de la pequeña Tatianita.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210225251 +0100" stop="20261210234436 +0100">
+    <title>Abigail - S05:E010  - Segredos e Sacrifícios</title>
+    <desc>María Begoña luce afectada y Carlos Alfredo la consuela. Lucía sospecha que María Begoña tuvo algo que ver con la muerte de María Clara. Abigail le dice a Cheito que debe escoger entre ella o Carlos Alfredo.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261210234437 +0100" stop="20261211003531 +0100">
+    <title>Abigail - S05:E011  - روابط أسرية</title>
+    <desc>Carlos Alfredo y Abigail se avergüenzan ante la madurez de su hijo quien sólo quiere verlos juntos. Abigail es capaz de culparse para que su hijo no vaya a la cárcel.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211003532 +0100" stop="20261211012828 +0100">
+    <title>S01 : E61 Corazón Traicionado - S01:E61- Revelation of Lorena's Video - Corazon Traicionado</title>
+    <sub-title>Corazon Traicionado</sub-title>
+    <desc>Magda le habla a Omar de la existencia de un video-confesión de Lorena y éste le exige revelar el contenido del mismo. Omar se presenta ante Pedro y le habla del video que lo incrimina en la muerte de Marco Aurelio Corona; Lobo casi no logra disimular su sorpresa y su furia.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211012829 +0100" stop="20261211022125 +0100">
+    <title>S01 : E61 Corazón Traicionado - S01:E61- Revelation of Lorena's Video - Corazon Traicionado</title>
+    <sub-title>Corazon Traicionado</sub-title>
+    <desc>Magda le habla a Omar de la existencia de un video-confesión de Lorena y éste le exige revelar el contenido del mismo. Omar se presenta ante Pedro y le habla del video que lo incrimina en la muerte de Marco Aurelio Corona; Lobo casi no logra disimular su sorpresa y su furia.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211022126 +0100" stop="20261211031625 +0100">
+    <title>S01 : E114 El Desprecio - S01:E114 - El Desprecio</title>
+    <sub-title>El Desprecio</sub-title>
+    <desc>Pastora, en el cuarto de Illis, analiza en que frasco diluir un ácido con el que piensa deformar a su gemela.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211031626 +0100" stop="20261211041451 +0100">
+    <title>S01 : E115 El Desprecio - S01:E115 - El Desprecio</title>
+    <sub-title>El Desprecio</sub-title>
+    <desc>Fingiéndose ofendida, Tamara reclama a los gritos el tener que dormir con Gabriel al entrar a su cuarto, Barón la besa con el fin de hacerla callar.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211041452 +0100" stop="20261211051011 +0100">
+    <title>S01 : E66 La Trepadora - S01:E066- The Impossible Wedding - La Trepadora</title>
+    <sub-title>La Trepadora</sub-title>
+    <desc>Fernanda, Nicolás y en especial Antonieta no pueden creer que sea cierto que Jonás no se va a presentar en el matrimonio como asegura Felipe; la señora le prohíbe a su hija que se ponga a llorar y les ordena a su sobrino y a Felipe que vayan en busca del novio y lo traigan aunque sea a empujones. La furia de Adelaida contra Hilario aumenta cuando el hombre sugiere que ella quiere irse a la ciudad para escuchar las palabras de amor de Hansen; la mujer exige a su esposo la respete. En la habitación de Nicolás en la mansión Alcoy, él y Victoria se dejan arrastrar por el amor que los une y se entregan a la pasión.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211051012 +0100" stop="20261211060114 +0100">
+    <title>S01 : E67 La Trepadora - S01:E067 - Episodio 67 - La Trepadora</title>
+    <sub-title>La Trepadora</sub-title>
+    <desc>Seeing Hilario ill, Florencia confesses that, for the first time, she does not see him with the same hatred she usually has for him. Nicolás and Victoria say goodbye with a sweet kiss and the hope that the next time they see each other neither will have anything to fear. Before leaving the Alcoy mansion, Victoria pretends to the butler that she has left something behind and returns to her beloved's room, where she gets a video with his name on it. The impression grows on Victoria when Nicolás lets in some policemen who pretend to arrest her and Nicolás points her out as the murderer of Leopoldo Alcoy. Hilario assures Florencia that, when she recovers, she will deserve the kiss he just...</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211060115 +0100" stop="20261211070007 +0100">
+    <title>S01 : E43 Te Tengo en Salsa - S01:E43- Family Negotiations - Te Tengo en Salsa</title>
+    <sub-title>Te Tengo en Salsa</sub-title>
+    <desc>Salvatore intenta evadir la pregunta de su hijo sobre las nuevas negociaciones alegando que deben viajar. En un estallido, César le pregunta a su padre si se va a morir.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211070008 +0100" stop="20261211075410 +0100">
+    <title>S01 : E62 Corazón Traicionado - S01:E62- Moments of Tension - Corazon Traicionado</title>
+    <sub-title>Corazon Traicionado</sub-title>
+    <desc>Alberto lleva a Ignacio al hospital para que sea atendido por el Dr. Olimpo, mientras continúa intentando contactar telefónicamente a Lorena. Sin conmiseración alguna, Pedro asesina a sangre fría a Magda ante los ojos de Lorena.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211075411 +0100" stop="20261211084807 +0100">
+    <title>S01 : E63 Corazón Traicionado - S01:E63- Under Bail - Corazon Traicionado</title>
+    <sub-title>Corazon Traicionado</sub-title>
+    <desc>Lorena en shock ante el cuerpo sin vida de su comadre y amiga. Pedro, frío, la obliga a verlo a los ojos y le advierte que con un sicario no se juega; que la próxima vez que se le ocurra traicionarlo, la víctima será su hijo. El Juez Montilla afirma que dependiendo de lo que se discuta y los acuerdos a los que lleguen en esa audiencia, podrá revocar o no la libertad bajo fianza de Isabel.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211084808 +0100" stop="20261211094419 +0100">
+    <title>S01 : E115 El Desprecio - S01:E115 - El Desprecio</title>
+    <sub-title>El Desprecio</sub-title>
+    <desc>Fingiéndose ofendida, Tamara reclama a los gritos el tener que dormir con Gabriel al entrar a su cuarto, Barón la besa con el fin de hacerla callar.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211094420 +0100" stop="20261211104051 +0100">
+    <title>S01 : E116 El Desprecio - S01:E116 - El Desprecio</title>
+    <sub-title>El Desprecio</sub-title>
+    <desc>Amado amenaza a Lucely con matarla por detenerlo ante Raúl, Octavia y la policía. Linares implora a Caballero que le perdone la vida.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211104052 +0100" stop="20261211113155 +0100">
+    <title>S01 : E67 La Trepadora - S01:E067 - Episodio 67 - La Trepadora</title>
+    <sub-title>La Trepadora</sub-title>
+    <desc>Seeing Hilario ill, Florencia confesses that, for the first time, she does not see him with the same hatred she usually has for him. Nicolás and Victoria say goodbye with a sweet kiss and the hope that the next time they see each other neither will have anything to fear. Before leaving the Alcoy mansion, Victoria pretends to the butler that she has left something behind and returns to her beloved's room, where she gets a video with his name on it. The impression grows on Victoria when Nicolás lets in some policemen who pretend to arrest her and Nicolás points her out as the murderer of Leopoldo Alcoy. Hilario assures Florencia that, when she recovers, she will deserve the kiss he just...</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211113156 +0100" stop="20261211122331 +0100">
+    <title>S01 : E68 La Trepadora - S01:E068- Nicolás accuses Victoria of being like Hilario Guanipa - La Trepadora</title>
+    <sub-title>La Trepadora</sub-title>
+    <desc>Nicolás acusa a Victoria de ser igual que Hilario Guanipa; la joven, herida, asegura a Del Casal que, cuando salga en libertad, le va a demostrar que tiene razón en decirle que es igual a su padre; pues fue Hilario quien le enseñó a los Del Casal que no valen nada y ella hará lo mismo. Nicolás promete a Florencia amarla como ella desea y no permitir que Hilario la aparte de él, promesa que sella con un dulce beso que la joven acepta enamorada. Victoria exige a Hansen le explique cómo es que Cantarrana ya no es de su familia; la muchacha enfurece cuando el empresario aclara que el traspaso se realizó a través de Fernanda; en ese momento llega Nicolás. Felipe se muestra solidario con...</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211122332 +0100" stop="20261211131506 +0100">
+    <title>S01 : E44 Te Tengo en Salsa - S01:E44- A New Day - Te Tengo en Salsa</title>
+    <sub-title>Te Tengo en Salsa</sub-title>
+    <desc>En un nuevo día, un deprimido César es sorprendido por Adriana quien ha ido a visitarlo acompañado de la pequeña Tatianita.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211131507 +0100" stop="20261211140650 +0100">
+    <title>S01 : E45 Te Tengo en Salsa - S01:E45- The argument between Carlos Raúl and César - Te Tengo en Salsa</title>
+    <sub-title>Te Tengo en Salsa</sub-title>
+    <desc>Luego de una fuerte discusión con César, Carlos Raúl se marcha no sin antes manifestarle que algún día se arrepentirá de haberlo llamado hipócrita.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211140651 +0100" stop="20261211145745 +0100">
+    <title>Abigail - S05:E011  - Laços Familiares</title>
+    <desc>Carlos Alfredo y Abigail se avergüenzan ante la madurez de su hijo quien sólo quiere verlos juntos. Abigail es capaz de culparse para que su hijo no vaya a la cárcel.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211145746 +0100" stop="20261211154740 +0100">
+    <title>Abigail - S05:E012  - شائعات وتحقيقات</title>
+    <desc>Maruca echa a correr el rumor de que Cheito es un asesino. Lucía reprocha a Leandra porque se vendió y ésta se siente avergonzada. La policía indaga acerca de la veracidad de los hecho que señalan a Cheito como culpable.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211154741 +0100" stop="20261211164144 +0100">
+    <title>S01 : E62 Corazón Traicionado - S01:E62- Moments of Tension - Corazon Traicionado</title>
+    <sub-title>Corazon Traicionado</sub-title>
+    <desc>Alberto lleva a Ignacio al hospital para que sea atendido por el Dr. Olimpo, mientras continúa intentando contactar telefónicamente a Lorena. Sin conmiseración alguna, Pedro asesina a sangre fría a Magda ante los ojos de Lorena.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211164145 +0100" stop="20261211173547 +0100">
+    <title>S01 : E62 Corazón Traicionado - S01:E62- Moments of Tension - Corazon Traicionado</title>
+    <sub-title>Corazon Traicionado</sub-title>
+    <desc>Alberto lleva a Ignacio al hospital para que sea atendido por el Dr. Olimpo, mientras continúa intentando contactar telefónicamente a Lorena. Sin conmiseración alguna, Pedro asesina a sangre fría a Magda ante los ojos de Lorena.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211173548 +0100" stop="20261211183158 +0100">
+    <title>S01 : E115 El Desprecio - S01:E115 - El Desprecio</title>
+    <sub-title>El Desprecio</sub-title>
+    <desc>Fingiéndose ofendida, Tamara reclama a los gritos el tener que dormir con Gabriel al entrar a su cuarto, Barón la besa con el fin de hacerla callar.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211183159 +0100" stop="20261211192831 +0100">
+    <title>S01 : E116 El Desprecio - S01:E116 - El Desprecio</title>
+    <sub-title>El Desprecio</sub-title>
+    <desc>Amado amenaza a Lucely con matarla por detenerlo ante Raúl, Octavia y la policía. Linares implora a Caballero que le perdone la vida.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211192832 +0100" stop="20261211202148 +0100">
+    <title>S01 : E67 La Trepadora - S01:E067 - Episodio 67 - La Trepadora</title>
+    <sub-title>La Trepadora</sub-title>
+    <desc>Melihat Hilario yang sakit, Florencia mengaku bahwa, untuk pertama kalinya, dia tidak melihatnya dengan kebencian yang biasanya dia rasakan. Nicolás dan Victoria mengucapkan selamat tinggal dengan ciuman manis dan harapan bahwa ketika mereka bertemu lagi, tidak ada yang perlu ditakuti, sebelum mereka meninggalkan rumah besar Alcoy, Victoria berpura-pura di hadapan pembantu bahwa dia melupakan sesuatu dan kembali ke kamar kekasihnya, di mana dia mendapatkan video yang menunjukkan namanya. Kecemasan bertambah di dalam diri Victoria ketika Nicolás membiarkan beberapa polisi masuk yang berniat menangkapnya dan Nicolás menunjuknya sebagai pembunuh Leopoldo Alcoy. Hilario meyakinkan Florencia...</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211202149 +0100" stop="20261211211539 +0100">
+    <title>S01 : E68 La Trepadora - S01:E068- Nicolás accuses Victoria of being like Hilario Guanipa - La Trepadora</title>
+    <sub-title>La Trepadora</sub-title>
+    <desc>Nicolás acusa a Victoria de ser igual que Hilario Guanipa; la joven, herida, asegura a Del Casal que, cuando salga en libertad, le va a demostrar que tiene razón en decirle que es igual a su padre; pues fue Hilario quien le enseñó a los Del Casal que no valen nada y ella hará lo mismo. Nicolás promete a Florencia amarla como ella desea y no permitir que Hilario la aparte de él, promesa que sella con un dulce beso que la joven acepta enamorada. Victoria exige a Hansen le explique cómo es que Cantarrana ya no es de su familia; la muchacha enfurece cuando el empresario aclara que el traspaso se realizó a través de Fernanda; en ese momento llega Nicolás. Felipe se muestra solidario con...</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211211540 +0100" stop="20261211220714 +0100">
+    <title>S01 : E44 Te Tengo en Salsa - S01:E44- A New Day - Te Tengo en Salsa</title>
+    <sub-title>Te Tengo en Salsa</sub-title>
+    <desc>En un nuevo día, un deprimido César es sorprendido por Adriana quien ha ido a visitarlo acompañado de la pequeña Tatianita.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211220715 +0100" stop="20261211225858 +0100">
+    <title>S01 : E45 Te Tengo en Salsa - S01:E45- The argument between Carlos Raúl and César - Te Tengo en Salsa</title>
+    <sub-title>Te Tengo en Salsa</sub-title>
+    <desc>Luego de una fuerte discusión con César, Carlos Raúl se marcha no sin antes manifestarle que algún día se arrepentirá de haberlo llamado hipócrita.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211225859 +0100" stop="20261211234952 +0100">
+    <title>Abigail - S05:E011  - Episode 11</title>
+    <desc>Carlos Alfredo y Abigail se avergüenzan ante la madurez de su hijo quien sólo quiere verlos juntos. Abigail es capaz de culparse para que su hijo no vaya a la cárcel.</desc>
+  </programme>
+  <programme channel="wedotv-amor" start="20261211234953 +0100" stop="20261212003948 +0100">
+    <title>Abigail - S05:E012  - Episode 12</title>
+    <desc>Maruca echa a correr el rumor de que Cheito es un asesino. Lucía reprocha a Leandra porque se vendió y ésta se siente avergonzada. La policía indaga acerca de la veracidad de los hecho que señalan a Cheito como culpable.</desc>
   </programme>
   <programme channel="rookie-blue-spa" start="20261207233609 +0100" stop="20261208002455 +0100">
     <title>S03 : E06 De regreso en casa - Rookie Blue</title>
@@ -57955,17 +57464,17 @@ Open</desc>
     <title>Beating Hearts</title>
     <desc>A harrowing take on family ties, true love and murder.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261209164742 +0100" stop="20261209183412 +0100">
-    <title>De Otros Mundos</title>
-    <desc>Una ama de casa deprimida de Brooklyn camina dormida por su vida hasta que es secuestrada por ovnis. Decidida a resolver el misterio de sus experiencias sobrenaturales, se embarca en un viaje que la lleva tanto al romance como a un nuevo sentido de la vida.</desc>
+  <programme channel="dark-matter-es-new" start="20261209164742 +0100" stop="20261209191422 +0100">
+    <title>Los 28 hombres de Panfilov</title>
+    <desc>Rusia, noviembre 1941. Las tropas alemanas se acercan a Moscú. En los alrededores de la ciudad un grupo de 28 soldados del Ejército Rojo de la división 316, bajo el mando del general Ivan Panfilov, trata de detener el avance de la 11 División Panzer, compuesta por 54 tanques y numerosas tropas del ejército nazi.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261209183413 +0100" stop="20261209203631 +0100">
+  <programme channel="dark-matter-es-new" start="20261209191423 +0100" stop="20261209211641 +0100">
     <title>3 Hikers</title>
     <desc>'The Three Hikers' tells the story of three Americans (Sarah Shourd, Shane Bauer and Josh Fattal) who went hiking in Northern Iraqi Kurdistan in July 2009, and were captured and held as political hostages by the Iranian Government for more than two years.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261209203632 +0100" stop="20261209230312 +0100">
-    <title>Los 28 hombres de Panfilov</title>
-    <desc>Rusia, noviembre 1941. Las tropas alemanas se acercan a Moscú. En los alrededores de la ciudad un grupo de 28 soldados del Ejército Rojo de la división 316, bajo el mando del general Ivan Panfilov, trata de detener el avance de la 11 División Panzer, compuesta por 54 tanques y numerosas tropas del ejército nazi.</desc>
+  <programme channel="dark-matter-es-new" start="20261209211642 +0100" stop="20261209230312 +0100">
+    <title>De Otros Mundos</title>
+    <desc>Una ama de casa deprimida de Brooklyn camina dormida por su vida hasta que es secuestrada por ovnis. Decidida a resolver el misterio de sus experiencias sobrenaturales, se embarca en un viaje que la lleva tanto al romance como a un nuevo sentido de la vida.</desc>
   </programme>
   <programme channel="dark-matter-es-new" start="20261209230313 +0100" stop="20261210004809 +0100">
     <title>Hercules and the Tyrants of Babylon</title>
@@ -57975,11 +57484,11 @@ Open</desc>
     <title>The Man Who Could Work Miracles</title>
     <desc>Roland Young stars in H.G. Wells' light-hearted comedy about what happens when some bored celestials decide to give "an ordinary little fellow" the power to work miracles - just to see what he will do with it. George, a draper's assistant, is suddenly endowed with the power to work miracles, but when he still can't win the love of Ada, he slowly begins to realize that he has omnipotence over everything except the human mind.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261210022757 +0100" stop="20261210044834 +0100">
+  <programme channel="dark-matter-es-new" start="20261210022757 +0100" stop="20261210044833 +0100">
     <title>Head Cases: Serial Killers in the Delaware Valley</title>
     <desc>Serial killer Wayne Montgomery committed 41 murders between 1979 and 2007, leaving behind an extensive library of his life's work. Now, a new generation carries on Wayne's legacy in a terrifying world where rules do not apply. Take a trip through the mind of one of history's most prolific serial killers - and his devoted followers who are out for blood.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261210044835 +0100" stop="20261210060426 +0100">
+  <programme channel="dark-matter-es-new" start="20261210044834 +0100" stop="20261210060426 +0100">
     <title>Demencia 13</title>
     <desc>Una viuda intrigante trama un atrevido plan para apoderarse de la herencia de su difunto esposo, sin saber que ella es el objetivo de un asesino con hacha que acecha en la propiedad de la familia.</desc>
   </programme>
@@ -58007,11 +57516,11 @@ Open</desc>
     <title>Chain Letter</title>
     <desc>Six friends receive a mysterious chain letter via text and email from a maniac who hunts down those who delete the message. Who knew they should take the threats in the chain letter seriously or that their favorite technologies could help track and kill them? This maniacal game pits friend against friend as they try to escape the impossible. Break the chain, lose a life.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261210110423 +0100" stop="20261210124232 +0100">
+  <programme channel="dark-matter-es-new" start="20261210110423 +0100" stop="20261210124231 +0100">
     <title>Quicksand</title>
     <desc>After taking 20 dollars from his employer to go on a date with plans to repay it the next day, an auto mechanic falls into increasingly disastrous circumstances for more and more money which rapidly spirals out of his control.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261210124233 +0100" stop="20261210143416 +0100">
+  <programme channel="dark-matter-es-new" start="20261210124232 +0100" stop="20261210143416 +0100">
     <title>Wind Walkers</title>
     <desc>With one of their own missing, a group of friends travel to the remote Florida everglades where they discover that an ancient, malevolent curse is tracking them.</desc>
   </programme>
@@ -58031,17 +57540,17 @@ Open</desc>
     <title>Beating Hearts</title>
     <desc>A harrowing take on family ties, true love and murder.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261210164831 +0100" stop="20261210183501 +0100">
+  <programme channel="dark-matter-es-new" start="20261210164831 +0100" stop="20261210182434 +0100">
+    <title>Lejos del Fuego</title>
+    <desc>Después de un año sin verse, Palo y sus amigas se reúnen en una casa en el campo para ponerse al día y, a ser posible, recuperar su amistad. Lejos de las diferen- cias que las distanciaron en el pasado. Lejos del caos de la ciudad. Lejos del fuego.</desc>
+  </programme>
+  <programme channel="dark-matter-es-new" start="20261210182435 +0100" stop="20261210201105 +0100">
     <title>De Otros Mundos</title>
     <desc>Una ama de casa deprimida de Brooklyn camina dormida por su vida hasta que es secuestrada por ovnis. Decidida a resolver el misterio de sus experiencias sobrenaturales, se embarca en un viaje que la lleva tanto al romance como a un nuevo sentido de la vida.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261210183502 +0100" stop="20261210203720 +0100">
+  <programme channel="dark-matter-es-new" start="20261210201106 +0100" stop="20261210221324 +0100">
     <title>3 Hikers</title>
     <desc>'The Three Hikers' tells the story of three Americans (Sarah Shourd, Shane Bauer and Josh Fattal) who went hiking in Northern Iraqi Kurdistan in July 2009, and were captured and held as political hostages by the Iranian Government for more than two years.</desc>
-  </programme>
-  <programme channel="dark-matter-es-new" start="20261210203721 +0100" stop="20261210221324 +0100">
-    <title>Lejos del Fuego</title>
-    <desc>Después de un año sin verse, Palo y sus amigas se reúnen en una casa en el campo para ponerse al día y, a ser posible, recuperar su amistad. Lejos de las diferen- cias que las distanciaron en el pasado. Lejos del caos de la ciudad. Lejos del fuego.</desc>
   </programme>
   <programme channel="dark-matter-es-new" start="20261210221325 +0100" stop="20261210232709 +0100">
     <title>La Rusa</title>
