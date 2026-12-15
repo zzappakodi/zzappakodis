@@ -39959,124 +39959,140 @@ mostraba su cara... | Con tan solo 16 años, Alex Mandon se ha convertido en uno
     <sub-title>Todos los goles</sub-title>
     <desc>Todos los goles del Barça en la temporada 201011</desc>
   </programme>
-  <programme channel="top-barca-es" start="20261215180713 +0100" stop="20261215183712 +0100">
-    <title>HIGHLIGHTS | Málaga - Barça | 2026/2027</title>
-    <desc>HIGHLIGHTS | Málaga - Barça | 2026/2027</desc>
+  <programme channel="top-barca-es" start="20261215180713 +0100" stop="20261215182834 +0100">
+    <title>S201213 : E31 HIGHLIGHTS | Zaragoza - FC Barcelona | La Liga 2012-13 - LaLiga</title>
+    <sub-title>LaLiga</sub-title>
+    <desc>Disfruta del partido de la Liga 2012-13 entre Zaragoza y Barça</desc>
   </programme>
-  <programme channel="top-barca-es" start="20261215183713 +0100" stop="20261215200130 +0100">
+  <programme channel="top-barca-es" start="20261215182835 +0100" stop="20261215195252 +0100">
     <title>S202627 : E32 LA MASIA | FC Barcelona Sub-12 - Esplugues | 2026-27 - La Masia</title>
     <sub-title>La Masia</sub-title>
     <desc>Disfruta de los mejores partidos de los equipos de la base blaugrana</desc>
   </programme>
-  <programme channel="top-barca-es" start="20261215200131 +0100" stop="20261215203244 +0100">
+  <programme channel="top-barca-es" start="20261215195253 +0100" stop="20261215202406 +0100">
     <title>S202627 : E06 HIGHLIGHTS | FC Barcelona - Manchester City | UEFA Champions League 2026-27 - UEFA Champions League</title>
     <sub-title>UEFA Champions League</sub-title>
     <desc>Disfruta del resumen del partido de la UCL 2026-27 entre Barça y Manchester City</desc>
   </programme>
-  <programme channel="top-barca-es" start="20261215203245 +0100" stop="20261215223244 +0100">
-    <title>FULL MATCH | Barça Atlètic - Reus FC Reddis | 2026/2027</title>
-    <desc>FULL MATCH | Barça Atlètic - Reus FC Reddis | 2026/2027</desc>
+  <programme channel="top-barca-es" start="20261215202407 +0100" stop="20261215222418 +0100">
+    <title>S202627 : E15 PARTIDO COMPLETO | Barça Atlètic - Reus FC Reddis | 2a RFEF 2026-27 - Barça Atlètic</title>
+    <sub-title>Barça Atlètic</sub-title>
+    <desc>Disfruta del partido de 2a RFEF 2026-27 entre Barça y Reus</desc>
   </programme>
-  <programme channel="top-barca-es" start="20261215223245 +0100" stop="20261215230244 +0100">
-    <title>HIGHLIGHTS | Málaga - Barça | 2026/2027</title>
-    <desc>HIGHLIGHTS | Málaga - Barça | 2026/2027</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261215230245 +0100" stop="20261216004635 +0100">
-    <title>S202627 : E06 PARTIDO COMPLETO | FC Barcelona - Manchester City | UEFA Champions League 2026-27 - UEFA Champions League</title>
-    <sub-title>UEFA Champions League</sub-title>
-    <desc>Disfruta del partido de la UCL 2026-27 entre Barça y Manchester City</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261216004636 +0100" stop="20261216011635 +0100">
-    <title>HIGHLIGHTS | Málaga - Barça | 2026/2027</title>
-    <desc>HIGHLIGHTS | Málaga - Barça | 2026/2027</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261216011636 +0100" stop="20261216024053 +0100">
-    <title>S202627 : E32 LA MASIA | FC Barcelona Sub-12 - Esplugues | 2026-27 - La Masia</title>
-    <sub-title>La Masia</sub-title>
-    <desc>Disfruta de los mejores partidos de los equipos de la base blaugrana</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261216024054 +0100" stop="20261216031053 +0100">
-    <title>HIGHLIGHTS | Barça Atlètic - Reus | 2026/2027</title>
-    <desc>HIGHLIGHTS | Barça Atlètic - Reus | 2026/2027</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261216031054 +0100" stop="20261216051053 +0100">
-    <title>FULL MATCH | Málaga - FC Barcelona | 2026/2027</title>
-    <desc>FULL MATCH | Málaga - FC Barcelona | 2026/2027</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261216051054 +0100" stop="20261216054206 +0100">
-    <title>S202526 : E07 HIGHLIGHTS | FC Barcelona - Real Sociedad | La Liga 2025-26 - LaLiga</title>
-    <sub-title>LaLiga</sub-title>
-    <desc>Disfruta del partido de la liga 2025-26 entre Barça y Real Sociedad</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261216054207 +0100" stop="20261216074206 +0100">
-    <title>FULL MATCH | Barça Atlètic - Reus FC Reddis | 2026/2027</title>
-    <desc>FULL MATCH | Barça Atlètic - Reus FC Reddis | 2026/2027</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261216074207 +0100" stop="20261216081500 +0100">
-    <title>S202627 : E05 HIGHLIGHTS | FC Barcelona - Servette | UEFA Women's Champions League 2026-27 - UEFA Women's Champions League</title>
-    <sub-title>UEFA Women's Champions League</sub-title>
-    <desc>Disfruta de los mejores momentos del partido de la UWCL 2026-27 entre Barça y Servette</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261216081501 +0100" stop="20261216101500 +0100">
-    <title>FULL MATCH | Málaga - FC Barcelona | 2026/2027</title>
-    <desc>FULL MATCH | Málaga - FC Barcelona | 2026/2027</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261216101501 +0100" stop="20261216104500 +0100">
-    <title>HIGHLIGHTS | Barça Atlètic - Reus | 2026/2027</title>
-    <desc>HIGHLIGHTS | Barça Atlètic - Reus | 2026/2027</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261216104501 +0100" stop="20261216113014 +0100">
-    <title>S202526 : E16 TODOS LOS GOLES | Lamine Yamal - Todos los goles</title>
-    <sub-title>Todos los goles</sub-title>
-    <desc>Todos los goles de Lamine como jugador del Barça</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261216113015 +0100" stop="20261216133014 +0100">
-    <title>FULL MATCH | València CFF - Femení | Liga F 2026/2027</title>
-    <desc>FULL MATCH | València CFF - Femení | Liga F 2026/2027</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261216133015 +0100" stop="20261216144055 +0100">
-    <title>S202526 : E33 TODOS LOS GOLES | Claudia Pina - Todos los goles</title>
-    <sub-title>Todos los goles</sub-title>
-    <desc>Todos los goles de Claudia Pina como jugadora del Barça</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261216144056 +0100" stop="20261216151000 +0100">
-    <title>S202627 : E03 TODOS LOS GOLES | Top 10 2010-.2015 - Todos los goles</title>
-    <sub-title>Todos los goles</sub-title>
-    <desc>Los mejores goles de las temporadas desde 2010 hasta 2015</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261216151001 +0100" stop="20261216154000 +0100">
-    <title>HIGHLIGHTS | Málaga - Barça | 2026/2027</title>
-    <desc>HIGHLIGHTS | Málaga - Barça | 2026/2027</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261216154001 +0100" stop="20261216174000 +0100">
-    <title>FULL MATCH | València CFF - Femení | Liga F 2026/2027</title>
-    <desc>FULL MATCH | València CFF - Femení | Liga F 2026/2027</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261216174001 +0100" stop="20261216180406 +0100">
+  <programme channel="top-barca-es" start="20261215222419 +0100" stop="20261215224823 +0100">
     <title>S202526 : E55 TODOS LOS GOLES | Pedri - Todos los goles</title>
     <sub-title>Todos los goles</sub-title>
     <desc>Todos los goles de los grandes jugadores de la historia del Barça</desc>
   </programme>
-  <programme channel="top-barca-es" start="20261216180407 +0100" stop="20261216200406 +0100">
-    <title>FULL MATCH | Málaga - FC Barcelona | 2026/2027</title>
-    <desc>FULL MATCH | Málaga - FC Barcelona | 2026/2027</desc>
+  <programme channel="top-barca-es" start="20261215224824 +0100" stop="20261216003214 +0100">
+    <title>S202627 : E06 PARTIDO COMPLETO | FC Barcelona - Manchester City | UEFA Champions League 2026-27 - UEFA Champions League</title>
+    <sub-title>UEFA Champions League</sub-title>
+    <desc>Disfruta del partido de la UCL 2026-27 entre Barça y Manchester City</desc>
   </programme>
-  <programme channel="top-barca-es" start="20261216200407 +0100" stop="20261216211044 +0100">
+  <programme channel="top-barca-es" start="20261216003215 +0100" stop="20261216010541 +0100">
+    <title>S202627 : E12 HIGHLIGHTS | Atlético de Madrid - Barça | La Liga 2026-27 - LaLiga</title>
+    <sub-title>LaLiga</sub-title>
+    <desc>Disfruta del mejor resúmen del partido de la liga 2026-27 entre Atlético de Madrid y Barça</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261216010542 +0100" stop="20261216022959 +0100">
+    <title>S202627 : E32 LA MASIA | FC Barcelona Sub-12 - Esplugues | 2026-27 - La Masia</title>
+    <sub-title>La Masia</sub-title>
+    <desc>Disfruta de los mejores partidos de los equipos de la base blaugrana</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261216023000 +0100" stop="20261216030107 +0100">
+    <title>S202425 : E26 HIGHLIGHTS | FC Barcelona - Real Sociedad | La Liga 2024-25 - LaLiga</title>
+    <sub-title>LaLiga</sub-title>
+    <desc>Disfruta del partido de la Liga 2024-25 entre Barça y Real Sociedad</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261216030108 +0100" stop="20261216044823 +0100">
+    <title>S202627 : E12 PARTIDO COMPLETO | Atlético de Madrid - FC Barcelona | La Liga 2026-27 - LaLiga</title>
+    <sub-title>LaLiga</sub-title>
+    <desc>Disfruta del partido de la liga 2026-27 entre Atlético de Madrid y Barça</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261216044824 +0100" stop="20261216051936 +0100">
+    <title>S202526 : E07 HIGHLIGHTS | FC Barcelona - Real Sociedad | La Liga 2025-26 - LaLiga</title>
+    <sub-title>LaLiga</sub-title>
+    <desc>Disfruta del partido de la liga 2025-26 entre Barça y Real Sociedad</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261216051937 +0100" stop="20261216071948 +0100">
+    <title>S202627 : E15 PARTIDO COMPLETO | Barça Atlètic - Reus FC Reddis | 2a RFEF 2026-27 - Barça Atlètic</title>
+    <sub-title>Barça Atlètic</sub-title>
+    <desc>Disfruta del partido de 2a RFEF 2026-27 entre Barça y Reus</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261216071949 +0100" stop="20261216075218 +0100">
+    <title>S202627 : E05 HIGHLIGHTS | FC Barcelona - Servette | UEFA Women's Champions League 2026-27 - UEFA Women's Champions League</title>
+    <sub-title>UEFA Women's Champions League</sub-title>
+    <desc>Disfruta de los mejores momentos del partido de la UWCL 2026-27 entre Barça y Servette</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261216075219 +0100" stop="20261216093609 +0100">
+    <title>S202627 : E06 PARTIDO COMPLETO | FC Barcelona - Manchester City | UEFA Champions League 2026-27 - UEFA Champions League</title>
+    <sub-title>UEFA Champions League</sub-title>
+    <desc>Disfruta del partido de la UCL 2026-27 entre Barça y Manchester City</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261216093610 +0100" stop="20261216100936 +0100">
+    <title>S202627 : E12 HIGHLIGHTS | Atlético de Madrid - Barça | La Liga 2026-27 - LaLiga</title>
+    <sub-title>LaLiga</sub-title>
+    <desc>Disfruta del mejor resúmen del partido de la liga 2026-27 entre Atlético de Madrid y Barça</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261216100937 +0100" stop="20261216105450 +0100">
+    <title>S202526 : E16 TODOS LOS GOLES | Lamine Yamal - Todos los goles</title>
+    <sub-title>Todos los goles</sub-title>
+    <desc>Todos los goles de Lamine como jugador del Barça</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261216105451 +0100" stop="20261216125502 +0100">
+    <title>S202627 : E15 PARTIDO COMPLETO | Barça Atlètic - Reus FC Reddis | 2a RFEF 2026-27 - Barça Atlètic</title>
+    <sub-title>Barça Atlètic</sub-title>
+    <desc>Disfruta del partido de 2a RFEF 2026-27 entre Barça y Reus</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261216125503 +0100" stop="20261216140543 +0100">
+    <title>S202526 : E33 TODOS LOS GOLES | Claudia Pina - Todos los goles</title>
+    <sub-title>Todos los goles</sub-title>
+    <desc>Todos los goles de Claudia Pina como jugadora del Barça</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261216140544 +0100" stop="20261216143448 +0100">
+    <title>S202627 : E03 TODOS LOS GOLES | Top 10 2010-.2015 - Todos los goles</title>
+    <sub-title>Todos los goles</sub-title>
+    <desc>Los mejores goles de las temporadas desde 2010 hasta 2015</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261216143449 +0100" stop="20261216150029 +0100">
+    <title>S201011 : E15 HIGHLIGHTS | FC Barcelona - Real Sociedad | La Liga 2010-11 - LaLiga</title>
+    <sub-title>LaLiga</sub-title>
+    <desc>Disfruta del partido de la Liga 2010-11 entre Barça y Real Sociedad</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261216150030 +0100" stop="20261216165359 +0100">
+    <title>S202627 : E13 PARTIDO COMPLETO | FC Barcelona - Espanyol | Liga F 2026-27 - Liga F</title>
+    <sub-title>Liga F</sub-title>
+    <desc>Disfruta del partido de la Liga F 2026-27 entre Barça y Espanyol</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261216165400 +0100" stop="20261216171905 +0100">
+    <title>S201213 : E01 HIGHLIGHTS | FC Barcelona - Real Sociedad | La Liga 2012-13 - LaLiga</title>
+    <sub-title>LaLiga</sub-title>
+    <desc>Disfruta del partido de la Liga 2012-13 entre Barça y Real Sociedad</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261216171906 +0100" stop="20261216174310 +0100">
+    <title>S202526 : E55 TODOS LOS GOLES | Pedri - Todos los goles</title>
+    <sub-title>Todos los goles</sub-title>
+    <desc>Todos los goles de los grandes jugadores de la historia del Barça</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261216174311 +0100" stop="20261216192701 +0100">
+    <title>S202627 : E06 PARTIDO COMPLETO | FC Barcelona - Manchester City | UEFA Champions League 2026-27 - UEFA Champions League</title>
+    <sub-title>UEFA Champions League</sub-title>
+    <desc>Disfruta del partido de la UCL 2026-27 entre Barça y Manchester City</desc>
+  </programme>
+  <programme channel="top-barca-es" start="20261216192702 +0100" stop="20261216203339 +0100">
     <title>S202526 : E18 TODOS LOS GOLES | Raphinha - Todos los goles</title>
     <sub-title>Todos los goles</sub-title>
     <desc>Todos los goles de Raphinha con el Barça</desc>
   </programme>
-  <programme channel="top-barca-es" start="20261216211045 +0100" stop="20261216231044 +0100">
-    <title>FULL MATCH | Zaragoza - Barça | Copa 2026/2027</title>
-    <desc>FULL MATCH | Zaragoza - Barça | Copa 2026/2027</desc>
+  <programme channel="top-barca-es" start="20261216203340 +0100" stop="20261216215757 +0100">
+    <title>S202627 : E32 LA MASIA | FC Barcelona Sub-12 - Esplugues | 2026-27 - La Masia</title>
+    <sub-title>La Masia</sub-title>
+    <desc>Disfruta de los mejores partidos de los equipos de la base blaugrana</desc>
   </programme>
-  <programme channel="top-barca-es" start="20261216231045 +0100" stop="20261216234044 +0100">
-    <title>HIGHLIGHTS | Málaga - Barça | 2026/2027</title>
-    <desc>HIGHLIGHTS | Málaga - Barça | 2026/2027</desc>
-  </programme>
-  <programme channel="top-barca-es" start="20261216234045 +0100" stop="20261217014044 +0100">
-    <title>FULL MATCH | València CFF - Femení | Liga F 2026/2027</title>
-    <desc>FULL MATCH | València CFF - Femení | Liga F 2026/2027</desc>
+  <programme channel="top-barca-es" start="20261216215758 +0100" stop="20261217014044 +0100">
+    <title>S202526 : E04 TODOS LOS GOLES | Temporada 202526 - Todos los goles</title>
+    <sub-title>Todos los goles</sub-title>
+    <desc>Todos los goles del Barça en la temporada 202526</desc>
   </programme>
   <programme channel="top-barca-es" start="20261217014045 +0100" stop="20261217025125 +0100">
     <title>S202526 : E33 TODOS LOS GOLES | Claudia Pina - Todos los goles</title>
