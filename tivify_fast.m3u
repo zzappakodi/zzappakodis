@@ -232,7 +232,7 @@ https://crtvg-europa.flumotion.cloud/playlist.m3u8
 https://cdn1.etbon.eus/etb2on/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal_Sur_Andalucia" tvg-name="Canal Sur Andalucia" tvg-logo="http://192.168.1.98:8080/logos/Canal%20Sur%20Andalucia.png" group-title="Cajón de Sastre",Canal Sur Andalucia
-https://live.tvup.edge2befaster.io/canalsurinternacional/canalsurinternacional.m3u8
+https://live-tcsgra.thechannel.store/canalsurinternacional/canalsurinternacional.m3u8
 
 #EXTINF:-1 tvg-id="Telemadrid_Internacional" tvg-name="Telemadrid Internacional" tvg-logo="http://192.168.1.98:8080/logos/Telemadrid%20Internacional.png" group-title="TDT & Canales Locales",Telemadrid Internacional
 https://live-tcsand.c511.transparentedge.io/telemadridinternacional-srtgra/telemadridinternacional-srtgra.m3u8
