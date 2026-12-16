@@ -15163,12 +15163,12 @@
     <sub-title>El Conquistador del Pacífico</sub-title>
     <desc>Juego de inmunidad; juego de las hachas. Cada equipo corta su tronco y lo traslada por un circuito hasta suspenderlo en el aire. La asamblea del equipo verde nomina a etxaniz.</desc>
   </programme>
-  <programme channel="el-conquistador" start="20261218121859 +0100" stop="20261218142545 +0100">
+  <programme channel="el-conquistador" start="20261218121859 +0100" stop="20261218142544 +0100">
     <title>S15 : E17 El Conquistador del Pacífico - El Conquistador del Pacífico</title>
     <sub-title>El Conquistador del Pacífico</sub-title>
     <desc>El equipo verde ha amanecido sin las capitanas y parecia que faltara algo en el campamento rico. Los rojos aun mantenian a su lado a seleta y manu, pero por poco tiempo, ya que una inesperada visita de julian ha acelerado la esperada despedida.</desc>
   </programme>
-  <programme channel="el-conquistador" start="20261218142546 +0100" stop="20261218171039 +0100">
+  <programme channel="el-conquistador" start="20261218142545 +0100" stop="20261218171039 +0100">
     <title>S20 : E02 El Conquistador del Fin del Mundo - El Conquistador del Fin del Mundo</title>
     <sub-title>El Conquistador del Fin del Mundo</sub-title>
     <desc>Juanito Oiarzabal y José Luis Korta se incorporan como capitanes: Korta lidera el equipo verde (Cóndor) y Juanito el rojo (Pumas).</desc>
@@ -15178,27 +15178,27 @@
     <sub-title>El Conquistador del Fin del Mundo</sub-title>
     <desc>David Seco se incorpora como capitán del equipo rojo (Pumas) y Alejandro López de Silanes "Locuras" lidera el equipo verde (Cóndores).</desc>
   </programme>
-  <programme channel="el-conquistador" start="20261218194932 +0100" stop="20261218223512 +0100">
+  <programme channel="el-conquistador" start="20261218194932 +0100" stop="20261218223511 +0100">
     <title>S20 : E04 El Conquistador del Fin del Mundo - El Conquistador del Fin del Mundo</title>
     <sub-title>El Conquistador del Fin del Mundo</sub-title>
     <desc>En el campamento azul (Piche), intentan encender fuego usando unas gafas como lupa. Patxi Alonso y David Seco reprenden a Locuras por su actitud.</desc>
   </programme>
-  <programme channel="el-conquistador" start="20261218223513 +0100" stop="20261219004429 +0100">
+  <programme channel="el-conquistador" start="20261218223512 +0100" stop="20261219004428 +0100">
     <title>S14 : E13 El Conquistador del Caribe - El Conquistador Del Caribe</title>
     <sub-title>El Conquistador Del Caribe</sub-title>
     <desc>Juego de inmunidad: nadar hasta unos cayucos. Con un participante manteniendo el equilibrio en el baupres, el equipo navega realizando un circuito con distinta pruebas.</desc>
   </programme>
-  <programme channel="el-conquistador" start="20261219004430 +0100" stop="20261219030052 +0100">
+  <programme channel="el-conquistador" start="20261219004429 +0100" stop="20261219030051 +0100">
     <title>S14 : E14 El Conquistador del Caribe - El Conquistador Del Caribe</title>
     <sub-title>El Conquistador Del Caribe</sub-title>
     <desc>Los rojos despiertan en el campamento muy pobre y los verdes en el rico. Juego de inmunidad (ultimo juego previo a la unificacion): recorrido de obstaculos (pista americana) hasta alcanzar la ikurriña.</desc>
   </programme>
-  <programme channel="el-conquistador" start="20261219030053 +0100" stop="20261219054345 +0100">
+  <programme channel="el-conquistador" start="20261219030052 +0100" stop="20261219054344 +0100">
     <title>S14 : E15 El Conquistador del Caribe - El Conquistador Del Caribe</title>
     <sub-title>El Conquistador Del Caribe</sub-title>
     <desc>El equipo rojo, en el campamento pobre, se queja del diferente trato a los equipos estando ya en la etapa unificada. Juego de inmunidad: trepar por cuerdas para recoger cocos en diferentes alturas y vaciar el agua en cubetas.</desc>
   </programme>
-  <programme channel="el-conquistador" start="20261219054346 +0100" stop="20261219080256 +0100">
+  <programme channel="el-conquistador" start="20261219054345 +0100" stop="20261219080256 +0100">
     <title>S14 : E16 El Conquistador del Caribe - El Conquistador Del Caribe</title>
     <sub-title>El Conquistador Del Caribe</sub-title>
     <desc>Krasi llega con el brazo en cabestrillo. Julian informa a los concursantes que maeva tiene que dejar el concurso por prescripcion medica.</desc>
@@ -35166,190 +35166,240 @@ seguidores...</desc>
     <sub-title>2017 Bojangles' Southern 500 at Darlington Raceway</sub-title>
     <desc>Relive the 2017 Bojangles' Southern 500 at Darlington Raceway in this NASCAR Cup Series race replay.</desc>
   </programme>
-  <programme channel="nascar" start="20261216035715 +0100" stop="20261216060054 +0100">
+  <programme channel="nascar" start="20261216035715 +0100" stop="20261216062320 +0100">
     <title>S2026 : E16 NASCAR Cup Series Full Race Replay - 2026 Great American Getaway 400 at Pocono Raceway</title>
     <sub-title>2026 Great American Getaway 400 at Pocono Raceway</sub-title>
     <desc>Relive the 2026 NASCAR Cup Series Race at Pocono Raceway in this NASCAR Cup race replay.</desc>
   </programme>
-  <programme channel="nascar" start="20261216060055 +0100" stop="20261216061807 +0100">
-    <title>S2025 : E23 NASCAR Classics: Cup Series - 2025 Iowa Corn 350 at Iowa Speedway</title>
-    <sub-title>2025 Iowa Corn 350 at Iowa Speedway</sub-title>
-    <desc>Relive the 2025 Iowa Corn 350 at Iowa Speedway in this Cup Series race replay</desc>
+  <programme channel="nascar" start="20261216062321 +0100" stop="20261216092948 +0100">
+    <title>S2026 : E15 NASCAR Cup Series Full Race Replay - 2026 FireKeepers Casino 400 at Michigan International Speedway</title>
+    <sub-title>2026 FireKeepers Casino 400 at Michigan International Speedway</sub-title>
+    <desc>Relive the 2026 FireKeepers Casino 400 at Michigan International Speedway in this NASCAR Cup race replay.</desc>
   </programme>
-  <programme channel="nascar" start="20261216061808 +0100" stop="20261216080927 +0100">
-    <title>S2025 : E24 NASCAR Classics: Cup Series - 2025 Go Bowling at Watkins Glen International</title>
-    <sub-title>2025 Go Bowling at Watkins Glen International</sub-title>
-    <desc>Relive the 2025 Go Bowling at the Glen from Watkins Glen, NY in this Cup Series race replay</desc>
+  <programme channel="nascar" start="20261216092949 +0100" stop="20261216103751 +0100">
+    <title>NASCAR Flybys</title>
+    <desc>Experience the sights and sounds of NASCAR in this one-hour compilation of flybys</desc>
   </programme>
-  <programme channel="nascar" start="20261216080928 +0100" stop="20261216110201 +0100">
-    <title>S2025 : E25 NASCAR Classics: Cup Series - 2025 Cook Out 400 at Richmond Raceway</title>
-    <sub-title>2025 Cook Out 400 at Richmond Raceway</sub-title>
-    <desc>Relive the 2025 Cook Out 400 from Richmond Raceway in this NASCAR Cup Series race replay</desc>
+  <programme channel="nascar" start="20261216103752 +0100" stop="20261216130000 +0100">
+    <title>S2026 : E16 Driver Cam - Denny Hamlin, Pocono June 2026</title>
+    <sub-title>Denny Hamlin, Pocono June 2026</sub-title>
+    <desc>The in-car camera view and scanner for Denny Hamlin and the 11 team from the 2026 Great American Getaway 400</desc>
   </programme>
-  <programme channel="nascar" start="20261216110202 +0100" stop="20261216130000 +0100">
-    <title>S2025 : E26 NASCAR Classics: Cup Series - 2025 Coke Zero Sugar 400 at Daytona International Speedway</title>
-    <sub-title>2025 Coke Zero Sugar 400 at Daytona International Speedway</sub-title>
-    <desc>Relive the 2025 Coke Zero Sugar 400 from Daytona International Speedway in this NASCAR Cup Series race replay</desc>
-  </programme>
-  <programme channel="nascar" start="20261216130001 +0100" stop="20261216160158 +0100">
+  <programme channel="nascar" start="20261216130001 +0100" stop="20261216160128 +0100">
     <title>S01 : E01 SiriusXM NASCAR - The Morning Drive</title>
     <sub-title>The Morning Drive</sub-title>
     <desc>SiriusXM NASCAR Radio's Mike Bagley and Pete Pistone dive into the world of NASCAR on 'The Morning Drive.'</desc>
   </programme>
-  <programme channel="nascar" start="20261216160159 +0100" stop="20261216181524 +0100">
-    <title>S2025 : E19 NASCAR Classics: Cup Series - 2025 Grant Park 165 at the Chicago Street Course</title>
-    <sub-title>2025 Grant Park 165 at the Chicago Street Course</sub-title>
-    <desc>Relive the 2025 Grant Park 165 at the Chicago Street Course in this NASCAR Cup Series race replay</desc>
+  <programme channel="nascar" start="20261216160129 +0100" stop="20261216171515 +0100">
+    <title>S2026 : E76 SPEED - The Best Motorsport Moments of the Year!</title>
+    <sub-title>The Best Motorsport Moments of the Year!</sub-title>
+    <desc>Kevin Harvick and Will Buxton unveil the winners of the 2026 SPEED End of Year Awards!</desc>
   </programme>
-  <programme channel="nascar" start="20261216181525 +0100" stop="20261216205816 +0100">
-    <title>S2025 : E20 NASCAR Classics: Cup Series - 2025 Toyota Save Mart 350 at Sonoma Raceway</title>
-    <sub-title>2025 Toyota Save Mart 350 at Sonoma Raceway</sub-title>
-    <desc>Relive the 2025 Toyota Save Mart 350 at Sonoma Raceway in this NASCAR Cup Series race replay</desc>
+  <programme channel="nascar" start="20261216171516 +0100" stop="20261216202755 +0100">
+    <title>S2026 : E27 NASCAR Cup Series Full Race Replay - 2026 Cook Out Southern 500 at Darlington Raceway</title>
+    <sub-title>2026 Cook Out Southern 500 at Darlington Raceway</sub-title>
+    <desc>Relive the 2026 Cook Out Southern 500 at Darlington Raceway in this NASCAR Cup race replay.</desc>
   </programme>
-  <programme channel="nascar" start="20261216205817 +0100" stop="20261217001234 +0100">
-    <title>S2025 : E21 NASCAR Classics: Cup Series - 2025 Autotrader EchoPark Automotive 400 at Dover Motor Speedway</title>
-    <sub-title>2025 Autotrader EchoPark Automotive 400 at Dover Motor Speedway</sub-title>
-    <desc>Relive the 2025 Autotrader EchoPark Automotive 400 at Dover Motor Speedway in this Cup Series race replay.</desc>
-  </programme>
-  <programme channel="nascar" start="20261217001235 +0100" stop="20261217031355 +0100">
-    <title>S2025 : E22 NASCAR Classics: Cup Series - 2025 Brickyard 400 at Indianapolis Motor Speedway</title>
-    <sub-title>2025 Brickyard 400 at Indianapolis Motor Speedway</sub-title>
-    <desc>Relive the 2025 Brickyard 400 from Indianapolis Motor Speedway in this Cup Series race replay</desc>
-  </programme>
-  <programme channel="nascar" start="20261217031356 +0100" stop="20261217061807 +0100">
-    <title>S2025 : E23 NASCAR Classics: Cup Series - 2025 Iowa Corn 350 at Iowa Speedway</title>
-    <sub-title>2025 Iowa Corn 350 at Iowa Speedway</sub-title>
-    <desc>Relive the 2025 Iowa Corn 350 at Iowa Speedway in this Cup Series race replay</desc>
-  </programme>
-  <programme channel="nascar" start="20261217061808 +0100" stop="20261217080927 +0100">
-    <title>S2025 : E24 NASCAR Classics: Cup Series - 2025 Go Bowling at Watkins Glen International</title>
-    <sub-title>2025 Go Bowling at Watkins Glen International</sub-title>
-    <desc>Relive the 2025 Go Bowling at the Glen from Watkins Glen, NY in this Cup Series race replay</desc>
-  </programme>
-  <programme channel="nascar" start="20261217080928 +0100" stop="20261217110201 +0100">
-    <title>S2025 : E25 NASCAR Classics: Cup Series - 2025 Cook Out 400 at Richmond Raceway</title>
-    <sub-title>2025 Cook Out 400 at Richmond Raceway</sub-title>
-    <desc>Relive the 2025 Cook Out 400 from Richmond Raceway in this NASCAR Cup Series race replay</desc>
-  </programme>
-  <programme channel="nascar" start="20261217110202 +0100" stop="20261217130000 +0100">
-    <title>S2025 : E26 NASCAR Classics: Cup Series - 2025 Coke Zero Sugar 400 at Daytona International Speedway</title>
-    <sub-title>2025 Coke Zero Sugar 400 at Daytona International Speedway</sub-title>
-    <desc>Relive the 2025 Coke Zero Sugar 400 from Daytona International Speedway in this NASCAR Cup Series race replay</desc>
-  </programme>
-  <programme channel="nascar" start="20261217130001 +0100" stop="20261217160158 +0100">
-    <title>S01 : E01 SiriusXM NASCAR - The Morning Drive</title>
-    <sub-title>The Morning Drive</sub-title>
-    <desc>SiriusXM NASCAR Radio's Mike Bagley and Pete Pistone dive into the world of NASCAR on 'The Morning Drive.'</desc>
-  </programme>
-  <programme channel="nascar" start="20261217160159 +0100" stop="20261217192501 +0100">
-    <title>S2025 : E27 NASCAR Classics: Cup Series - 2025 Cook Out Southern 500 at Darlington Raceway</title>
-    <sub-title>2025 Cook Out Southern 500 at Darlington Raceway</sub-title>
-    <desc>Relive the 2025 Cook Out Southern 500 from Darlington Raceway in this NASCAR Cup Series race replay</desc>
-  </programme>
-  <programme channel="nascar" start="20261217192502 +0100" stop="20261217220517 +0100">
-    <title>S2025 : E28 NASCAR Classics: Cup Series - 2025 Enjoy Illinois 300 at World Wide Technology Raceway</title>
-    <sub-title>2025 Enjoy Illinois 300 at World Wide Technology Raceway</sub-title>
-    <desc>Relive the 2025 Enjoy Illinois 300 from World Wide Technology Raceway in this NASCAR Cup Series race replay</desc>
-  </programme>
-  <programme channel="nascar" start="20261217220518 +0100" stop="20261218013550 +0100">
+  <programme channel="nascar" start="20261216202756 +0100" stop="20261216235458 +0100">
     <title>S2025 : E29 NASCAR Classics: Cup Series - 2025 Bass Pro Shops Night Race at Bristol Motor Speedway</title>
     <sub-title>2025 Bass Pro Shops Night Race at Bristol Motor Speedway</sub-title>
     <desc>Relive the 2025 Bass Pro Shops Night Race from Bristol Motor Speedway in this NASCAR Cup Series race replay</desc>
   </programme>
-  <programme channel="nascar" start="20261218013551 +0100" stop="20261218043112 +0100">
-    <title>S2025 : E30 NASCAR Classics: Cup Series - 2025 Mobil 1 301 at New Hampshire Motor Speedway</title>
-    <sub-title>2025 Mobil 1 301 at New Hampshire Motor Speedway</sub-title>
-    <desc>Relive the 2025 Mobil 1 301 from New Hampshire Motor Speedway in this Cup Series race replay.</desc>
+  <programme channel="nascar" start="20261216235459 +0100" stop="20261217010844 +0100">
+    <title>S2026 : E76 SPEED - The Best Motorsport Moments of the Year!</title>
+    <sub-title>The Best Motorsport Moments of the Year!</sub-title>
+    <desc>Kevin Harvick and Will Buxton unveil the winners of the 2026 SPEED End of Year Awards!</desc>
   </programme>
-  <programme channel="nascar" start="20261218043113 +0100" stop="20261218073548 +0100">
-    <title>S2025 : E31 NASCAR Classics: Cup Series - 2025 Hollywood Casino 400 at Kansas Speedway</title>
-    <sub-title>2025 Hollywood Casino 400 at Kansas Speedway</sub-title>
-    <desc>Relive the 2025 Hollywood Casino 400 from Kansas Speedway in this Cup Series race replay</desc>
+  <programme channel="nascar" start="20261217010845 +0100" stop="20261217034303 +0100">
+    <title>S2025 : E02 NASCAR Classics: Cup Series - 2025 Ambetter Health 400 at EchoPark Speedway</title>
+    <sub-title>2025 Ambetter Health 400 at EchoPark Speedway</sub-title>
+    <desc>Relive the 2025 Ambetter Health 400 at Atlanta's EchoPark Speedway in this NASCAR Cup Series race replay.</desc>
   </programme>
-  <programme channel="nascar" start="20261218073549 +0100" stop="20261218101417 +0100">
-    <title>S2025 : E32 NASCAR Classics: Cup Series - 2025 Bank of America ROVAL 400 from Charlotte Motor Speedway</title>
-    <sub-title>2025 Bank of America ROVAL 400 from Charlotte Motor Speedway</sub-title>
-    <desc>Relive the 2025 Bank of America Roval 400 at Charlotte Motor Speedway in this Cup Series race replay.</desc>
+  <programme channel="nascar" start="20261217034304 +0100" stop="20261217054701 +0100">
+    <title>S2023 : E08 NASCAR Classics: Cup Series - 2023 Food City Dirt Race at Bristol Motor Speedway</title>
+    <sub-title>2023 Food City Dirt Race at Bristol Motor Speedway</sub-title>
+    <desc>Relive the 2023 Food City Dirt Race at Bristol Motor Speedway in this NASCAR Cup Series race replay.</desc>
   </programme>
-  <programme channel="nascar" start="20261218101418 +0100" stop="20261218104147 +0100">
-    <title>S01 : E02 NASCAR O'Reilly Auto Parts Series Extended Highlights - O'Reilly Auto Parts Series Extended Highlights</title>
-    <sub-title>O'Reilly Auto Parts Series Extended Highlights</sub-title>
-    <desc>Relive the NASCAR O'Reilly Auto Parts Series weekend in this week's Extended Highlights</desc>
+  <programme channel="nascar" start="20261217054702 +0100" stop="20261217082027 +0100">
+    <title>S2023 : E34 NASCAR Classics: Cup Series - 2023 4EVER 400 at Homestead-Miami Speedway</title>
+    <sub-title>2023 4EVER 400 at Homestead-Miami Speedway</sub-title>
+    <desc>Relive the 2023 4EVER 400 at Homestead-Miami Speedway in this NASCAR Cup Series race replay.</desc>
   </programme>
-  <programme channel="nascar" start="20261218104148 +0100" stop="20261218130000 +0100">
-    <title>S2025 : E33 NASCAR Classics: Cup Series - 2025 South Point Casino 400 at Las Vegas Motor Speedway</title>
-    <sub-title>2025 South Point Casino 400 at Las Vegas Motor Speedway</sub-title>
-    <desc>Relive the 2025 South Point Casino 400 from Las Vegas Motor Speedway in this Cup Series race replay.</desc>
+  <programme channel="nascar" start="20261217082028 +0100" stop="20261217084922 +0100">
+    <title>Legends on Legends</title>
+    <desc>Richard Petty visits with other legends of NASCAR to discuss their favorite historic moments</desc>
   </programme>
-  <programme channel="nascar" start="20261218130001 +0100" stop="20261218160158 +0100">
+  <programme channel="nascar" start="20261217084923 +0100" stop="20261217103242 +0100">
+    <title>S2026 : E06 NASCAR Truck Series Full Race Replay - 2026 Tennessee Army National Guard 250 at Bristol Motor Speedway</title>
+    <sub-title>2026 Tennessee Army National Guard 250 at Bristol Motor Speedway</sub-title>
+    <desc>Relive the 2026 Tennessee Army National Guard 250 at Bristol Motor Speedway in this Truck Series race replay.</desc>
+  </programme>
+  <programme channel="nascar" start="20261217103243 +0100" stop="20261217130000 +0100">
+    <title>S2022 : E32 NASCAR Classics: Cup Series - 2022 Bank of America Roval 400 at Charlotte Motor Speedway</title>
+    <sub-title>2022 Bank of America Roval 400 at Charlotte Motor Speedway</sub-title>
+    <desc>Relive the 2022 Bank of America ROVAL 400 at Charlotte Motor Speedway in this NASCAR Cup Series race replay.</desc>
+  </programme>
+  <programme channel="nascar" start="20261217130001 +0100" stop="20261217160128 +0100">
     <title>S01 : E01 SiriusXM NASCAR - The Morning Drive</title>
     <sub-title>The Morning Drive</sub-title>
     <desc>SiriusXM NASCAR Radio's Mike Bagley and Pete Pistone dive into the world of NASCAR on 'The Morning Drive.'</desc>
   </programme>
-  <programme channel="nascar" start="20261218160159 +0100" stop="20261218185823 +0100">
-    <title>S2025 : E34 NASCAR Classics: Cup Series - 2025 Yellawood 500 at Talladega Superspeedway</title>
-    <sub-title>2025 Yellawood 500 at Talladega Superspeedway</sub-title>
-    <desc>Relive the 2025 Yellawood 500 from Talladega Superspeedway in this Cup Series race replay</desc>
+  <programme channel="nascar" start="20261217160129 +0100" stop="20261217165302 +0100">
+    <title>S06 : E37 Stacking Pennies - John Hunter Nemechek Wants to Prove Them Wrong</title>
+    <sub-title>John Hunter Nemechek Wants to Prove Them Wrong</sub-title>
+    <desc>John Hunter Nemechek joins Corey LaJoie and Skip Flores on Stacking Pennies.</desc>
   </programme>
-  <programme channel="nascar" start="20261218185824 +0100" stop="20261218222042 +0100">
-    <title>S2025 : E35 NASCAR Classics: Cup Series - 2025 Xfinity 500 at Martinsville Speedway</title>
-    <sub-title>2025 Xfinity 500 at Martinsville Speedway</sub-title>
-    <desc>Relive the 2025 Xfinity 500 from Martinsville Speedway in this Cup Series race replay.</desc>
+  <programme channel="nascar" start="20261217165303 +0100" stop="20261217193726 +0100">
+    <title>S2025 : E11 NASCAR Classics: Cup Series - 2025 Wurth 400 at Texas Motor Speedway</title>
+    <sub-title>2025 Wurth 400 at Texas Motor Speedway</sub-title>
+    <desc>Relive the 2025 Wurth 400 at Texas Motor Speedway in this NASCAR Cup Series race replay.</desc>
   </programme>
-  <programme channel="nascar" start="20261218222043 +0100" stop="20261219012715 +0100">
-    <title>S2025 : E36 NASCAR Classics: Cup Series - 2025 NASCAR Cup Series Championship Race at Phoenix Raceway</title>
-    <sub-title>2025 NASCAR Cup Series Championship Race at Phoenix Raceway</sub-title>
-    <desc>Relive the 2025 NASCAR Cup Series Championship Race at Phoenix Raceway in this replay.</desc>
+  <programme channel="nascar" start="20261217193727 +0100" stop="20261217221835 +0100">
+    <title>S2025 : E14 NASCAR Classics: Cup Series - 2025 Cracker Barrel 400 at Nashville SuperSpeedway</title>
+    <sub-title>2025 Cracker Barrel 400 at Nashville SuperSpeedway</sub-title>
+    <desc>Relive the 2025 Cracker Barrel 400 at Nashville Superspeedway in this NASCAR Cup Series race replay.</desc>
   </programme>
-  <programme channel="nascar" start="20261219012716 +0100" stop="20261219024416 +0100">
-    <title>S2025 : E50 NASCAR Classics: Cup Series - 2025 Cook Out Clash at Bowman Gray Stadium</title>
-    <sub-title>2025 Cook Out Clash at Bowman Gray Stadium</sub-title>
-    <desc>Relive the 2025 Cook Out Clash at Bowman Gray Stadium in this NASCAR Cup Series race replay.</desc>
+  <programme channel="nascar" start="20261217221836 +0100" stop="20261218014431 +0100">
+    <title>S2022 : E27 NASCAR Classics: Cup Series - 2022 Cook Out Southern 500 at Darlington Raceway</title>
+    <sub-title>2022 Cook Out Southern 500 at Darlington Raceway</sub-title>
+    <desc>Relive the 2022 Cook Out Southern 500 at Darlington Raceway in this NASCAR Cup series race replay.</desc>
   </programme>
-  <programme channel="nascar" start="20261219024417 +0100" stop="20261219044703 +0100">
-    <title>S2025 : E51 NASCAR Classics: Cup Series - 2025 Duel at Daytona</title>
-    <sub-title>2025 Duel at Daytona</sub-title>
-    <desc>Relive the 2025 Duel at Daytona International Speedway in this NASCAR Cup Series race replay.</desc>
+  <programme channel="nascar" start="20261218014432 +0100" stop="20261218043139 +0100">
+    <title>S2026 : E20 NASCAR Cup Series Full Race Replay - 2026 Quaker State 400 at EchoPark Speedway</title>
+    <sub-title>2026 Quaker State 400 at EchoPark Speedway</sub-title>
+    <desc>Relive the 2026 Quaker State 400 at EchoPark Speedway in this NASCAR Cup race replay.</desc>
   </programme>
-  <programme channel="nascar" start="20261219044704 +0100" stop="20261219061605 +0100">
-    <title>S2025 : E53 NASCAR Classics: Cup Series - 2025 All-Star Race at North Wilkesboro Speedway</title>
-    <sub-title>2025 All-Star Race at North Wilkesboro Speedway</sub-title>
-    <desc>Relive the 2025 All-Star Race at North Wilkesboro Speedway in this NASCAR Cup Series race replay.</desc>
+  <programme channel="nascar" start="20261218043140 +0100" stop="20261218075057 +0100">
+    <title>S2025 : E27 NASCAR Classics: Cup Series - 2025 Cook Out Southern 500 at Darlington Raceway</title>
+    <sub-title>2025 Cook Out Southern 500 at Darlington Raceway</sub-title>
+    <desc>Relive the 2025 Cook Out Southern 500 from Darlington Raceway in this NASCAR Cup Series race replay</desc>
   </programme>
-  <programme channel="nascar" start="20261219061606 +0100" stop="20261219090045 +0100">
+  <programme channel="nascar" start="20261218075058 +0100" stop="20261218095721 +0100">
+    <title>S2026 : E20 Driver Cam - Ryan Blaney, Atlanta July 2026</title>
+    <sub-title>Ryan Blaney, Atlanta July 2026</sub-title>
+    <desc>The in-car camera view and scanner for Ryan Blaney and the 12 team from the 2026 Quaker State 400 at Atlanta</desc>
+  </programme>
+  <programme channel="nascar" start="20261218095722 +0100" stop="20261218101825 +0100">
+    <title>NASCAR Burnouts</title>
+    <desc>Experience the sights and sounds of NASCAR victory in this 30-minute compilation of burnouts</desc>
+  </programme>
+  <programme channel="nascar" start="20261218101826 +0100" stop="20261218111146 +0100">
+    <title>A Perfect Storm - 1979 Daytona 500</title>
+    <desc>The story of the first ever flag-to-flag NASCAR race to be broadcast on national TV, the 1979 Daytona 500.</desc>
+  </programme>
+  <programme channel="nascar" start="20261218111147 +0100" stop="20261218120645 +0100">
+    <title>The Day: 1992 Hooters 500</title>
+    <desc>Petty’s farewell, Gordon’s debut, and a title fight made the 1992 Hooters 500 in Atlanta an instant classic.</desc>
+  </programme>
+  <programme channel="nascar" start="20261218120646 +0100" stop="20261218130000 +0100">
+    <title>Kurt Busch: 36</title>
+    <desc>Ride with Kurt Busch in 2014 as he chased "The Double," the Indy 500 and Coke 600 in one epic day.</desc>
+  </programme>
+  <programme channel="nascar" start="20261218130001 +0100" stop="20261218160128 +0100">
+    <title>S01 : E01 SiriusXM NASCAR - The Morning Drive</title>
+    <sub-title>The Morning Drive</sub-title>
+    <desc>SiriusXM NASCAR Radio's Mike Bagley and Pete Pistone dive into the world of NASCAR on 'The Morning Drive.'</desc>
+  </programme>
+  <programme channel="nascar" start="20261218160129 +0100" stop="20261218181540 +0100">
+    <title>S2026 : E13 NASCAR Truck Series Full Race Replay - 2026 Navy 250 at Naval Base Coronado</title>
+    <sub-title>2026 Navy 250 at Naval Base Coronado</sub-title>
+    <desc>Relive the 2026 Navy 250 at Naval Base Coronado in this NASCAR Truck Series race replay.</desc>
+  </programme>
+  <programme channel="nascar" start="20261218181541 +0100" stop="20261218193222 +0100">
+    <title>S2025 : E07 NASCAR Classics: Truck Series - 2025 Black's Tire 200 at Rockingham Speedway</title>
+    <sub-title>2025 Black's Tire 200 at Rockingham Speedway</sub-title>
+    <desc>Relive the 2025 Black's Tire 200 in this NASCAR Truck Series race replay of its return to Rockingham Speedway.</desc>
+  </programme>
+  <programme channel="nascar" start="20261218193223 +0100" stop="20261218213720 +0100">
+    <title>S2023 : E03 NASCAR Classics: Truck Series - 2023 Fr8 208 at EchoPark Speedway in Atlanta</title>
+    <sub-title>2023 Fr8 208 at EchoPark Speedway in Atlanta</sub-title>
+    <desc>Relive the 2023 Fr8 208 at EchoPark Speedway (formerly Atlanta) in this NASCAR Truck Series race replay.</desc>
+  </programme>
+  <programme channel="nascar" start="20261218213721 +0100" stop="20261218233820 +0100">
+    <title>S2009 : E21 NASCAR Classics: O'Reilly Auto Parts Series - 2009 U.S. Cellular 250 at Iowa Speedway</title>
+    <sub-title>2009 U.S. Cellular 250 at Iowa Speedway</sub-title>
+    <desc>Relive the inaugural NASCAR O'Reilly Auto Parts Series race at Iowa Speedway in this 2009 race replay.</desc>
+  </programme>
+  <programme channel="nascar" start="20261218233821 +0100" stop="20261219013443 +0100">
+    <title>S2017 : E19 NASCAR Classics: O'Reilly Auto Parts Series - 2017 U.S. Cellular 250 at Iowa Speedway</title>
+    <sub-title>2017 U.S. Cellular 250 at Iowa Speedway</sub-title>
+    <desc>Relive the 2017 U.S. Cellular 250 at Iowa Speedway in this O'Reilly Auto Parts Series race replay.</desc>
+  </programme>
+  <programme channel="nascar" start="20261219013444 +0100" stop="20261219043203 +0100">
+    <title>S2025 : E22 NASCAR Classics: Cup Series - 2025 Brickyard 400 at Indianapolis Motor Speedway</title>
+    <sub-title>2025 Brickyard 400 at Indianapolis Motor Speedway</sub-title>
+    <desc>Relive the 2025 Brickyard 400 from Indianapolis Motor Speedway in this Cup Series race replay</desc>
+  </programme>
+  <programme channel="nascar" start="20261219043204 +0100" stop="20261219070609 +0100">
+    <title>S2002 : E10 NASCAR Classics: Cup Series - 2002 NAPA Auto Parts 500 at Auto Club Speedway</title>
+    <sub-title>2002 NAPA Auto Parts 500 at Auto Club Speedway</sub-title>
+    <desc>Relive the 2002 NAPA Auto Parts 500 at California's Auto Club Speedway in this NASCAR Cup Series race replay.</desc>
+  </programme>
+  <programme channel="nascar" start="20261219070610 +0100" stop="20261219093016 +0100">
+    <title>S2021 : E14 NASCAR Classics: Cup Series - 2021 Echopark Texas Grand Prix at Circuit of the Americas</title>
+    <sub-title>2021 Echopark Texas Grand Prix at Circuit of the Americas</sub-title>
+    <desc>Relive the 2021 Echopark Texas Grand Prix at Circuit of the Americas in this NASCAR Cup Series race replay.</desc>
+  </programme>
+  <programme channel="nascar" start="20261219093017 +0100" stop="20261219104612 +0100">
+    <title>S2021 : E50 NASCAR Classics: Cup Series - 2021 Busch Clash at Daytona International Speedway</title>
+    <sub-title>2021 Busch Clash at Daytona International Speedway</sub-title>
+    <desc>Relive the 2021 Busch Clash at Daytona International Speedway in this NASCAR Cup Series race replay.</desc>
+  </programme>
+  <programme channel="nascar" start="20261219104613 +0100" stop="20261219123116 +0100">
+    <title>S2023 : E50 NASCAR Classics: Cup Series - 2023 Busch Light Clash at the Coliseum</title>
+    <sub-title>2023 Busch Light Clash at the Coliseum</sub-title>
+    <desc>Relive the 2023 Busch Light Clash at the Los Angeles Coliseum in this NASCAR Cup Series race replay.</desc>
+  </programme>
+  <programme channel="nascar" start="20261219123117 +0100" stop="20261219142348 +0100">
+    <title>S2002 : E53 NASCAR Classics: Cup Series - 2002 The Winston at Charlotte Motor Speedway</title>
+    <sub-title>2002 The Winston at Charlotte Motor Speedway</sub-title>
+    <desc>Relive the 2002 The Winston exhibition event at Charlotte Motor Speedway in this Cup race replay.</desc>
+  </programme>
+  <programme channel="nascar" start="20261219142349 +0100" stop="20261219151718 +0100">
+    <title>Suárez</title>
+    <desc>Documentary chronicling Daniel Suárez's impact on NASCAR and his emotional homecoming for the Mexico City race</desc>
+  </programme>
+  <programme channel="nascar" start="20261219151719 +0100" stop="20261219175227 +0100">
+    <title>S2016 : E33 NASCAR Classics: O'Reilly Auto Parts Series - 2016 Ford EcoBoost 300 at Homestead-Miami Speedway</title>
+    <sub-title>2016 Ford EcoBoost 300 at Homestead-Miami Speedway</sub-title>
+    <desc>Relive the 2016 Ford EcoBoost 300 at Homestead-Miami Speedway in this O'Reilly Auto Parts Series race replay.</desc>
+  </programme>
+  <programme channel="nascar" start="20261219175228 +0100" stop="20261219190613 +0100">
+    <title>S2026 : E76 SPEED - The Best Motorsport Moments of the Year!</title>
+    <sub-title>The Best Motorsport Moments of the Year!</sub-title>
+    <desc>Kevin Harvick and Will Buxton unveil the winners of the 2026 SPEED End of Year Awards!</desc>
+  </programme>
+  <programme channel="nascar" start="20261219190614 +0100" stop="20261219193028 +0100">
+    <title>S2026 : E75 SPEED - Why Fred Vasseur Left Ferrari &amp; Who Replaces Him?</title>
+    <sub-title>Why Fred Vasseur Left Ferrari &amp; Who Replaces Him?</sub-title>
+    <desc>Ferrari just dropped a bombshell — Fred Vasseur has resigned from his position as Team Principal and GM.</desc>
+  </programme>
+  <programme channel="nascar" start="20261219193029 +0100" stop="20261219221353 +0100">
     <title>S2026 : E01 NASCAR Cup Series Full Race Replay - 2026 Daytona 500</title>
     <sub-title>2026 Daytona 500</sub-title>
     <desc>Relive the 2026 Daytona 500 in this NASCAR Cup race replay.</desc>
   </programme>
-  <programme channel="nascar" start="20261219090046 +0100" stop="20261219115920 +0100">
-    <title>S2026 : E02 NASCAR Cup Series Full Race Replay - 2026 Autotrader 400 at EchoPark Speedway</title>
-    <sub-title>2026 Autotrader 400 at EchoPark Speedway</sub-title>
-    <desc>Relive the 2026 Autotrader 400 at EchoPark Speedway in this NASCAR Cup race replay.</desc>
+  <programme channel="nascar" start="20261219221354 +0100" stop="20261219223546 +0100">
+    <title>NASCAR Drivers vs Tiny Versions of Their Cars</title>
+    <desc>Nolan Sykes and Vice Grip Garage team up with Noah Gragson, Todd Gilliland and Zane Smith for NASKART 10.5</desc>
   </programme>
-  <programme channel="nascar" start="20261219115921 +0100" stop="20261219143442 +0100">
-    <title>S2026 : E03 NASCAR Cup Series Full Race Replay - 2026 DuraMax Texas Grand Prix at Circuit of the Americas</title>
-    <sub-title>2026 DuraMax Texas Grand Prix at Circuit of the Americas</sub-title>
-    <desc>Relive the 2026 DuraMax Texas Grand Prix at Circuit at Circuit of the Americas in this NASCAR Cup race replay.</desc>
+  <programme channel="nascar" start="20261219223547 +0100" stop="20261219225236 +0100">
+    <title>NASCAR Drivers vs World's Slowest Car</title>
+    <desc>What happens when Connor Zilisch, Jesse Love and Riley Herbst get behind the wheel of the world's slowest car?</desc>
   </programme>
-  <programme channel="nascar" start="20261219143443 +0100" stop="20261219173119 +0100">
-    <title>S2026 : E04 NASCAR Cup Series Full Race Replay - 2026 Straight Talk Wireless 500 at Phoenix Raceway</title>
-    <sub-title>2026 Straight Talk Wireless 500 at Phoenix Raceway</sub-title>
-    <desc>Relive the 2026 Straight Talk Wireless 500 at Phoenix Raceway in this NASCAR Cup race replay.</desc>
+  <programme channel="nascar" start="20261219225237 +0100" stop="20261219231502 +0100">
+    <title>Kurt Busch Breaks Down the Greatest Moments of His Career</title>
+    <desc>2026 NASCAR Hall of Fame inductee Kurt Busch looks back at some of the greatest moments of his career.</desc>
   </programme>
-  <programme channel="nascar" start="20261219173120 +0100" stop="20261219194539 +0100">
-    <title>S2026 : E05 NASCAR Cup Series Full Race Replay - 2026 Pennzoil 400 at Las Vegas Motor Speedway</title>
-    <sub-title>2026 Pennzoil 400 at Las Vegas Motor Speedway</sub-title>
-    <desc>Relive the 2026 Pennzoil 400 at Las Vegas Motor Speedway in this NASCAR Cup race replay.</desc>
+  <programme channel="nascar" start="20261219231503 +0100" stop="20261219233548 +0100">
+    <title>S2022 : E01 NASCAR Originals - Evolution: Stock Car to Race Car</title>
+    <sub-title>Evolution: Stock Car to Race Car</sub-title>
+    <desc>A look at seven generations of NASCAR race cars, each special, and how innovation made each generation great</desc>
   </programme>
-  <programme channel="nascar" start="20261219194540 +0100" stop="20261219221844 +0100">
-    <title>S2026 : E06 NASCAR Cup Series Full Race Replay - 2026 Goodyear 400 at Darlington Raceway</title>
-    <sub-title>2026 Goodyear 400 at Darlington Raceway</sub-title>
-    <desc>Relive the 2026 Goodyear 400 at Darlington Raceway in this NASCAR Cup race replay.</desc>
-  </programme>
-  <programme channel="nascar" start="20261219221845 +0100" stop="20261220004151 +0100">
-    <title>S2026 : E07 NASCAR Cup Series Full Race Replay - 2026 Cook Out 400 at Martinsville Speedway</title>
-    <sub-title>2026 Cook Out 400 at Martinsville Speedway</sub-title>
-    <desc>Relive the 2026 Cook Out 400 at Martinsville Speedway in this NASCAR Cup race replay.</desc>
+  <programme channel="nascar" start="20261219233549 +0100" stop="20261220014419 +0100">
+    <title>S2010 : E32 NASCAR Classics: O'Reilly Auto Parts Series - 2010 5-Hour Energy 250 at World Wide Technology Raceway</title>
+    <sub-title>2010 5-Hour Energy 250 at World Wide Technology Raceway</sub-title>
+    <desc>Relive the 2010 5-Hour Energy 250 at Gateway in this O'Reilly Auto Parts Series race replay.</desc>
   </programme>
   <programme channel="tennis-plus" start="20261215235746 +0100" stop="20261216031634 +0100">
     <title>S2023 : E18 AO23 Men's Third Round - Tiafoe v Khachanov - Australian Open Full Match</title>
@@ -37437,59 +37487,7 @@ seguidores...</desc>
     <title>Mozambique</title>
     <desc>João Kopke goes in search of waves on the East African coast.</desc>
   </programme>
-  <programme channel="fuel-tv-new" start="20261216011501 +0100" stop="20261216013000 +0100">
-    <title>Brendon Gibbens</title>
-    <desc>Meet Brendon "Beach" Gibbens in Kommetjie, South Africa, as he shares his passions</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261216013001 +0100" stop="20261216020000 +0100">
-    <title>I Love Sharks</title>
-    <desc>In the crystal-clear waters of Oahu, Clark Little and his camera go swimming with sharks.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261216020001 +0100" stop="20261216030000 +0100">
-    <title>Episode 6</title>
-    <desc>The boys team up with John Christon and crew to create Camp Woodward Season 9 graphics.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261216030001 +0100" stop="20261216033000 +0100">
-    <title>Skate Penitentiary</title>
-    <desc>Life behind bars shred style; This is the first time that skateboarders ever broke into jail.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261216033001 +0100" stop="20261216040000 +0100">
-    <title>Offshore Banking</title>
-    <desc> Jeff King and the crew are setting sail for the Cayman Islands to pillage and plunder for shreddable terrain.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261216040001 +0100" stop="20261216043000 +0100">
-    <title>Tahoe Backcountry &amp; Andreas Wiig</title>
-    <desc>Standard Films hits up Donner Summit with new shreds Lonnie Kauk and Chas Guldemond. </desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261216043001 +0100" stop="20261216050000 +0100">
-    <title>Alaska and BC Backcountry</title>
-    <desc>Eric Jackson and Mark Landvik road trip to Alaska in search of insane AK pow and epic freeride lines.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261216050001 +0100" stop="20261216053000 +0100">
-    <title>Making Connections</title>
-    <desc>Still spreading the shred in Dubai, it's time to check camel races and engage in some belly dancing. </desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261216053001 +0100" stop="20261216060000 +0100">
-    <title>Episode 3</title>
-    <desc>The snow enthusiast's dream is to find locations blessed by the Snow Gods, such as Madarao and Myoko.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261216060001 +0100" stop="20261216063000 +0100">
-    <title>Jeff Tilton</title>
-    <desc>Jeff Tilton perform demos across the country and ride natural terrain with Clowers and Herron.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261216063001 +0100" stop="20261216070000 +0100">
-    <title>Colin Morrison</title>
-    <desc>Colin Morrison opens up his private compound, and checks Jimmy Fitzpatrick's style.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261216070001 +0100" stop="20261216073000 +0100">
-    <title>The Doctor</title>
-    <desc>James stays busy in California making celebrity appearances, while the season runs off without him.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261216073001 +0100" stop="20261216080000 +0100">
-    <title>The Amateur</title>
-    <desc>James Stewart is back on his bike and is on a mission to ride in the last half of the Outdoor National Races.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261216080001 +0100" stop="20261216090000 +0100">
+  <programme channel="fuel-tv-new" start="20261216011501 +0100" stop="20261216090000 +0100">
     <title>Insight</title>
     <desc>This different take on snowboarding movies delivers heavy action and exposes the personalities behind it.</desc>
   </programme>
@@ -44288,190 +44286,190 @@ seguidores...</desc>
     <desc>Barnaby y Troy se adentran en el mundo clandestino y turbio de Midsomer Worthy.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261215231105 +0100" stop="20261216000040 +0100">
-    <title>Abigail - S05:E016  - Kemarahan dan Pengkhianatan</title>
+    <title>Abigail - S05:E016 - Episode 16</title>
     <desc>María Begoña se llena de furia al saber que Lucía salió. María Begoña se asombra al saber que Abigail se culpa por el asesinato. Lucía va a las oficinas de la policía donde la cuestionan acerca del asesinato de su media hermana.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261216000041 +0100" stop="20261216005059 +0100">
-    <title>Abigail - S05:E017  - Cheito: O Acusado</title>
+  <programme channel="wedotv-amor" start="20261216000041 +0100" stop="20261216005100 +0100">
+    <title>Abigail - S05:E017 - Episode 17</title>
     <desc>La prensa señala a Cheito como el asesino. María Begoña está feliz con la declaración que hace en el juzgado Carlos Alfredo. Los compañeros de la escuela de Cheito lo molestan porque aparece en las noticias del periódico.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261216005100 +0100" stop="20261216014504 +0100">
-    <title>S01 : E67 Corazón Traicionado - S01:E67- The Encounter with the Assassin - Corazon Traicionado</title>
+  <programme channel="wedotv-amor" start="20261216005101 +0100" stop="20261216014505 +0100">
+    <title>S01 : E67 Corazón Traicionado - S01:E67 - Corazon Traicionado</title>
     <sub-title>Corazon Traicionado</sub-title>
     <desc>Alfonso se presenta en el anticuario para solicitar los servicios de sicariato de Pedro. Luego de las sospechas iniciales por parte del delincuente, cuando éste se anima a hacer el negocio, el pánico invade al biólogo al comprobar que efectivamente está ante la presencia de un asesino - Alberto llega al encuentro de Lorena y, destrozado, le confía a su esposa que descubrió que el asesino de su padre es su tío Claudio. Lorena impactada y aterrada por el hallazgo de Alberto.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261216014505 +0100" stop="20261216023910 +0100">
-    <title>S01 : E67 Corazón Traicionado - S01:E67- The Encounter with the Assassin - Corazon Traicionado</title>
+  <programme channel="wedotv-amor" start="20261216014506 +0100" stop="20261216023910 +0100">
+    <title>S01 : E67 Corazón Traicionado - S01:E67 - Corazon Traicionado</title>
     <sub-title>Corazon Traicionado</sub-title>
     <desc>Alfonso se presenta en el anticuario para solicitar los servicios de sicariato de Pedro. Luego de las sospechas iniciales por parte del delincuente, cuando éste se anima a hacer el negocio, el pánico invade al biólogo al comprobar que efectivamente está ante la presencia de un asesino - Alberto llega al encuentro de Lorena y, destrozado, le confía a su esposa que descubrió que el asesino de su padre es su tío Claudio. Lorena impactada y aterrada por el hallazgo de Alberto.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261216023911 +0100" stop="20261216033822 +0100">
+  <programme channel="wedotv-amor" start="20261216023911 +0100" stop="20261216033823 +0100">
     <title>S01 : E120 El Desprecio - S01:E120 - El Desprecio</title>
     <sub-title>El Desprecio</sub-title>
     <desc>Elisenda se descubre sola al despertar, se extraña al hallar una nota donde Pastora la convocó a reunirse con ella en una fábrica abandonada.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261216033823 +0100" stop="20261216044023 +0100">
+  <programme channel="wedotv-amor" start="20261216033824 +0100" stop="20261216044023 +0100">
     <title>S01 : E121 El Desprecio - S01:E121 - El Desprecio</title>
     <sub-title>El Desprecio</sub-title>
     <desc>Raúl pregunta a su amada si alguna vez puedan verse sin reproches; Clara lo invita a guardar la esperanza de que ese sueño pueda hacerse realidad.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261216044024 +0100" stop="20261216053630 +0100">
-    <title>S01 : E72 La Trepadora - S01:E072- The Return to the Capital - La Trepadora</title>
+  <programme channel="wedotv-amor" start="20261216044024 +0100" stop="20261216053631 +0100">
+    <title>S01 : E72 La Trepadora - S01:E072 - La Trepadora</title>
     <sub-title>La Trepadora</sub-title>
     <desc>Hilario quiere que Adelaida lo acompañe a Cantarrana para que convenza a Victoria de que regrese a la capital y deje de sabotear la hacienda, pues con eso solo se está poniendo en peligro; la señora acepta acompañarlo porque se trata de su hija. Victoria se compadece de Federico cuando éste, conteniendo el llanto, admite que fue él quien asesinó a su papá. Nicolás llega a la hacienda con Victoria prendida en fiebre y desvanecida; el joven explica a Adelaida y Fernanda que la encontró sola en medio del camino y ya ordenó a varios peones que fueran en busca de Federico; la señora Alcoy, que no aprueba que la muchacha haya sido llevada hasta la que ahora es su casa, no puede dejar de...</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261216053631 +0100" stop="20261216062321 +0100">
-    <title>S01 : E73 La Trepadora - S01:E073- Hilario Wants to Find Federico and Fernanda - La Trepadora</title>
+  <programme channel="wedotv-amor" start="20261216053632 +0100" stop="20261216062321 +0100">
+    <title>S01 : E73 La Trepadora - S01:E073 - La Trepadora</title>
     <sub-title>La Trepadora</sub-title>
     <desc>Hilario quiere ir con Nicolás a buscar a Federico y Fernanda, furiosa, advierte a su medio hermano que no va a venderle Cantarrana como quiere para que aprenda a vivir como el don nadie que es. Victoria le confía a Clementina que sabe que si Federico mató a Leopoldo fue por cosas que ella hizo y eso la hacía sentir que tenía una deuda con él, pero ahora no le debe nada porque le salvó la vida; sin embargo, ella está consciente de que los Del Casal y ella son enemigos a muerte y solo le queda esperar cuál será el próximo muerto en esa guerra.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261216062322 +0100" stop="20261216070007 +0100">
-    <title>S01 : E49 Te Tengo en Salsa - S01:E49- Marry Me - Te Tengo en Salsa</title>
+    <title>S01 : E49 Te Tengo en Salsa - S01:E49 - Te Tengo en Salsa</title>
     <sub-title>Te Tengo en Salsa</sub-title>
     <desc>César le anuncia a Adriana que el día de mañana se casarán, a la joven no le queda más remedio que aceptar.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261216070008 +0100" stop="20261216075451 +0100">
-    <title>S01 : E69 Corazón Traicionado - S01:E69- Family Confrontation - Corazon Traicionado</title>
+    <title>S01 : E69 Corazón Traicionado - S01:E69 - Corazon Traicionado</title>
     <sub-title>Corazon Traicionado</sub-title>
     <desc>Alberto atormentado y furioso porque no fue capaz de impedir el matrimonio de su madre con el traidor de su tío; Alfonso le pide que se calme y se concentre en conseguir las pruebas que le permitan acusar sin lugar a dudas a Claudio - Alfonso le reprocha a Alberto el haber involucrado a Patricia en un asunto tan peligroso; pero ella demanda saber más y, en medio de la discusión, aparece Claudio.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261216075452 +0100" stop="20261216084731 +0100">
-    <title>S01 : E70 Corazón Traicionado - S01:E70- The Impactful Gift - Corazon Traicionado</title>
+  <programme channel="wedotv-amor" start="20261216075452 +0100" stop="20261216084732 +0100">
+    <title>S01 : E70 Corazón Traicionado - S01:E70 - Corazon Traicionado</title>
     <sub-title>Corazon Traicionado</sub-title>
     <desc>El impactante regalo para Gertrudis, procedente de la tienda de Pedro Lobo, llega en medio de la fiesta por su matrimonio – Gertrudis, enervada y ya sin poder controlarse más, cuestiona la presencia de Omar opacando su boda; cuando, sin sutileza alguna, Alberto le dice que se acaba de casar con el asesino de su padre.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261216084732 +0100" stop="20261216094718 +0100">
+  <programme channel="wedotv-amor" start="20261216084733 +0100" stop="20261216094718 +0100">
     <title>S01 : E121 El Desprecio - S01:E121 - El Desprecio</title>
     <sub-title>El Desprecio</sub-title>
     <desc>Raúl pregunta a su amada si alguna vez puedan verse sin reproches; Clara lo invita a guardar la esperanza de que ese sueño pueda hacerse realidad.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261216094719 +0100" stop="20261216104234 +0100">
-    <title>S01 : E01 Pele Salvagem - S01:E01 - Piel Salvaje</title>
+  <programme channel="wedotv-amor" start="20261216094719 +0100" stop="20261216104235 +0100">
+    <title>S01 : E01 Piel Salvaje - S01:E01 - Piel Salvaje</title>
     <sub-title>Piel Salvaje</sub-title>
     <desc>Camila vende galletas en la peluquería, la dueña la descubre y se los bota al basurero. Comienza su contacto con Max que la defiende pero ella lo agrede y es detenida.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261216104235 +0100" stop="20261216113414 +0100">
-    <title>S01 : E72 La Trepadora - S01:E072- The Return to the Capital - La Trepadora</title>
+  <programme channel="wedotv-amor" start="20261216104236 +0100" stop="20261216113414 +0100">
+    <title>S01 : E72 La Trepadora - S01:E072 - La Trepadora</title>
     <sub-title>La Trepadora</sub-title>
     <desc>Hilario quiere que Adelaida lo acompañe a Cantarrana para que convenza a Victoria de que regrese a la capital y deje de sabotear la hacienda, pues con eso solo se está poniendo en peligro; la señora acepta acompañarlo porque se trata de su hija. Victoria se compadece de Federico cuando éste, conteniendo el llanto, admite que fue él quien asesinó a su papá. Nicolás llega a la hacienda con Victoria prendida en fiebre y desvanecida; el joven explica a Adelaida y Fernanda que la encontró sola en medio del camino y ya ordenó a varios peones que fueran en busca de Federico; la señora Alcoy, que no aprueba que la muchacha haya sido llevada hasta la que ahora es su casa, no puede dejar de...</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261216113415 +0100" stop="20261216122532 +0100">
-    <title>S01 : E73 La Trepadora - S01:E073- Hilario Wants to Find Federico and Fernanda - La Trepadora</title>
+    <title>S01 : E73 La Trepadora - S01:E073 - La Trepadora</title>
     <sub-title>La Trepadora</sub-title>
     <desc>Hilario quiere ir con Nicolás a buscar a Federico y Fernanda, furiosa, advierte a su medio hermano que no va a venderle Cantarrana como quiere para que aprenda a vivir como el don nadie que es. Victoria le confía a Clementina que sabe que si Federico mató a Leopoldo fue por cosas que ella hizo y eso la hacía sentir que tenía una deuda con él, pero ahora no le debe nada porque le salvó la vida; sin embargo, ella está consciente de que los Del Casal y ella son enemigos a muerte y solo le queda esperar cuál será el próximo muerto en esa guerra.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261216122533 +0100" stop="20261216131700 +0100">
-    <title>S01 : E49 Te Tengo en Salsa - S01:E49- Marry Me - Te Tengo en Salsa</title>
+  <programme channel="wedotv-amor" start="20261216122533 +0100" stop="20261216131701 +0100">
+    <title>S01 : E49 Te Tengo en Salsa - S01:E49 - Te Tengo en Salsa</title>
     <sub-title>Te Tengo en Salsa</sub-title>
     <desc>César le anuncia a Adriana que el día de mañana se casarán, a la joven no le queda más remedio que aceptar.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261216131701 +0100" stop="20261216140822 +0100">
-    <title>S01 : E50 Te Tengo en Salsa - S01:E50- Carlos Raúl's Arrival at the Airport - Te Tengo en Salsa</title>
+  <programme channel="wedotv-amor" start="20261216131702 +0100" stop="20261216140822 +0100">
+    <title>S01 : E50 Te Tengo en Salsa - S01:E50 - Te Tengo en Salsa</title>
     <sub-title>Te Tengo en Salsa</sub-title>
     <desc>Carlos Raúl llega al aeropuerto y al encontrar a Adriana ambos se miran desbordando amor.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261216140823 +0100" stop="20261216145758 +0100">
-    <title>Abigail - S05:E016  - Kemarahan dan Pengkhianatan</title>
+    <title>Abigail - S05:E016 - Episode 16</title>
     <desc>María Begoña se llena de furia al saber que Lucía salió. María Begoña se asombra al saber que Abigail se culpa por el asesinato. Lucía va a las oficinas de la policía donde la cuestionan acerca del asesinato de su media hermana.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261216145759 +0100" stop="20261216154817 +0100">
-    <title>Abigail - S05:E017  - Episode 17</title>
+  <programme channel="wedotv-amor" start="20261216145759 +0100" stop="20261216154818 +0100">
+    <title>Abigail - S05:E017 - Episode 17</title>
     <desc>La prensa señala a Cheito como el asesino. María Begoña está feliz con la declaración que hace en el juzgado Carlos Alfredo. Los compañeros de la escuela de Cheito lo molestan porque aparece en las noticias del periódico.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261216154818 +0100" stop="20261216164302 +0100">
-    <title>S01 : E69 Corazón Traicionado - S01:E69- Family Confrontation - Corazon Traicionado</title>
+  <programme channel="wedotv-amor" start="20261216154819 +0100" stop="20261216164302 +0100">
+    <title>S01 : E69 Corazón Traicionado - S01:E69 - Corazon Traicionado</title>
     <sub-title>Corazon Traicionado</sub-title>
     <desc>Alberto atormentado y furioso porque no fue capaz de impedir el matrimonio de su madre con el traidor de su tío; Alfonso le pide que se calme y se concentre en conseguir las pruebas que le permitan acusar sin lugar a dudas a Claudio - Alfonso le reprocha a Alberto el haber involucrado a Patricia en un asunto tan peligroso; pero ella demanda saber más y, en medio de la discusión, aparece Claudio.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261216164303 +0100" stop="20261216173746 +0100">
-    <title>S01 : E69 Corazón Traicionado - S01:E69- Family Confrontation - Corazon Traicionado</title>
+    <title>S01 : E69 Corazón Traicionado - S01:E69 - Corazon Traicionado</title>
     <sub-title>Corazon Traicionado</sub-title>
     <desc>Alberto atormentado y furioso porque no fue capaz de impedir el matrimonio de su madre con el traidor de su tío; Alfonso le pide que se calme y se concentre en conseguir las pruebas que le permitan acusar sin lugar a dudas a Claudio - Alfonso le reprocha a Alberto el haber involucrado a Patricia en un asunto tan peligroso; pero ella demanda saber más y, en medio de la discusión, aparece Claudio.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261216173747 +0100" stop="20261216183732 +0100">
+  <programme channel="wedotv-amor" start="20261216173747 +0100" stop="20261216183733 +0100">
     <title>S01 : E121 El Desprecio - S01:E121 - El Desprecio</title>
     <sub-title>El Desprecio</sub-title>
     <desc>Raúl pregunta a su amada si alguna vez puedan verse sin reproches; Clara lo invita a guardar la esperanza de que ese sueño pueda hacerse realidad.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261216183733 +0100" stop="20261216193249 +0100">
-    <title>S01 : E01 Pele Salvagem - S01:E01 - Piel Salvaje</title>
+  <programme channel="wedotv-amor" start="20261216183734 +0100" stop="20261216193249 +0100">
+    <title>S01 : E01 Piel Salvaje - S01:E01 - Piel Salvaje</title>
     <sub-title>Piel Salvaje</sub-title>
     <desc>Camila vende galletas en la peluquería, la dueña la descubre y se los bota al basurero. Comienza su contacto con Max que la defiende pero ella lo agrede y es detenida.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261216193250 +0100" stop="20261216202642 +0100">
-    <title>S01 : E72 La Trepadora - S01:E072- The Return to the Capital - La Trepadora</title>
+  <programme channel="wedotv-amor" start="20261216193250 +0100" stop="20261216202643 +0100">
+    <title>S01 : E72 La Trepadora - S01:E072 - La Trepadora</title>
     <sub-title>La Trepadora</sub-title>
     <desc>Hilario quiere que Adelaida lo acompañe a Cantarrana para que convenza a Victoria de que regrese a la capital y deje de sabotear la hacienda, pues con eso solo se está poniendo en peligro; la señora acepta acompañarlo porque se trata de su hija. Victoria se compadece de Federico cuando éste, conteniendo el llanto, admite que fue él quien asesinó a su papá. Nicolás llega a la hacienda con Victoria prendida en fiebre y desvanecida; el joven explica a Adelaida y Fernanda que la encontró sola en medio del camino y ya ordenó a varios peones que fueran en busca de Federico; la señora Alcoy, que no aprueba que la muchacha haya sido llevada hasta la que ahora es su casa, no puede dejar de...</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261216202643 +0100" stop="20261216212015 +0100">
-    <title>S01 : E73 La Trepadora - S01:E073- Hilario Wants to Find Federico and Fernanda - La Trepadora</title>
+  <programme channel="wedotv-amor" start="20261216202644 +0100" stop="20261216212015 +0100">
+    <title>S01 : E73 La Trepadora - S01:E073 - La Trepadora</title>
     <sub-title>La Trepadora</sub-title>
     <desc>Hilario quiere ir con Nicolás a buscar a Federico y Fernanda, furiosa, advierte a su medio hermano que no va a venderle Cantarrana como quiere para que aprenda a vivir como el don nadie que es. Victoria le confía a Clementina que sabe que si Federico mató a Leopoldo fue por cosas que ella hizo y eso la hacía sentir que tenía una deuda con él, pero ahora no le debe nada porque le salvó la vida; sin embargo, ella está consciente de que los Del Casal y ella son enemigos a muerte y solo le queda esperar cuál será el próximo muerto en esa guerra.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261216212016 +0100" stop="20261216221143 +0100">
-    <title>S01 : E49 Te Tengo en Salsa - S01:E49- Marry Me - Te Tengo en Salsa</title>
+  <programme channel="wedotv-amor" start="20261216212016 +0100" stop="20261216221144 +0100">
+    <title>S01 : E49 Te Tengo en Salsa - S01:E49 - Te Tengo en Salsa</title>
     <sub-title>Te Tengo en Salsa</sub-title>
     <desc>César le anuncia a Adriana que el día de mañana se casarán, a la joven no le queda más remedio que aceptar.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261216221144 +0100" stop="20261216230305 +0100">
-    <title>S01 : E50 Te Tengo en Salsa - S01:E50- Carlos Raúl's Arrival at the Airport - Te Tengo en Salsa</title>
+  <programme channel="wedotv-amor" start="20261216221145 +0100" stop="20261216230305 +0100">
+    <title>S01 : E50 Te Tengo en Salsa - S01:E50 - Te Tengo en Salsa</title>
     <sub-title>Te Tengo en Salsa</sub-title>
     <desc>Carlos Raúl llega al aeropuerto y al encontrar a Adriana ambos se miran desbordando amor.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261216230306 +0100" stop="20261216235241 +0100">
-    <title>Abigail - S05:E016  - Episode 16</title>
+    <title>Abigail - S05:E016 - Episode 16</title>
     <desc>María Begoña se llena de furia al saber que Lucía salió. María Begoña se asombra al saber que Abigail se culpa por el asesinato. Lucía va a las oficinas de la policía donde la cuestionan acerca del asesinato de su media hermana.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261216235242 +0100" stop="20261217004300 +0100">
-    <title>Abigail - S05:E017  - Episode 17</title>
+  <programme channel="wedotv-amor" start="20261216235242 +0100" stop="20261217004301 +0100">
+    <title>Abigail - S05:E017 - Episode 17</title>
     <desc>La prensa señala a Cheito como el asesino. María Begoña está feliz con la declaración que hace en el juzgado Carlos Alfredo. Los compañeros de la escuela de Cheito lo molestan porque aparece en las noticias del periódico.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261217004301 +0100" stop="20261217013744 +0100">
-    <title>S01 : E69 Corazón Traicionado - S01:E69- Family Confrontation - Corazon Traicionado</title>
+  <programme channel="wedotv-amor" start="20261217004302 +0100" stop="20261217013745 +0100">
+    <title>S01 : E69 Corazón Traicionado - S01:E69 - Corazon Traicionado</title>
     <sub-title>Corazon Traicionado</sub-title>
     <desc>Alberto atormentado y furioso porque no fue capaz de impedir el matrimonio de su madre con el traidor de su tío; Alfonso le pide que se calme y se concentre en conseguir las pruebas que le permitan acusar sin lugar a dudas a Claudio - Alfonso le reprocha a Alberto el haber involucrado a Patricia en un asunto tan peligroso; pero ella demanda saber más y, en medio de la discusión, aparece Claudio.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261217013745 +0100" stop="20261217023229 +0100">
-    <title>S01 : E69 Corazón Traicionado - S01:E69- Family Confrontation - Corazon Traicionado</title>
+  <programme channel="wedotv-amor" start="20261217013746 +0100" stop="20261217023229 +0100">
+    <title>S01 : E69 Corazón Traicionado - S01:E69 - Corazon Traicionado</title>
     <sub-title>Corazon Traicionado</sub-title>
     <desc>Alberto atormentado y furioso porque no fue capaz de impedir el matrimonio de su madre con el traidor de su tío; Alfonso le pide que se calme y se concentre en conseguir las pruebas que le permitan acusar sin lugar a dudas a Claudio - Alfonso le reprocha a Alberto el haber involucrado a Patricia en un asunto tan peligroso; pero ella demanda saber más y, en medio de la discusión, aparece Claudio.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261217023230 +0100" stop="20261217033215 +0100">
+  <programme channel="wedotv-amor" start="20261217023230 +0100" stop="20261217033216 +0100">
     <title>S01 : E121 El Desprecio - S01:E121 - El Desprecio</title>
     <sub-title>El Desprecio</sub-title>
     <desc>Raúl pregunta a su amada si alguna vez puedan verse sin reproches; Clara lo invita a guardar la esperanza de que ese sueño pueda hacerse realidad.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261217033216 +0100" stop="20261217042946 +0100">
-    <title>S01 : E01 Pele Salvagem - S01:E01 - Piel Salvaje</title>
+  <programme channel="wedotv-amor" start="20261217033217 +0100" stop="20261217042946 +0100">
+    <title>S01 : E01 Piel Salvaje - S01:E01 - Piel Salvaje</title>
     <sub-title>Piel Salvaje</sub-title>
     <desc>Camila vende galletas en la peluquería, la dueña la descubre y se los bota al basurero. Comienza su contacto con Max que la defiende pero ella lo agrede y es detenida.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261217042947 +0100" stop="20261217052553 +0100">
-    <title>S01 : E72 La Trepadora - S01:E072- The Return to the Capital - La Trepadora</title>
+  <programme channel="wedotv-amor" start="20261217042947 +0100" stop="20261217052554 +0100">
+    <title>S01 : E72 La Trepadora - S01:E072 - La Trepadora</title>
     <sub-title>La Trepadora</sub-title>
     <desc>Hilario quiere que Adelaida lo acompañe a Cantarrana para que convenza a Victoria de que regrese a la capital y deje de sabotear la hacienda, pues con eso solo se está poniendo en peligro; la señora acepta acompañarlo porque se trata de su hija. Victoria se compadece de Federico cuando éste, conteniendo el llanto, admite que fue él quien asesinó a su papá. Nicolás llega a la hacienda con Victoria prendida en fiebre y desvanecida; el joven explica a Adelaida y Fernanda que la encontró sola en medio del camino y ya ordenó a varios peones que fueran en busca de Federico; la señora Alcoy, que no aprueba que la muchacha haya sido llevada hasta la que ahora es su casa, no puede dejar de...</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261217052554 +0100" stop="20261217061244 +0100">
-    <title>S01 : E73 La Trepadora - S01:E073- Hilario Wants to Find Federico and Fernanda - La Trepadora</title>
+  <programme channel="wedotv-amor" start="20261217052555 +0100" stop="20261217061244 +0100">
+    <title>S01 : E73 La Trepadora - S01:E073 - La Trepadora</title>
     <sub-title>La Trepadora</sub-title>
     <desc>Hilario quiere ir con Nicolás a buscar a Federico y Fernanda, furiosa, advierte a su medio hermano que no va a venderle Cantarrana como quiere para que aprenda a vivir como el don nadie que es. Victoria le confía a Clementina que sabe que si Federico mató a Leopoldo fue por cosas que ella hizo y eso la hacía sentir que tenía una deuda con él, pero ahora no le debe nada porque le salvó la vida; sin embargo, ella está consciente de que los Del Casal y ella son enemigos a muerte y solo le queda esperar cuál será el próximo muerto en esa guerra.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261217061245 +0100" stop="20261217070007 +0100">
-    <title>S01 : E49 Te Tengo en Salsa - S01:E49- Marry Me - Te Tengo en Salsa</title>
+    <title>S01 : E49 Te Tengo en Salsa - S01:E49 - Te Tengo en Salsa</title>
     <sub-title>Te Tengo en Salsa</sub-title>
     <desc>César le anuncia a Adriana que el día de mañana se casarán, a la joven no le queda más remedio que aceptar.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261217070008 +0100" stop="20261217075247 +0100">
-    <title>S01 : E70 Corazón Traicionado - S01:E70- The Impactful Gift - Corazon Traicionado</title>
+    <title>S01 : E70 Corazón Traicionado - S01:E70 - Corazon Traicionado</title>
     <sub-title>Corazon Traicionado</sub-title>
     <desc>El impactante regalo para Gertrudis, procedente de la tienda de Pedro Lobo, llega en medio de la fiesta por su matrimonio – Gertrudis, enervada y ya sin poder controlarse más, cuestiona la presencia de Omar opacando su boda; cuando, sin sutileza alguna, Alberto le dice que se acaba de casar con el asesino de su padre.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261217075248 +0100" stop="20261217084639 +0100">
-    <title>S01 : E71 Corazón Traicionado - S01:E71- The Search for the Truth - Corazon Traicionado</title>
+  <programme channel="wedotv-amor" start="20261217075248 +0100" stop="20261217084640 +0100">
+    <title>S01 : E71 Corazón Traicionado - S01:E71 - Corazon Traicionado</title>
     <sub-title>Corazon Traicionado</sub-title>
     <desc>Alfonso y Alberto insisten en buscar la forma de demostrar que Claudio y Pedro son los responsables del asesinato de Marco Aureli. Isabel le comenta a Malena las intenciones de la Fiscal para que asuman su responsabilidad en la muerte de Pablo, pero Malena se niega. En la trastienda del anticuario, para asegurarse de que no será descubierto, Claudio le propone a Pedro Lobo matar a Alberto; su propio hijo.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261217084640 +0100" stop="20261217093942 +0100">
+  <programme channel="wedotv-amor" start="20261217084641 +0100" stop="20261217093942 +0100">
     <title>S01 : E01 Piel Salvaje - S01:E01 - Piel Salvaje</title>
     <sub-title>Piel Salvaje</sub-title>
     <desc>Camila vende galletas en la peluquería, la dueña la descubre y se los bota al basurero. Comienza su contacto con Max que la defiende pero ella lo agrede y es detenida.</desc>
@@ -44481,128 +44479,128 @@ seguidores...</desc>
     <sub-title>Piel Salvaje</sub-title>
     <desc>Hay química entre Camila y Max. Explosión en Mascarada. Max y Ezequiel a punto de enfrentarse por Camila. Ella siempre pensando que a su Mamá la envuelve un misterio.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261217103309 +0100" stop="20261217112447 +0100">
-    <title>S01 : E72 La Trepadora - S01:E072- The Return to the Capital - La Trepadora</title>
+  <programme channel="wedotv-amor" start="20261217103309 +0100" stop="20261217112448 +0100">
+    <title>S01 : E72 La Trepadora - S01:E072 - La Trepadora</title>
     <sub-title>La Trepadora</sub-title>
     <desc>Hilario quiere que Adelaida lo acompañe a Cantarrana para que convenza a Victoria de que regrese a la capital y deje de sabotear la hacienda, pues con eso solo se está poniendo en peligro; la señora acepta acompañarlo porque se trata de su hija. Victoria se compadece de Federico cuando éste, conteniendo el llanto, admite que fue él quien asesinó a su papá. Nicolás llega a la hacienda con Victoria prendida en fiebre y desvanecida; el joven explica a Adelaida y Fernanda que la encontró sola en medio del camino y ya ordenó a varios peones que fueran en busca de Federico; la señora Alcoy, que no aprueba que la muchacha haya sido llevada hasta la que ahora es su casa, no puede dejar de...</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261217112448 +0100" stop="20261217121606 +0100">
-    <title>S01 : E73 La Trepadora - S01:E073- Hilario Wants to Find Federico and Fernanda - La Trepadora</title>
+  <programme channel="wedotv-amor" start="20261217112449 +0100" stop="20261217121606 +0100">
+    <title>S01 : E73 La Trepadora - S01:E073 - La Trepadora</title>
     <sub-title>La Trepadora</sub-title>
     <desc>Hilario quiere ir con Nicolás a buscar a Federico y Fernanda, furiosa, advierte a su medio hermano que no va a venderle Cantarrana como quiere para que aprenda a vivir como el don nadie que es. Victoria le confía a Clementina que sabe que si Federico mató a Leopoldo fue por cosas que ella hizo y eso la hacía sentir que tenía una deuda con él, pero ahora no le debe nada porque le salvó la vida; sin embargo, ella está consciente de que los Del Casal y ella son enemigos a muerte y solo le queda esperar cuál será el próximo muerto en esa guerra.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261217121607 +0100" stop="20261217130734 +0100">
-    <title>S01 : E49 Te Tengo en Salsa - S01:E49- Marry Me - Te Tengo en Salsa</title>
+  <programme channel="wedotv-amor" start="20261217121607 +0100" stop="20261217130735 +0100">
+    <title>S01 : E49 Te Tengo en Salsa - S01:E49 - Te Tengo en Salsa</title>
     <sub-title>Te Tengo en Salsa</sub-title>
     <desc>César le anuncia a Adriana que el día de mañana se casarán, a la joven no le queda más remedio que aceptar.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261217130735 +0100" stop="20261217135855 +0100">
-    <title>S01 : E50 Te Tengo en Salsa - S01:E50- Carlos Raúl's Arrival at the Airport - Te Tengo en Salsa</title>
+  <programme channel="wedotv-amor" start="20261217130736 +0100" stop="20261217135856 +0100">
+    <title>S01 : E50 Te Tengo en Salsa - S01:E50 - Te Tengo en Salsa</title>
     <sub-title>Te Tengo en Salsa</sub-title>
     <desc>Carlos Raúl llega al aeropuerto y al encontrar a Adriana ambos se miran desbordando amor.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261217135856 +0100" stop="20261217144832 +0100">
-    <title>Abigail - S05:E016  - Episode 16</title>
+  <programme channel="wedotv-amor" start="20261217135857 +0100" stop="20261217144832 +0100">
+    <title>Abigail - S05:E016 - Episode 16</title>
     <desc>María Begoña se llena de furia al saber que Lucía salió. María Begoña se asombra al saber que Abigail se culpa por el asesinato. Lucía va a las oficinas de la policía donde la cuestionan acerca del asesinato de su media hermana.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261217144833 +0100" stop="20261217153851 +0100">
-    <title>Abigail - S05:E017  - Episode 17</title>
+    <title>Abigail - S05:E017 - Episode 17</title>
     <desc>La prensa señala a Cheito como el asesino. María Begoña está feliz con la declaración que hace en el juzgado Carlos Alfredo. Los compañeros de la escuela de Cheito lo molestan porque aparece en las noticias del periódico.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261217153852 +0100" stop="20261217163131 +0100">
-    <title>S01 : E70 Corazón Traicionado - S01:E70- The Impactful Gift - Corazon Traicionado</title>
+  <programme channel="wedotv-amor" start="20261217153852 +0100" stop="20261217163132 +0100">
+    <title>S01 : E70 Corazón Traicionado - S01:E70 - Corazon Traicionado</title>
     <sub-title>Corazon Traicionado</sub-title>
     <desc>El impactante regalo para Gertrudis, procedente de la tienda de Pedro Lobo, llega en medio de la fiesta por su matrimonio – Gertrudis, enervada y ya sin poder controlarse más, cuestiona la presencia de Omar opacando su boda; cuando, sin sutileza alguna, Alberto le dice que se acaba de casar con el asesino de su padre.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261217163132 +0100" stop="20261217172412 +0100">
-    <title>S01 : E70 Corazón Traicionado - S01:E70- The Impactful Gift - Corazon Traicionado</title>
+  <programme channel="wedotv-amor" start="20261217163133 +0100" stop="20261217172412 +0100">
+    <title>S01 : E70 Corazón Traicionado - S01:E70 - Corazon Traicionado</title>
     <sub-title>Corazon Traicionado</sub-title>
     <desc>El impactante regalo para Gertrudis, procedente de la tienda de Pedro Lobo, llega en medio de la fiesta por su matrimonio – Gertrudis, enervada y ya sin poder controlarse más, cuestiona la presencia de Omar opacando su boda; cuando, sin sutileza alguna, Alberto le dice que se acaba de casar con el asesino de su padre.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261217172413 +0100" stop="20261217181714 +0100">
+  <programme channel="wedotv-amor" start="20261217172413 +0100" stop="20261217181715 +0100">
     <title>S01 : E01 Piel Salvaje - S01:E01 - Piel Salvaje</title>
     <sub-title>Piel Salvaje</sub-title>
     <desc>Camila vende galletas en la peluquería, la dueña la descubre y se los bota al basurero. Comienza su contacto con Max que la defiende pero ella lo agrede y es detenida.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261217181715 +0100" stop="20261217191040 +0100">
+  <programme channel="wedotv-amor" start="20261217181716 +0100" stop="20261217191041 +0100">
     <title>S01 : E02 Piel Salvaje - S01:E02 - Piel Salvaje</title>
     <sub-title>Piel Salvaje</sub-title>
     <desc>Hay química entre Camila y Max. Explosión en Mascarada. Max y Ezequiel a punto de enfrentarse por Camila. Ella siempre pensando que a su Mamá la envuelve un misterio.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261217191041 +0100" stop="20261217200434 +0100">
-    <title>S01 : E72 La Trepadora - S01:E072- The Return to the Capital - La Trepadora</title>
+  <programme channel="wedotv-amor" start="20261217191042 +0100" stop="20261217200434 +0100">
+    <title>S01 : E72 La Trepadora - S01:E072 - La Trepadora</title>
     <sub-title>La Trepadora</sub-title>
     <desc>Hilario quiere que Adelaida lo acompañe a Cantarrana para que convenza a Victoria de que regrese a la capital y deje de sabotear la hacienda, pues con eso solo se está poniendo en peligro; la señora acepta acompañarlo porque se trata de su hija. Victoria se compadece de Federico cuando éste, conteniendo el llanto, admite que fue él quien asesinó a su papá. Nicolás llega a la hacienda con Victoria prendida en fiebre y desvanecida; el joven explica a Adelaida y Fernanda que la encontró sola en medio del camino y ya ordenó a varios peones que fueran en busca de Federico; la señora Alcoy, que no aprueba que la muchacha haya sido llevada hasta la que ahora es su casa, no puede dejar de...</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261217200435 +0100" stop="20261217205806 +0100">
-    <title>S01 : E73 La Trepadora - S01:E073- Hilario Wants to Find Federico and Fernanda - La Trepadora</title>
+  <programme channel="wedotv-amor" start="20261217200435 +0100" stop="20261217205807 +0100">
+    <title>S01 : E73 La Trepadora - S01:E073 - La Trepadora</title>
     <sub-title>La Trepadora</sub-title>
     <desc>Hilario quiere ir con Nicolás a buscar a Federico y Fernanda, furiosa, advierte a su medio hermano que no va a venderle Cantarrana como quiere para que aprenda a vivir como el don nadie que es. Victoria le confía a Clementina que sabe que si Federico mató a Leopoldo fue por cosas que ella hizo y eso la hacía sentir que tenía una deuda con él, pero ahora no le debe nada porque le salvó la vida; sin embargo, ella está consciente de que los Del Casal y ella son enemigos a muerte y solo le queda esperar cuál será el próximo muerto en esa guerra.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261217205807 +0100" stop="20261217214935 +0100">
-    <title>S01 : E49 Te Tengo en Salsa - S01:E49- Marry Me - Te Tengo en Salsa</title>
+  <programme channel="wedotv-amor" start="20261217205808 +0100" stop="20261217214935 +0100">
+    <title>S01 : E49 Te Tengo en Salsa - S01:E49 - Te Tengo en Salsa</title>
     <sub-title>Te Tengo en Salsa</sub-title>
     <desc>César le anuncia a Adriana que el día de mañana se casarán, a la joven no le queda más remedio que aceptar.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261217214936 +0100" stop="20261217224056 +0100">
-    <title>S01 : E50 Te Tengo en Salsa - S01:E50- Carlos Raúl's Arrival at the Airport - Te Tengo en Salsa</title>
+  <programme channel="wedotv-amor" start="20261217214936 +0100" stop="20261217224057 +0100">
+    <title>S01 : E50 Te Tengo en Salsa - S01:E50 - Te Tengo en Salsa</title>
     <sub-title>Te Tengo en Salsa</sub-title>
     <desc>Carlos Raúl llega al aeropuerto y al encontrar a Adriana ambos se miran desbordando amor.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261217224057 +0100" stop="20261217233032 +0100">
-    <title>Abigail - S05:E016  - Raiva e Traição</title>
+  <programme channel="wedotv-amor" start="20261217224058 +0100" stop="20261217233033 +0100">
+    <title>Abigail - S05:E016 - Episode 16</title>
     <desc>María Begoña se llena de furia al saber que Lucía salió. María Begoña se asombra al saber que Abigail se culpa por el asesinato. Lucía va a las oficinas de la policía donde la cuestionan acerca del asesinato de su media hermana.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261217233033 +0100" stop="20261218002052 +0100">
-    <title>Abigail - S05:E017  - Episode 17</title>
+  <programme channel="wedotv-amor" start="20261217233034 +0100" stop="20261218002052 +0100">
+    <title>Abigail - S05:E017 - Episode 17</title>
     <desc>La prensa señala a Cheito como el asesino. María Begoña está feliz con la declaración que hace en el juzgado Carlos Alfredo. Los compañeros de la escuela de Cheito lo molestan porque aparece en las noticias del periódico.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261218002053 +0100" stop="20261218011332 +0100">
-    <title>S01 : E70 Corazón Traicionado - S01:E70- The Impactful Gift - Corazon Traicionado</title>
+    <title>S01 : E70 Corazón Traicionado - S01:E70 - Corazon Traicionado</title>
     <sub-title>Corazon Traicionado</sub-title>
     <desc>El impactante regalo para Gertrudis, procedente de la tienda de Pedro Lobo, llega en medio de la fiesta por su matrimonio – Gertrudis, enervada y ya sin poder controlarse más, cuestiona la presencia de Omar opacando su boda; cuando, sin sutileza alguna, Alberto le dice que se acaba de casar con el asesino de su padre.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261218011333 +0100" stop="20261218020612 +0100">
-    <title>S01 : E70 Corazón Traicionado - S01:E70- The Impactful Gift - Corazon Traicionado</title>
+  <programme channel="wedotv-amor" start="20261218011333 +0100" stop="20261218020613 +0100">
+    <title>S01 : E70 Corazón Traicionado - S01:E70 - Corazon Traicionado</title>
     <sub-title>Corazon Traicionado</sub-title>
     <desc>El impactante regalo para Gertrudis, procedente de la tienda de Pedro Lobo, llega en medio de la fiesta por su matrimonio – Gertrudis, enervada y ya sin poder controlarse más, cuestiona la presencia de Omar opacando su boda; cuando, sin sutileza alguna, Alberto le dice que se acaba de casar con el asesino de su padre.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261218020613 +0100" stop="20261218025915 +0100">
-    <title>S01 : E01 Pele Salvagem - S01:E01 - Piel Salvaje</title>
+  <programme channel="wedotv-amor" start="20261218020614 +0100" stop="20261218025915 +0100">
+    <title>S01 : E01 Piel Salvaje - S01:E01 - Piel Salvaje</title>
     <sub-title>Piel Salvaje</sub-title>
     <desc>Camila vende galletas en la peluquería, la dueña la descubre y se los bota al basurero. Comienza su contacto con Max que la defiende pero ella lo agrede y es detenida.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261218025916 +0100" stop="20261218035709 +0100">
+  <programme channel="wedotv-amor" start="20261218025916 +0100" stop="20261218035710 +0100">
     <title>S01 : E02 Piel Salvaje - S01:E02 - Piel Salvaje</title>
     <sub-title>Piel Salvaje</sub-title>
     <desc>Hay química entre Camila y Max. Explosión en Mascarada. Max y Ezequiel a punto de enfrentarse por Camila. Ella siempre pensando que a su Mamá la envuelve un misterio.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261218035710 +0100" stop="20261218045317 +0100">
-    <title>S01 : E72 La Trepadora - S01:E072- The Return to the Capital - La Trepadora</title>
+  <programme channel="wedotv-amor" start="20261218035711 +0100" stop="20261218045317 +0100">
+    <title>S01 : E72 La Trepadora - S01:E072 - La Trepadora</title>
     <sub-title>La Trepadora</sub-title>
     <desc>Hilario quiere que Adelaida lo acompañe a Cantarrana para que convenza a Victoria de que regrese a la capital y deje de sabotear la hacienda, pues con eso solo se está poniendo en peligro; la señora acepta acompañarlo porque se trata de su hija. Victoria se compadece de Federico cuando éste, conteniendo el llanto, admite que fue él quien asesinó a su papá. Nicolás llega a la hacienda con Victoria prendida en fiebre y desvanecida; el joven explica a Adelaida y Fernanda que la encontró sola en medio del camino y ya ordenó a varios peones que fueran en busca de Federico; la señora Alcoy, que no aprueba que la muchacha haya sido llevada hasta la que ahora es su casa, no puede dejar de...</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261218045318 +0100" stop="20261218054435 +0100">
-    <title>S01 : E73 La Trepadora - S01:E073- Hilario Wants to Find Federico and Fernanda - La Trepadora</title>
+  <programme channel="wedotv-amor" start="20261218045318 +0100" stop="20261218054436 +0100">
+    <title>S01 : E73 La Trepadora - S01:E073 - La Trepadora</title>
     <sub-title>La Trepadora</sub-title>
     <desc>Hilario quiere ir con Nicolás a buscar a Federico y Fernanda, furiosa, advierte a su medio hermano que no va a venderle Cantarrana como quiere para que aprenda a vivir como el don nadie que es. Victoria le confía a Clementina que sabe que si Federico mató a Leopoldo fue por cosas que ella hizo y eso la hacía sentir que tenía una deuda con él, pero ahora no le debe nada porque le salvó la vida; sin embargo, ella está consciente de que los Del Casal y ella son enemigos a muerte y solo le queda esperar cuál será el próximo muerto en esa guerra.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261218054436 +0100" stop="20261218070007 +0100">
-    <title>S01 : E49 Te Tengo en Salsa - S01:E49- Marry Me - Te Tengo en Salsa</title>
+  <programme channel="wedotv-amor" start="20261218054437 +0100" stop="20261218070007 +0100">
+    <title>S01 : E49 Te Tengo en Salsa - S01:E49 - Te Tengo en Salsa</title>
     <sub-title>Te Tengo en Salsa</sub-title>
     <desc>César le anuncia a Adriana que el día de mañana se casarán, a la joven no le queda más remedio que aceptar.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261218070008 +0100" stop="20261218075247 +0100">
-    <title>S01 : E70 Corazón Traicionado - S01:E70- The Impactful Gift - Corazon Traicionado</title>
+    <title>S01 : E70 Corazón Traicionado - S01:E70 - Corazon Traicionado</title>
     <sub-title>Corazon Traicionado</sub-title>
     <desc>El impactante regalo para Gertrudis, procedente de la tienda de Pedro Lobo, llega en medio de la fiesta por su matrimonio – Gertrudis, enervada y ya sin poder controlarse más, cuestiona la presencia de Omar opacando su boda; cuando, sin sutileza alguna, Alberto le dice que se acaba de casar con el asesino de su padre.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261218075248 +0100" stop="20261218084639 +0100">
-    <title>S01 : E71 Corazón Traicionado - S01:E71- The Search for the Truth - Corazon Traicionado</title>
+  <programme channel="wedotv-amor" start="20261218075248 +0100" stop="20261218084640 +0100">
+    <title>S01 : E71 Corazón Traicionado - S01:E71 - Corazon Traicionado</title>
     <sub-title>Corazon Traicionado</sub-title>
     <desc>Alfonso y Alberto insisten en buscar la forma de demostrar que Claudio y Pedro son los responsables del asesinato de Marco Aureli. Isabel le comenta a Malena las intenciones de la Fiscal para que asuman su responsabilidad en la muerte de Pablo, pero Malena se niega. En la trastienda del anticuario, para asegurarse de que no será descubierto, Claudio le propone a Pedro Lobo matar a Alberto; su propio hijo.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261218084640 +0100" stop="20261218094006 +0100">
+  <programme channel="wedotv-amor" start="20261218084641 +0100" stop="20261218094006 +0100">
     <title>S01 : E02 Piel Salvaje - S01:E02 - Piel Salvaje</title>
     <sub-title>Piel Salvaje</sub-title>
     <desc>Hay química entre Camila y Max. Explosión en Mascarada. Max y Ezequiel a punto de enfrentarse por Camila. Ella siempre pensando que a su Mamá la envuelve un misterio.</desc>
@@ -44612,128 +44610,128 @@ seguidores...</desc>
     <sub-title>Piel Salvaje</sub-title>
     <desc>Una nerviosa reunión entre Ezequiel y la Madre Isabel intriga a Camila. Max apoya a Camila en su trabajo y le ofrece ayudar en la búsqueda de su madre.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261218103258 +0100" stop="20261218112415 +0100">
-    <title>S01 : E73 La Trepadora - S01:E073- Hilario Wants to Find Federico and Fernanda - La Trepadora</title>
+  <programme channel="wedotv-amor" start="20261218103258 +0100" stop="20261218112416 +0100">
+    <title>S01 : E73 La Trepadora - S01:E073 - La Trepadora</title>
     <sub-title>La Trepadora</sub-title>
     <desc>Hilario quiere ir con Nicolás a buscar a Federico y Fernanda, furiosa, advierte a su medio hermano que no va a venderle Cantarrana como quiere para que aprenda a vivir como el don nadie que es. Victoria le confía a Clementina que sabe que si Federico mató a Leopoldo fue por cosas que ella hizo y eso la hacía sentir que tenía una deuda con él, pero ahora no le debe nada porque le salvó la vida; sin embargo, ella está consciente de que los Del Casal y ella son enemigos a muerte y solo le queda esperar cuál será el próximo muerto en esa guerra.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261218112416 +0100" stop="20261218121534 +0100">
-    <title>S01 : E74 La Trepadora - S01:E074- Victoria's Revelation - La Trepadora</title>
+  <programme channel="wedotv-amor" start="20261218112417 +0100" stop="20261218121534 +0100">
+    <title>S01 : E74 La Trepadora - S01:E074 - La Trepadora</title>
     <sub-title>La Trepadora</sub-title>
     <desc>La sorpresa se apodera de Nicolás cuando Victoria, para demostrarle que ella es tan malvada como él cree y darle una razón para odiarla, admite haber matado a Leopoldo Alcoy.  Fernanda contrata a Grillo, un hombre que se va a encargar de secuestrar a Hilario para darle una buena paliza; Leopoldo sabe que tiene que darle explicaciones a su familia de los motivos que tuvo para desaparecer, pero primero quiere conversar a solas con Federico sobre lo ocurrido. Victoria le confía a Clementina que le dijo a Nicolás que fue ella quien mató a Leopoldo porque está convencida de que ni un milagro va a acabar con el odio entre ellos.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261218121535 +0100" stop="20261218130655 +0100">
-    <title>S01 : E50 Te Tengo en Salsa - S01:E50- Carlos Raúl's Arrival at the Airport - Te Tengo en Salsa</title>
+  <programme channel="wedotv-amor" start="20261218121535 +0100" stop="20261218130656 +0100">
+    <title>S01 : E50 Te Tengo en Salsa - S01:E50 - Te Tengo en Salsa</title>
     <sub-title>Te Tengo en Salsa</sub-title>
     <desc>Carlos Raúl llega al aeropuerto y al encontrar a Adriana ambos se miran desbordando amor.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261218130656 +0100" stop="20261218135828 +0100">
+  <programme channel="wedotv-amor" start="20261218130657 +0100" stop="20261218135829 +0100">
     <title>S01 : E51 Te Tengo en Salsa - S01:E51 - Te Tengo en Salsa</title>
     <sub-title>Te Tengo en Salsa</sub-title>
     <desc>Salvatore busca una botella de vino cuando de pronto recibe la llamada del hombre misterioso, acusándolo de seguir siendo el mismo padre castrador.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261218135829 +0100" stop="20261218144848 +0100">
-    <title>Abigail - S05:E017  - Episode 17</title>
+  <programme channel="wedotv-amor" start="20261218135830 +0100" stop="20261218144848 +0100">
+    <title>Abigail - S05:E017 - Episode 17</title>
     <desc>La prensa señala a Cheito como el asesino. María Begoña está feliz con la declaración que hace en el juzgado Carlos Alfredo. Los compañeros de la escuela de Cheito lo molestan porque aparece en las noticias del periódico.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261218144849 +0100" stop="20261218154011 +0100">
-    <title>Abigail - S05:E018  - Episode 18</title>
+    <title>Abigail - S05:E018 - Episode 18</title>
     <desc>Mariana furiosa advierte a Rosalba que la perderá si continúa con su egoísmo. Abigail conmovida mira su casa para retener los recuerdos antes de ir a prisión. Álvaro reclama a Carlos Alfredo el hecho de haber declarado en contra de Abigail.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261218154012 +0100" stop="20261218163251 +0100">
-    <title>S01 : E70 Corazón Traicionado - S01:E70- The Impactful Gift - Corazon Traicionado</title>
+  <programme channel="wedotv-amor" start="20261218154012 +0100" stop="20261218163252 +0100">
+    <title>S01 : E70 Corazón Traicionado - S01:E70 - Corazon Traicionado</title>
     <sub-title>Corazon Traicionado</sub-title>
     <desc>El impactante regalo para Gertrudis, procedente de la tienda de Pedro Lobo, llega en medio de la fiesta por su matrimonio – Gertrudis, enervada y ya sin poder controlarse más, cuestiona la presencia de Omar opacando su boda; cuando, sin sutileza alguna, Alberto le dice que se acaba de casar con el asesino de su padre.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261218163252 +0100" stop="20261218172532 +0100">
-    <title>S01 : E70 Corazón Traicionado - S01:E70- The Impactful Gift - Corazon Traicionado</title>
+  <programme channel="wedotv-amor" start="20261218163253 +0100" stop="20261218172532 +0100">
+    <title>S01 : E70 Corazón Traicionado - S01:E70 - Corazon Traicionado</title>
     <sub-title>Corazon Traicionado</sub-title>
     <desc>El impactante regalo para Gertrudis, procedente de la tienda de Pedro Lobo, llega en medio de la fiesta por su matrimonio – Gertrudis, enervada y ya sin poder controlarse más, cuestiona la presencia de Omar opacando su boda; cuando, sin sutileza alguna, Alberto le dice que se acaba de casar con el asesino de su padre.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261218172533 +0100" stop="20261218181858 +0100">
+  <programme channel="wedotv-amor" start="20261218172533 +0100" stop="20261218181859 +0100">
     <title>S01 : E02 Piel Salvaje - S01:E02 - Piel Salvaje</title>
     <sub-title>Piel Salvaje</sub-title>
     <desc>Hay química entre Camila y Max. Explosión en Mascarada. Max y Ezequiel a punto de enfrentarse por Camila. Ella siempre pensando que a su Mamá la envuelve un misterio.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261218181859 +0100" stop="20261218191149 +0100">
+  <programme channel="wedotv-amor" start="20261218181900 +0100" stop="20261218191150 +0100">
     <title>S01 : E03 Piel Salvaje - S01:E03 - Piel Salvaje</title>
     <sub-title>Piel Salvaje</sub-title>
     <desc>Una nerviosa reunión entre Ezequiel y la Madre Isabel intriga a Camila. Max apoya a Camila en su trabajo y le ofrece ayudar en la búsqueda de su madre.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261218191150 +0100" stop="20261218200522 +0100">
-    <title>S01 : E73 La Trepadora - S01:E073- Hilario Wants to Find Federico and Fernanda - La Trepadora</title>
+  <programme channel="wedotv-amor" start="20261218191151 +0100" stop="20261218200522 +0100">
+    <title>S01 : E73 La Trepadora - S01:E073 - La Trepadora</title>
     <sub-title>La Trepadora</sub-title>
     <desc>Hilario quiere ir con Nicolás a buscar a Federico y Fernanda, furiosa, advierte a su medio hermano que no va a venderle Cantarrana como quiere para que aprenda a vivir como el don nadie que es. Victoria le confía a Clementina que sabe que si Federico mató a Leopoldo fue por cosas que ella hizo y eso la hacía sentir que tenía una deuda con él, pero ahora no le debe nada porque le salvó la vida; sin embargo, ella está consciente de que los Del Casal y ella son enemigos a muerte y solo le queda esperar cuál será el próximo muerto en esa guerra.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261218200523 +0100" stop="20261218205854 +0100">
-    <title>S01 : E74 La Trepadora - S01:E074- Victoria's Revelation - La Trepadora</title>
+  <programme channel="wedotv-amor" start="20261218200523 +0100" stop="20261218205855 +0100">
+    <title>S01 : E74 La Trepadora - S01:E074 - La Trepadora</title>
     <sub-title>La Trepadora</sub-title>
     <desc>La sorpresa se apodera de Nicolás cuando Victoria, para demostrarle que ella es tan malvada como él cree y darle una razón para odiarla, admite haber matado a Leopoldo Alcoy.  Fernanda contrata a Grillo, un hombre que se va a encargar de secuestrar a Hilario para darle una buena paliza; Leopoldo sabe que tiene que darle explicaciones a su familia de los motivos que tuvo para desaparecer, pero primero quiere conversar a solas con Federico sobre lo ocurrido. Victoria le confía a Clementina que le dijo a Nicolás que fue ella quien mató a Leopoldo porque está convencida de que ni un milagro va a acabar con el odio entre ellos.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261218205855 +0100" stop="20261218215016 +0100">
-    <title>S01 : E50 Te Tengo en Salsa - S01:E50- Carlos Raúl's Arrival at the Airport - Te Tengo en Salsa</title>
+  <programme channel="wedotv-amor" start="20261218205856 +0100" stop="20261218215016 +0100">
+    <title>S01 : E50 Te Tengo en Salsa - S01:E50 - Te Tengo en Salsa</title>
     <sub-title>Te Tengo en Salsa</sub-title>
     <desc>Carlos Raúl llega al aeropuerto y al encontrar a Adriana ambos se miran desbordando amor.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261218215017 +0100" stop="20261218224149 +0100">
+  <programme channel="wedotv-amor" start="20261218215017 +0100" stop="20261218224150 +0100">
     <title>S01 : E51 Te Tengo en Salsa - S01:E51 - Te Tengo en Salsa</title>
     <sub-title>Te Tengo en Salsa</sub-title>
     <desc>Salvatore busca una botella de vino cuando de pronto recibe la llamada del hombre misterioso, acusándolo de seguir siendo el mismo padre castrador.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261218224150 +0100" stop="20261218233208 +0100">
-    <title>Abigail - S05:E017  - Episode 17</title>
+  <programme channel="wedotv-amor" start="20261218224151 +0100" stop="20261218233209 +0100">
+    <title>Abigail - S05:E017 - Episode 17</title>
     <desc>La prensa señala a Cheito como el asesino. María Begoña está feliz con la declaración que hace en el juzgado Carlos Alfredo. Los compañeros de la escuela de Cheito lo molestan porque aparece en las noticias del periódico.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261218233209 +0100" stop="20261219002332 +0100">
-    <title>Abigail - S05:E018  - A advertência furiosa de Mariana</title>
+  <programme channel="wedotv-amor" start="20261218233210 +0100" stop="20261219002332 +0100">
+    <title>Abigail - S05:E018 - Episode 18</title>
     <desc>Mariana furiosa advierte a Rosalba que la perderá si continúa con su egoísmo. Abigail conmovida mira su casa para retener los recuerdos antes de ir a prisión. Álvaro reclama a Carlos Alfredo el hecho de haber declarado en contra de Abigail.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261219002333 +0100" stop="20261219011612 +0100">
-    <title>S01 : E70 Corazón Traicionado - S01:E70- The Impactful Gift - Corazon Traicionado</title>
+    <title>S01 : E70 Corazón Traicionado - S01:E70 - Corazon Traicionado</title>
     <sub-title>Corazon Traicionado</sub-title>
     <desc>El impactante regalo para Gertrudis, procedente de la tienda de Pedro Lobo, llega en medio de la fiesta por su matrimonio – Gertrudis, enervada y ya sin poder controlarse más, cuestiona la presencia de Omar opacando su boda; cuando, sin sutileza alguna, Alberto le dice que se acaba de casar con el asesino de su padre.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261219011613 +0100" stop="20261219020852 +0100">
-    <title>S01 : E70 Corazón Traicionado - S01:E70- The Impactful Gift - Corazon Traicionado</title>
+  <programme channel="wedotv-amor" start="20261219011613 +0100" stop="20261219020853 +0100">
+    <title>S01 : E70 Corazón Traicionado - S01:E70 - Corazon Traicionado</title>
     <sub-title>Corazon Traicionado</sub-title>
     <desc>El impactante regalo para Gertrudis, procedente de la tienda de Pedro Lobo, llega en medio de la fiesta por su matrimonio – Gertrudis, enervada y ya sin poder controlarse más, cuestiona la presencia de Omar opacando su boda; cuando, sin sutileza alguna, Alberto le dice que se acaba de casar con el asesino de su padre.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261219020853 +0100" stop="20261219030219 +0100">
+  <programme channel="wedotv-amor" start="20261219020854 +0100" stop="20261219030219 +0100">
     <title>S01 : E02 Piel Salvaje - S01:E02 - Piel Salvaje</title>
     <sub-title>Piel Salvaje</sub-title>
     <desc>Hay química entre Camila y Max. Explosión en Mascarada. Max y Ezequiel a punto de enfrentarse por Camila. Ella siempre pensando que a su Mamá la envuelve un misterio.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261219030220 +0100" stop="20261219035938 +0100">
+  <programme channel="wedotv-amor" start="20261219030220 +0100" stop="20261219035939 +0100">
     <title>S01 : E03 Piel Salvaje - S01:E03 - Piel Salvaje</title>
     <sub-title>Piel Salvaje</sub-title>
     <desc>Una nerviosa reunión entre Ezequiel y la Madre Isabel intriga a Camila. Max apoya a Camila en su trabajo y le ofrece ayudar en la búsqueda de su madre.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261219035939 +0100" stop="20261219045525 +0100">
-    <title>S01 : E73 La Trepadora - S01:E073- Hilario Wants to Find Federico and Fernanda - La Trepadora</title>
+  <programme channel="wedotv-amor" start="20261219035940 +0100" stop="20261219045525 +0100">
+    <title>S01 : E73 La Trepadora - S01:E073 - La Trepadora</title>
     <sub-title>La Trepadora</sub-title>
     <desc>Hilario quiere ir con Nicolás a buscar a Federico y Fernanda, furiosa, advierte a su medio hermano que no va a venderle Cantarrana como quiere para que aprenda a vivir como el don nadie que es. Victoria le confía a Clementina que sabe que si Federico mató a Leopoldo fue por cosas que ella hizo y eso la hacía sentir que tenía una deuda con él, pero ahora no le debe nada porque le salvó la vida; sin embargo, ella está consciente de que los Del Casal y ella son enemigos a muerte y solo le queda esperar cuál será el próximo muerto en esa guerra.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261219045526 +0100" stop="20261219054643 +0100">
-    <title>S01 : E74 La Trepadora - S01:E074- Victoria's Revelation - La Trepadora</title>
+  <programme channel="wedotv-amor" start="20261219045526 +0100" stop="20261219054644 +0100">
+    <title>S01 : E74 La Trepadora - S01:E074 - La Trepadora</title>
     <sub-title>La Trepadora</sub-title>
     <desc>La sorpresa se apodera de Nicolás cuando Victoria, para demostrarle que ella es tan malvada como él cree y darle una razón para odiarla, admite haber matado a Leopoldo Alcoy.  Fernanda contrata a Grillo, un hombre que se va a encargar de secuestrar a Hilario para darle una buena paliza; Leopoldo sabe que tiene que darle explicaciones a su familia de los motivos que tuvo para desaparecer, pero primero quiere conversar a solas con Federico sobre lo ocurrido. Victoria le confía a Clementina que le dijo a Nicolás que fue ella quien mató a Leopoldo porque está convencida de que ni un milagro va a acabar con el odio entre ellos.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261219054644 +0100" stop="20261219070007 +0100">
-    <title>S01 : E50 Te Tengo en Salsa - S01:E50- Carlos Raúl's Arrival at the Airport - Te Tengo en Salsa</title>
+  <programme channel="wedotv-amor" start="20261219054645 +0100" stop="20261219070007 +0100">
+    <title>S01 : E50 Te Tengo en Salsa - S01:E50 - Te Tengo en Salsa</title>
     <sub-title>Te Tengo en Salsa</sub-title>
     <desc>Carlos Raúl llega al aeropuerto y al encontrar a Adriana ambos se miran desbordando amor.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261219070008 +0100" stop="20261219075247 +0100">
-    <title>S01 : E70 Corazón Traicionado - S01:E70- The Impactful Gift - Corazon Traicionado</title>
+    <title>S01 : E70 Corazón Traicionado - S01:E70 - Corazon Traicionado</title>
     <sub-title>Corazon Traicionado</sub-title>
     <desc>El impactante regalo para Gertrudis, procedente de la tienda de Pedro Lobo, llega en medio de la fiesta por su matrimonio – Gertrudis, enervada y ya sin poder controlarse más, cuestiona la presencia de Omar opacando su boda; cuando, sin sutileza alguna, Alberto le dice que se acaba de casar con el asesino de su padre.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261219075248 +0100" stop="20261219084639 +0100">
-    <title>S01 : E71 Corazón Traicionado - S01:E71- The Search for the Truth - Corazon Traicionado</title>
+  <programme channel="wedotv-amor" start="20261219075248 +0100" stop="20261219084640 +0100">
+    <title>S01 : E71 Corazón Traicionado - S01:E71 - Corazon Traicionado</title>
     <sub-title>Corazon Traicionado</sub-title>
     <desc>Alfonso y Alberto insisten en buscar la forma de demostrar que Claudio y Pedro son los responsables del asesinato de Marco Aureli. Isabel le comenta a Malena las intenciones de la Fiscal para que asuman su responsabilidad en la muerte de Pablo, pero Malena se niega. En la trastienda del anticuario, para asegurarse de que no será descubierto, Claudio le propone a Pedro Lobo matar a Alberto; su propio hijo.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261219084640 +0100" stop="20261219093931 +0100">
+  <programme channel="wedotv-amor" start="20261219084641 +0100" stop="20261219093931 +0100">
     <title>S01 : E03 Piel Salvaje - S01:E03 - Piel Salvaje</title>
     <sub-title>Piel Salvaje</sub-title>
     <desc>Una nerviosa reunión entre Ezequiel y la Madre Isabel intriga a Camila. Max apoya a Camila en su trabajo y le ofrece ayudar en la búsqueda de su madre.</desc>
@@ -44743,41 +44741,41 @@ seguidores...</desc>
     <sub-title>Piel Salvaje</sub-title>
     <desc>Camila quiere saber qué hace la Madre Isabel en casa de Elda y le dicen que es ayudar para el orfanato. Camila y Yeli están en la vereda donde la mamá de Camila la abandonó de 5 años asustada y llorosa.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261219103253 +0100" stop="20261219112410 +0100">
-    <title>S01 : E74 La Trepadora - S01:E074- Victoria's Revelation - La Trepadora</title>
+  <programme channel="wedotv-amor" start="20261219103253 +0100" stop="20261219112411 +0100">
+    <title>S01 : E74 La Trepadora - S01:E074 - La Trepadora</title>
     <sub-title>La Trepadora</sub-title>
     <desc>La sorpresa se apodera de Nicolás cuando Victoria, para demostrarle que ella es tan malvada como él cree y darle una razón para odiarla, admite haber matado a Leopoldo Alcoy.  Fernanda contrata a Grillo, un hombre que se va a encargar de secuestrar a Hilario para darle una buena paliza; Leopoldo sabe que tiene que darle explicaciones a su familia de los motivos que tuvo para desaparecer, pero primero quiere conversar a solas con Federico sobre lo ocurrido. Victoria le confía a Clementina que le dijo a Nicolás que fue ella quien mató a Leopoldo porque está convencida de que ni un milagro va a acabar con el odio entre ellos.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261219112411 +0100" stop="20261219121526 +0100">
-    <title>S01 : E75 La Trepadora - S01:E075- Heartbreak and Promises - La Trepadora</title>
+  <programme channel="wedotv-amor" start="20261219112412 +0100" stop="20261219121526 +0100">
+    <title>S01 : E75 La Trepadora - S01:E075 - La Trepadora</title>
     <sub-title>La Trepadora</sub-title>
     <desc>Nicolás se siente avergonzado cuando Victoria le enumera todas las veces que ha creído en él a pesar de todo; sin embargo, ésta vez, ella no está dispuesta a perdonarle tanta injusticia. Yosmir se niega a terminar su relación con Eugenia por complacer a Yajaira. Florencia se impresiona cuando Nicolás, aparte de revelarle que Leopoldo sigue con vida y fue Federico quien le disparó, termina su relación con ella. La ilusión de Hansen de poder lograr que Adelaida corresponda a su amor aumenta cuando la mujer admite que está abriéndose a la posibilidad de amarlo. Fernanda promete a Nicolás que le va a devolver Cantarrana a los Guanipa siempre y cuando él se case con Florencia Guanipa esa misma...</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261219121527 +0100" stop="20261219130644 +0100">
+  <programme channel="wedotv-amor" start="20261219121527 +0100" stop="20261219130645 +0100">
     <title>S01 : E52 Te Tengo en Salsa - S01:E52 - Te Tengo en Salsa</title>
     <sub-title>Te Tengo en Salsa</sub-title>
     <desc>Adriana, en una habitación de huéspedes, es sorprendida por Cristian quien está dispuesto a poseerla.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261219130645 +0100" stop="20261219135826 +0100">
+  <programme channel="wedotv-amor" start="20261219130646 +0100" stop="20261219135827 +0100">
     <title>S01 : E53 Te Tengo en Salsa - S01:E53 - Te Tengo en Salsa</title>
     <sub-title>Te Tengo en Salsa</sub-title>
     <desc>Débil, César intenta continuar su huida, mientras le ruega a Dios que le dé fuerzas.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261219135827 +0100" stop="20261219145154 +0100">
-    <title>Abigail - S05:E022  - O Dilema de Abigail</title>
+  <programme channel="wedotv-amor" start="20261219135828 +0100" stop="20261219145155 +0100">
+    <title>Abigail - S05:E022 - Episode 22</title>
     <desc>Abigail acepta la propuesta de Álvaro y se casarán en su casa, pero mientras él va por el juez para casarlos, ella se entrega a las autoridades por el asesinato que cometió. María Begoña está llena de furia pues ve a Carlos Alfredo sufriendo por Abigail.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261219145155 +0100" stop="20261219154516 +0100">
-    <title>Abigail - S05:E023  - Episode 23</title>
+  <programme channel="wedotv-amor" start="20261219145156 +0100" stop="20261219154516 +0100">
+    <title>Abigail - S05:E023 - Episode 23</title>
     <desc>Carlota acepta una propuesta de María Begoña. Lucia le pide a Carlos Alfredo que apoye a Abigail. Mientras está encerrada en la cárcel, Carlos Alfredo va a ver a Abigail y le dice que está muy contento de que no se haya casado con Dos Santos.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261219154517 +0100" stop="20261219163756 +0100">
-    <title>S01 : E70 Corazón Traicionado - S01:E70- The Impactful Gift - Corazon Traicionado</title>
+  <programme channel="wedotv-amor" start="20261219154517 +0100" stop="20261219163757 +0100">
+    <title>S01 : E70 Corazón Traicionado - S01:E70 - Corazon Traicionado</title>
     <sub-title>Corazon Traicionado</sub-title>
     <desc>El impactante regalo para Gertrudis, procedente de la tienda de Pedro Lobo, llega en medio de la fiesta por su matrimonio – Gertrudis, enervada y ya sin poder controlarse más, cuestiona la presencia de Omar opacando su boda; cuando, sin sutileza alguna, Alberto le dice que se acaba de casar con el asesino de su padre.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261219163757 +0100" stop="20261219173037 +0100">
-    <title>S01 : E70 Corazón Traicionado - S01:E70- The Impactful Gift - Corazon Traicionado</title>
+  <programme channel="wedotv-amor" start="20261219163758 +0100" stop="20261219173037 +0100">
+    <title>S01 : E70 Corazón Traicionado - S01:E70 - Corazon Traicionado</title>
     <sub-title>Corazon Traicionado</sub-title>
     <desc>El impactante regalo para Gertrudis, procedente de la tienda de Pedro Lobo, llega en medio de la fiesta por su matrimonio – Gertrudis, enervada y ya sin poder controlarse más, cuestiona la presencia de Omar opacando su boda; cuando, sin sutileza alguna, Alberto le dice que se acaba de casar con el asesino de su padre.</desc>
   </programme>
@@ -44786,22 +44784,22 @@ seguidores...</desc>
     <sub-title>Piel Salvaje</sub-title>
     <desc>Una nerviosa reunión entre Ezequiel y la Madre Isabel intriga a Camila. Max apoya a Camila en su trabajo y le ofrece ayudar en la búsqueda de su madre.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261219182329 +0100" stop="20261219191649 +0100">
+  <programme channel="wedotv-amor" start="20261219182329 +0100" stop="20261219191650 +0100">
     <title>S01 : E04 Piel Salvaje - S01:E04 - Piel Salvaje</title>
     <sub-title>Piel Salvaje</sub-title>
     <desc>Camila quiere saber qué hace la Madre Isabel en casa de Elda y le dicen que es ayudar para el orfanato. Camila y Yeli están en la vereda donde la mamá de Camila la abandonó de 5 años asustada y llorosa.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261219191650 +0100" stop="20261219201022 +0100">
-    <title>S01 : E74 La Trepadora - S01:E074- Victoria's Revelation - La Trepadora</title>
+  <programme channel="wedotv-amor" start="20261219191651 +0100" stop="20261219201022 +0100">
+    <title>S01 : E74 La Trepadora - S01:E074 - La Trepadora</title>
     <sub-title>La Trepadora</sub-title>
     <desc>La sorpresa se apodera de Nicolás cuando Victoria, para demostrarle que ella es tan malvada como él cree y darle una razón para odiarla, admite haber matado a Leopoldo Alcoy.  Fernanda contrata a Grillo, un hombre que se va a encargar de secuestrar a Hilario para darle una buena paliza; Leopoldo sabe que tiene que darle explicaciones a su familia de los motivos que tuvo para desaparecer, pero primero quiere conversar a solas con Federico sobre lo ocurrido. Victoria le confía a Clementina que le dijo a Nicolás que fue ella quien mató a Leopoldo porque está convencida de que ni un milagro va a acabar con el odio entre ellos.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261219201023 +0100" stop="20261219210351 +0100">
-    <title>S01 : E75 La Trepadora - S01:E075- Heartbreak and Promises - La Trepadora</title>
+  <programme channel="wedotv-amor" start="20261219201023 +0100" stop="20261219210352 +0100">
+    <title>S01 : E75 La Trepadora - S01:E075 - La Trepadora</title>
     <sub-title>La Trepadora</sub-title>
     <desc>Nicolás se siente avergonzado cuando Victoria le enumera todas las veces que ha creído en él a pesar de todo; sin embargo, ésta vez, ella no está dispuesta a perdonarle tanta injusticia. Yosmir se niega a terminar su relación con Eugenia por complacer a Yajaira. Florencia se impresiona cuando Nicolás, aparte de revelarle que Leopoldo sigue con vida y fue Federico quien le disparó, termina su relación con ella. La ilusión de Hansen de poder lograr que Adelaida corresponda a su amor aumenta cuando la mujer admite que está abriéndose a la posibilidad de amarlo. Fernanda promete a Nicolás que le va a devolver Cantarrana a los Guanipa siempre y cuando él se case con Florencia Guanipa esa misma...</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261219210352 +0100" stop="20261219215510 +0100">
+  <programme channel="wedotv-amor" start="20261219210353 +0100" stop="20261219215510 +0100">
     <title>S01 : E52 Te Tengo en Salsa - S01:E52 - Te Tengo en Salsa</title>
     <sub-title>Te Tengo en Salsa</sub-title>
     <desc>Adriana, en una habitación de huéspedes, es sorprendida por Cristian quien está dispuesto a poseerla.</desc>
@@ -44812,11 +44810,11 @@ seguidores...</desc>
     <desc>Débil, César intenta continuar su huida, mientras le ruega a Dios que le dé fuerzas.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261219224653 +0100" stop="20261219234020 +0100">
-    <title>Abigail - S05:E022  - Cinta dalam Krisis</title>
+    <title>Abigail - S05:E022 - Episode 22</title>
     <desc>Abigail acepta la propuesta de Álvaro y se casarán en su casa, pero mientras él va por el juez para casarlos, ella se entrega a las autoridades por el asesinato que cometió. María Begoña está llena de furia pues ve a Carlos Alfredo sufriendo por Abigail.</desc>
   </programme>
-  <programme channel="wedotv-amor" start="20261219234021 +0100" stop="20261220003341 +0100">
-    <title>Abigail - S05:E023  - Episode 23</title>
+  <programme channel="wedotv-amor" start="20261219234021 +0100" stop="20261220003342 +0100">
+    <title>Abigail - S05:E023 - Episode 23</title>
     <desc>Carlota acepta una propuesta de María Begoña. Lucia le pide a Carlos Alfredo que apoye a Abigail. Mientras está encerrada en la cárcel, Carlos Alfredo va a ver a Abigail y le dice que está muy contento de que no se haya casado con Dos Santos.</desc>
   </programme>
   <programme channel="rookie-blue-spa" start="20261215233958 +0100" stop="20261216002838 +0100">
