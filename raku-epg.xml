@@ -1268,395 +1268,7 @@
     <title>Tête à tête</title>
     <desc>An interview with a personality from the world of economics, politics, culture or diplomacy.</desc>
   </programme>
-  <programme channel="france-24-en" start="20261220010001 +0100" stop="20261220011500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220011501 +0100" stop="20261220012100 +0100">
-    <title>The Observers</title>
-    <desc>Photos, videos and personal accounts from our Observers, checked by France 24 journalists</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220012101 +0100" stop="20261220013000 +0100">
-    <title>Focus</title>
-    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220013001 +0100" stop="20261220014500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220014501 +0100" stop="20261220020000 +0100">
-    <title>Arts24</title>
-    <desc>Daily international culture news from the world's art, food and fashion capital, Paris.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220020001 +0100" stop="20261220021000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220021001 +0100" stop="20261220023000 +0100">
-    <title>Paris des Arts</title>
-    <desc>See Paris through the eyes of an artist for a cultural insight into their favourite haunts</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220023001 +0100" stop="20261220024500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220024501 +0100" stop="20261220030000 +0100">
-    <title>Across Africa</title>
-    <desc>A week of political and social events across the African continent: exclusive reports, features and analysis.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220030001 +0100" stop="20261220031500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220031501 +0100" stop="20261220033000 +0100">
-    <title>People And Profit</title>
-    <desc>Going beyond the corporate jargon to break down major business stories to see how they affect our lives</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220033001 +0100" stop="20261220034500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220034501 +0100" stop="20261220040000 +0100">
-    <title>The 51 Percent</title>
-    <desc>A programme about the women reshaping our world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220040001 +0100" stop="20261220041500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220041501 +0100" stop="20261220043000 +0100">
-    <title>Reporters</title>
-    <desc>International in-depth reports from the France 24 teams and senior reporters around the world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220043001 +0100" stop="20261220044500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220044501 +0100" stop="20261220050000 +0100">
-    <title>A Week in France</title>
-    <desc>Politics, economy, society - all the essential news from France, as seen by the France 24 teams</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220050001 +0100" stop="20261220051500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220051501 +0100" stop="20261220053000 +0100">
-    <title>Access Asia</title>
-    <desc>A week of political and social events across the Asian continent: exclusive reports, features and analysis.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220053001 +0100" stop="20261220054500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220054501 +0100" stop="20261220060000 +0100">
-    <title>Arts24</title>
-    <desc>Daily international culture news from the world's art, food and fashion capital, Paris.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220060001 +0100" stop="20261220061400 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220061401 +0100" stop="20261220062100 +0100">
-    <title>Sports</title>
-    <desc>A summary of world sports news of the day, both on and off the pitch.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220062101 +0100" stop="20261220063000 +0100">
-    <title>The Observers</title>
-    <desc>Photos, videos and personal accounts from our Observers, checked by France 24 journalists</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220063001 +0100" stop="20261220064600 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220064601 +0100" stop="20261220065100 +0100">
-    <title>French Connections</title>
-    <desc>A quirky, insider's guide to understanding France and the French, from the sublime to the ridiculous.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220065101 +0100" stop="20261220070000 +0100">
-    <title>Fashion</title>
-    <desc>All the best of Parisian catwalks and behind the scenes at the big names in Haute Couture.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220070001 +0100" stop="20261220072000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220072001 +0100" stop="20261220073000 +0100">
-    <title>Sports</title>
-    <desc>A summary of world sports news of the day, both on and off the pitch.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220073001 +0100" stop="20261220080000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220080001 +0100" stop="20261220083000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220083001 +0100" stop="20261220090000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220090001 +0100" stop="20261220091500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220091501 +0100" stop="20261220093000 +0100">
-    <title>Guest of the day</title>
-    <desc>France 24 and guest explore and analyse a key topic of the day</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220093001 +0100" stop="20261220100000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220100001 +0100" stop="20261220101500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220101501 +0100" stop="20261220102100 +0100">
-    <title>Entre Nous</title>
-    <desc>From social norms, to what is making headlines in France, join us for an in-depth look at society.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220102101 +0100" stop="20261220103000 +0100">
-    <title>Focus</title>
-    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220103001 +0100" stop="20261220104500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220104501 +0100" stop="20261220110000 +0100">
-    <title>Reporters</title>
-    <desc>International in-depth reports from the France 24 teams and senior reporters around the world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220110001 +0100" stop="20261220111600 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220111601 +0100" stop="20261220113000 +0100">
-    <title>Talking Europe</title>
-    <desc>Politicians, activists and researchers debate the issues facing the EU and an interview a special guest</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220113001 +0100" stop="20261220114500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220114501 +0100" stop="20261220120000 +0100">
-    <title>Talking Europe</title>
-    <desc>Politicians, activists and researchers debate the issues facing the EU and an interview a special guest</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220120001 +0100" stop="20261220121500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220121501 +0100" stop="20261220123000 +0100">
-    <title>Arts24</title>
-    <desc>Daily international culture news from the world's art, food and fashion capital, Paris.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220123001 +0100" stop="20261220124500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220124501 +0100" stop="20261220125100 +0100">
-    <title>Focus</title>
-    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220125101 +0100" stop="20261220130000 +0100">
-    <title>Sports</title>
-    <desc>A summary of world sports news of the day, both on and off the pitch.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220130001 +0100" stop="20261220131500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220131501 +0100" stop="20261220133000 +0100">
-    <title>Guest of the day</title>
-    <desc>France 24 and guest explore and analyse a key topic of the day</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220133001 +0100" stop="20261220134500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220134501 +0100" stop="20261220140000 +0100">
-    <title>People And Profit</title>
-    <desc>Going beyond the corporate jargon to break down major business stories to see how they affect our lives</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220140001 +0100" stop="20261220141200 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220141201 +0100" stop="20261220143000 +0100">
-    <title>Paris des Arts</title>
-    <desc>See Paris through the eyes of an artist for a cultural insight into their favourite haunts</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220143001 +0100" stop="20261220144500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220144501 +0100" stop="20261220150000 +0100">
-    <title>Tête à tête</title>
-    <desc>An interview with a personality from the world of economics, politics, culture or diplomacy.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220150001 +0100" stop="20261220151000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220151001 +0100" stop="20261220151700 +0100">
-    <title>Tech 24</title>
-    <desc>As the digital age charges on, technology is changing your life. Find out how with Tech24.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220151701 +0100" stop="20261220153000 +0100">
-    <title>Across Africa</title>
-    <desc>A week of political and social events across the African continent: exclusive reports, features and analysis.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220153001 +0100" stop="20261220154000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220154001 +0100" stop="20261220155300 +0100">
-    <title>Reporters</title>
-    <desc>International in-depth reports from the France 24 teams and senior reporters around the world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220155301 +0100" stop="20261220160000 +0100">
-    <title>Focus</title>
-    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220160001 +0100" stop="20261220161500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220161501 +0100" stop="20261220162100 +0100">
-    <title>The Observers</title>
-    <desc>Photos, videos and personal accounts from our Observers, checked by France 24 journalists</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220162101 +0100" stop="20261220163000 +0100">
-    <title>Focus</title>
-    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220163001 +0100" stop="20261220164500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220164501 +0100" stop="20261220170000 +0100">
-    <title>Arts24</title>
-    <desc>Daily international culture news from the world's art, food and fashion capital, Paris.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220170001 +0100" stop="20261220171500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220171501 +0100" stop="20261220173000 +0100">
-    <title>Talking Europe</title>
-    <desc>Politicians, activists and researchers debate the issues facing the EU and an interview a special guest</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220173001 +0100" stop="20261220174500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220174501 +0100" stop="20261220180000 +0100">
-    <title>Talking Europe</title>
-    <desc>Politicians, activists and researchers debate the issues facing the EU and an interview a special guest</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220180001 +0100" stop="20261220181500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220181501 +0100" stop="20261220183000 +0100">
-    <title>Spotlight</title>
-    <desc>Guests from around the globe go beyond the headlines on the stories that matter.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220183001 +0100" stop="20261220184500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220184501 +0100" stop="20261220190000 +0100">
-    <title>Global Grid</title>
-    <desc>France 24's International Affairs Editors come on set to give you their take on world events</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220190001 +0100" stop="20261220191500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220191501 +0100" stop="20261220193000 +0100">
-    <title>Tête à tête</title>
-    <desc>An interview with a personality from the world of economics, politics, culture or diplomacy.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220193001 +0100" stop="20261220194500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220194501 +0100" stop="20261220200000 +0100">
-    <title>People And Profit</title>
-    <desc>Going beyond the corporate jargon to break down major business stories to see how they affect our lives</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220200001 +0100" stop="20261220201600 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220201601 +0100" stop="20261220203000 +0100">
-    <title>The 51 Percent</title>
-    <desc>A programme about the women reshaping our world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220203001 +0100" stop="20261220204600 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220204601 +0100" stop="20261220210000 +0100">
-    <title>Access Asia</title>
-    <desc>A week of political and social events across the Asian continent: exclusive reports, features and analysis.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220210001 +0100" stop="20261220211500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220211501 +0100" stop="20261220212100 +0100">
-    <title>Global Grid</title>
-    <desc>France 24's International Affairs Editors come on set to give you their take on world events</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220212101 +0100" stop="20261220213000 +0100">
-    <title>Sports Sunday</title>
-    <desc>A summary of world sports news of the day, both on and off the pitch.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220213001 +0100" stop="20261220214500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220214501 +0100" stop="20261220220000 +0100">
-    <title>The Reporter's Week</title>
-    <desc>From the 4 corners of the world, the week's news as seen by France 24 reporters</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220220001 +0100" stop="20261220221000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220221001 +0100" stop="20261220223000 +0100">
-    <title>Revisited</title>
-    <desc>France 24 returns to places which featured in the news to see how local people are rebuilding their lives.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220223001 +0100" stop="20261220224500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220224501 +0100" stop="20261220230000 +0100">
-    <title>A Week in France</title>
-    <desc>Politics, economy, society - all the essential news from France, as seen by the France 24 teams</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220230001 +0100" stop="20261220231600 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220231601 +0100" stop="20261220233000 +0100">
-    <title>Sports Sunday</title>
-    <desc>A summary of world sports news of the day, both on and off the pitch.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220233001 +0100" stop="20261220234600 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261220234601 +0100" stop="20261221000000 +0100">
-    <title>Arts24</title>
-    <desc>Daily international culture news from the world's art, food and fashion capital, Paris.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20261221000001 +0100" stop="20261221002100 +0100">
+  <programme channel="france-24-en" start="20261220010001 +0100" stop="20261221002100 +0100">
     <title>News</title>
     <desc>An international news bulletin, presented live from the newsroom.</desc>
   </programme>
@@ -1918,7 +1530,7 @@
   </programme>
   <programme channel="france-24-en" start="20261221162201 +0100" stop="20261221164000 +0100">
     <title>Made in France24</title>
-    <desc>Info not available</desc>
+    <desc>International news coverage, 24 hours a day, 7 days a week. Through news bulletins, live reports, debates, interviews and special features, France 24 English provides continuous coverage and in-depth analysis of the most important stories and events from around the world.</desc>
   </programme>
   <programme channel="france-24-en" start="20261221164001 +0100" stop="20261221191200 +0100">
     <title>Revisited</title>
@@ -15000,12 +14612,12 @@
     <sub-title>El Conquistador del Pacífico</sub-title>
     <desc>El equipo azul queda extinguido y david seco tiene que abandonar la capitania : envia a leti san y gorka al equipo rojo y a luisito y andoni al verde.</desc>
   </programme>
-  <programme channel="el-conquistador" start="20261220140729 +0100" stop="20261220171510 +0100">
+  <programme channel="el-conquistador" start="20261220140729 +0100" stop="20261220171509 +0100">
     <title>S20 : E05 El Conquistador del Fin del Mundo - El Conquistador del Fin del Mundo</title>
     <sub-title>El Conquistador del Fin del Mundo</sub-title>
     <desc>La tensión aumenta en los campamentos antes del juego de inmunidad: "La Gran Trepada". Los equipos deben nadar hasta una isla, inflar embarcaciones y navegar hasta un puente para trepar y alcanzar la cima de un montículo.</desc>
   </programme>
-  <programme channel="el-conquistador" start="20261220171511 +0100" stop="20261220194440 +0100">
+  <programme channel="el-conquistador" start="20261220171510 +0100" stop="20261220194440 +0100">
     <title>S20 : E06 El Conquistador del Fin del Mundo - El Conquistador del Fin del Mundo</title>
     <sub-title>El Conquistador del Fin del Mundo</sub-title>
     <desc>En los campamentos se vive tensión antes del nuevo reto anunciado por correo: el juego de inmunidad "El Tumbapalos".</desc>
@@ -37400,51 +37012,7 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <title>Angola</title>
     <desc>Surfer João Kopke explores Angola's peaks and coasts, chasing waves and timeless tribes.</desc>
   </programme>
-  <programme channel="fuel-tv-new" start="20261218015001 +0100" stop="20261218020000 +0100">
-    <title>The Passenger 2</title>
-    <desc>Miguel Blanco rides global big waves, then returns to Portugal in The Passenger 2-surf as art, nature first.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261218020001 +0100" stop="20261218034500 +0100">
-    <title>Save the Waves Film Festival</title>
-    <desc>Discover global surf stories and communities fighting to protect waves and coastlines.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261218034501 +0100" stop="20261218040000 +0100">
-    <title>Homegrown - Alaskan Ski Area</title>
-    <desc>Sophia Rouches and Delilah Cupp explore the  untracked powder of Eaglecrest in the Pacific Northwest.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261218040001 +0100" stop="20261218043000 +0100">
-    <title>Standard Girls</title>
-    <desc>Meet a new female cast of riders: Raewyn Reid, Erin Comstock, Leanne Pelosi, Hana Beaman and Kimmy Fasano.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261218043001 +0100" stop="20261218050000 +0100">
-    <title>Helgason Brothers</title>
-    <desc>Eiki and Halldor's hometown getting the full insight of how it started out riding the streets.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261218050001 +0100" stop="20261218053000 +0100">
-    <title>Ladies Night</title>
-    <desc>Danny, Dingo and crew search for Costa Rica's most dangerous animals: sharks, crocodiles, and the local girls.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261218053001 +0100" stop="20261218060000 +0100">
-    <title>Episode 3</title>
-    <desc>The snow enthusiast's dream is to find locations blessed by the Snow Gods, such as Madarao and Myoko.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261218060001 +0100" stop="20261218063000 +0100">
-    <title>Nate Adams</title>
-    <desc>Gold medalist Nate Adams shreds the Quarry, Crusty Tour, and more.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261218063001 +0100" stop="20261218070000 +0100">
-    <title>Brian Deegan</title>
-    <desc>Brian Deegan throws it down for all to see. And a road trip to Oklahoma with Bryan Dowdy.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261218070001 +0100" stop="20261218073000 +0100">
-    <title>The Bro Show</title>
-    <desc>James and crew begin testing of the motorcycle to prepare for the next Outdoor Race.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261218073001 +0100" stop="20261218080000 +0100">
-    <title>The Entrepreneurs</title>
-    <desc>Just days away from James Stewart's return to the Outdoor races and the Stewart family has not slowed down.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261218080001 +0100" stop="20261218090000 +0100">
+  <programme channel="fuel-tv-new" start="20261218015001 +0100" stop="20261218090000 +0100">
     <title>Mind the Video Man</title>
     <desc>Freestyle snowboarders push creative limits in Think Thank's film.</desc>
   </programme>
@@ -44226,7 +43794,7 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <desc>Barnaby y Scott siguen un rastro de muertos involucrados en el coleccionismo de orqudeas nicas.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261217233033 +0100" stop="20261218002052 +0100">
-    <title>Abigail - S05:E017  - Cheito: O Acusado</title>
+    <title>Abigail - S05:E017  - شيتو: المتهم</title>
     <desc>La prensa señala a Cheito como el asesino. María Begoña está feliz con la declaración que hace en el juzgado Carlos Alfredo. Los compañeros de la escuela de Cheito lo molestan porque aparece en las noticias del periódico.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261218002053 +0100" stop="20261218011332 +0100">
@@ -44240,7 +43808,7 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <desc>El impactante regalo para Gertrudis, procedente de la tienda de Pedro Lobo, llega en medio de la fiesta por su matrimonio – Gertrudis, enervada y ya sin poder controlarse más, cuestiona la presencia de Omar opacando su boda; cuando, sin sutileza alguna, Alberto le dice que se acaba de casar con el asesino de su padre.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261218020613 +0100" stop="20261218025915 +0100">
-    <title>S01 : E01 Piel Salvaje - S01:E01 - Piel Salvaje</title>
+    <title>S01 : E01 Pele Salvagem - S01:E01 - Piel Salvaje</title>
     <sub-title>Piel Salvaje</sub-title>
     <desc>Camila vende galletas en la peluquería, la dueña la descubre y se los bota al basurero. Comienza su contacto con Max que la defiende pero ella lo agrede y es detenida.</desc>
   </programme>
@@ -44305,11 +43873,11 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <desc>Salvatore busca una botella de vino cuando de pronto recibe la llamada del hombre misterioso, acusándolo de seguir siendo el mismo padre castrador.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261218135829 +0100" stop="20261218144848 +0100">
-    <title>Abigail - S05:E017  - شيتو: المتهم</title>
+    <title>Abigail - S05:E017  - Episode 17</title>
     <desc>La prensa señala a Cheito como el asesino. María Begoña está feliz con la declaración que hace en el juzgado Carlos Alfredo. Los compañeros de la escuela de Cheito lo molestan porque aparece en las noticias del periódico.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261218144849 +0100" stop="20261218154011 +0100">
-    <title>Abigail - S05:E018  - Episode 18</title>
+    <title>Abigail - S05:E018  - Amaran marah Mariana</title>
     <desc>Mariana furiosa advierte a Rosalba que la perderá si continúa con su egoísmo. Abigail conmovida mira su casa para retener los recuerdos antes de ir a prisión. Álvaro reclama a Carlos Alfredo el hecho de haber declarado en contra de Abigail.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261218154012 +0100" stop="20261218163251 +0100">
@@ -44353,11 +43921,11 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <desc>Salvatore busca una botella de vino cuando de pronto recibe la llamada del hombre misterioso, acusándolo de seguir siendo el mismo padre castrador.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261218224150 +0100" stop="20261218233208 +0100">
-    <title>Abigail - S05:E017  - شيتو: المتهم</title>
+    <title>Abigail - S05:E017  - Cheito: O Acusado</title>
     <desc>La prensa señala a Cheito como el asesino. María Begoña está feliz con la declaración que hace en el juzgado Carlos Alfredo. Los compañeros de la escuela de Cheito lo molestan porque aparece en las noticias del periódico.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261218233209 +0100" stop="20261219002332 +0100">
-    <title>Abigail - S05:E018  - تحذير ماريا الغاضب</title>
+    <title>Abigail - S05:E018  - Amaran marah Mariana</title>
     <desc>Mariana furiosa advierte a Rosalba que la perderá si continúa con su egoísmo. Abigail conmovida mira su casa para retener los recuerdos antes de ir a prisión. Álvaro reclama a Carlos Alfredo el hecho de haber declarado en contra de Abigail.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261219002333 +0100" stop="20261219011612 +0100">
@@ -44436,7 +44004,7 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <desc>Débil, César intenta continuar su huida, mientras le ruega a Dios que le dé fuerzas.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261219135827 +0100" stop="20261219145154 +0100">
-    <title>Abigail - S05:E022  - Episode 22</title>
+    <title>Abigail - S05:E022  - Cinta dalam Krisis</title>
     <desc>Abigail acepta la propuesta de Álvaro y se casarán en su casa, pero mientras él va por el juez para casarlos, ella se entrega a las autoridades por el asesinato que cometió. María Begoña está llena de furia pues ve a Carlos Alfredo sufriendo por Abigail.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261219145155 +0100" stop="20261219154516 +0100">
@@ -44484,7 +44052,7 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <desc>Débil, César intenta continuar su huida, mientras le ruega a Dios que le dé fuerzas.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261219224653 +0100" stop="20261219234020 +0100">
-    <title>Abigail - S05:E022  - Cinta dalam Krisis</title>
+    <title>Abigail - S05:E022  - Episode 22</title>
     <desc>Abigail acepta la propuesta de Álvaro y se casarán en su casa, pero mientras él va por el juez para casarlos, ella se entrega a las autoridades por el asesinato que cometió. María Begoña está llena de furia pues ve a Carlos Alfredo sufriendo por Abigail.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261219234021 +0100" stop="20261220003341 +0100">
@@ -44554,7 +44122,7 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
   <programme channel="wedotv-amor" start="20261220112224 +0100" stop="20261220121352 +0100">
     <title>S01 : E76 La Trepadora - S01:E076 - Episodio 76 - La Trepadora</title>
     <sub-title>La Trepadora</sub-title>
-    <desc>Nicolás tidak percaya bahwa Fernanda memintanya untuk menikahi Florencia sebagai balasan untuk mengembalikan Cantarrana kepada keluarga Guanipa; wanita itu menyarankan agar ia memanfaatkan kesempatan itu, karena jika tidak, ia akan kehilangan Victoria dan kesempatan terakhir untuk mengembalikan kebahagiaan. Hilario menunjukkan kepada Florencia betapa buruknya keadaan dia karena merasa tidak tahu cara mencintai siapa pun; di sisi lain, dia hancur karena telah berpisah dengan Nicolás; untuk pertama kalinya, Guanipa mengakui tidak mampu menawarkan apa pun kepada gadis muda itu. Felipe mempercayakan kepada Nicolás bahwa keinginannya untuk membantu Antonieta keluar dari depresinya justru...</desc>
+    <desc>Nicolás finds it incredible that Fernanda is asking him to marry Florencia in exchange for returning Cantarrana to the Guanipas; the lady suggests him to take advantage of the opportunity because, if he doesn't, he will be left without Victoria and without the last chance to return her happiness. Hilario shows Florencia how bad he is because he feels he does not know how to love anyone; she, for her part, is devastated for having broken up with Nicolás; for the first time Guanipa admits he is not able to offer anything to the young woman. Felipe confides to Nicolás that wanting to help Antonieta out of her depression has only made things worse because she is getting her hopes up; Del...</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261220121353 +0100" stop="20261220130534 +0100">
     <title>S01 : E53 Te Tengo en Salsa - S01:E53 - Te Tengo en Salsa</title>
@@ -44615,7 +44183,7 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <desc>Intentando zafarse de la locura de “César” Adriana le pide al joven que se marche pero el hombre le exige que le diga cuándo regresará a su lado.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261220224212 +0100" stop="20261220233533 +0100">
-    <title>Abigail - S05:E023  - Proposal Carlota</title>
+    <title>Abigail - S05:E023  - Episode 23</title>
     <desc>Carlota acepta una propuesta de María Begoña. Lucia le pide a Carlos Alfredo que apoye a Abigail. Mientras está encerrada en la cárcel, Carlos Alfredo va a ver a Abigail y le dice que está muy contento de que no se haya casado con Dos Santos.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261220233534 +0100" stop="20261221002522 +0100">
@@ -44698,7 +44266,7 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <desc>Después de conversar con Carlos Raúl, Adriana llega deshecha a su casa cuando es sorprendida por Cristian, quien saca un revólver y la amenaza para que se vaya con él.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261221135814 +0100" stop="20261221144803 +0100">
-    <title>Abigail - S05:E024  - Episode 24</title>
+    <title>Abigail - S05:E024  - الحلقة 24</title>
     <desc>Silvia besa apasionada a Cheito. Álvaro le lleva un poco de esperanza a Abigail. Cheito está confundido y su padre le pide que acepte a María Begoña y que perdone a su madre. Quica intenta convencer a Leandra para que declare contra María Begoña.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261221144804 +0100" stop="20261221153906 +0100">
@@ -44763,32 +44331,32 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>Un vidente, o un estafador, entra en la 15 para ayudar a encontrar al testigo de un caso de crimen organizado, y los agentes se enfrentan a verdades sobre sí mismos y sobre sus compañeros.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261218010323 +0100" stop="20261218015210 +0100">
+  <programme channel="rookie-blue-spa" start="20261218010323 +0100" stop="20261218015211 +0100">
     <title>S03 : E08 El papel de la novia - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Investigan la desaparición de estudiantes convertidas en acompañantes. Gail encaja con la descripción y la envían de incógnito. Pero Dov y Chris descubren el cadáver de una desaparecida.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261218015211 +0100" stop="20261218024109 +0100">
+  <programme channel="rookie-blue-spa" start="20261218015212 +0100" stop="20261218024109 +0100">
     <title>S03 : E09 Fuera de plazo - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Una pista prometedora lleva a la 15 hasta el cuerpo de la mujer desaparecida y el caso da un giro peligroso: parece obra de un asesino en libertad y que podría tener a Gail en el punto de mira.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261218024110 +0100" stop="20261218033011 +0100">
+  <programme channel="rookie-blue-spa" start="20261218024110 +0100" stop="20261218033012 +0100">
     <title>S03 : E10 Triste consuelo - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La 15 sigue conmocionada por la muerte de uno de los suyos. Tras robarles información confidencial, intentan resolver varios casos y buscar a un informante posiblemente descubierto.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261218033012 +0100" stop="20261218041809 +0100">
+  <programme channel="rookie-blue-spa" start="20261218033013 +0100" stop="20261218041810 +0100">
     <title>S03 : E11 Las reglas - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La 15 vuelve a sus orígenes. Una amenaza de muerte a un sacerdote lleva a Andy y Nick a un capo de la droga, y se dan cuenta de que están en una zona de guerra con una relación sorprendente.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261218041810 +0100" stop="20261218050711 +0100">
+  <programme channel="rookie-blue-spa" start="20261218041811 +0100" stop="20261218050712 +0100">
     <title>S03 : E12 Cada uno de nosotros - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La 15 vuelve a sus orígenes. Una amenaza de muerte a un sacerdote lleva a Andy y Nick a un capo de la droga, y se dan cuenta de que están en una zona de guerra con una relación sorprendente.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261218050712 +0100" stop="20261218055614 +0100">
+  <programme channel="rookie-blue-spa" start="20261218050713 +0100" stop="20261218055614 +0100">
     <title>S03 : E13 Yo, nunca - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La 15 busca a un secuestrador de niños, pero descubren que se ha llevado a otra víctima. El instinto de Andy se confirma al localizarlos y descubre a Sam Swarek en un mortal enfrentamiento.</desc>
@@ -44808,37 +44376,37 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>Andy se asocia con la nueva novia de Swarek. Se encuentran con una PEP (Persona Emocionalmente Perturbada) y sus diferencias son puestas a prueba y uno de ellos debe apretar el gatillo.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261218082201 +0100" stop="20261218091055 +0100">
+  <programme channel="rookie-blue-spa" start="20261218082201 +0100" stop="20261218091056 +0100">
     <title>S04 : E04 Los chicos no están bien - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Andy ansía descansar. Pero una comprobación conduce al descubrimiento de un adolescente en un maletero y deben convencerlo de que ningún dolor es eterno para evitar que cometa un error.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261218091056 +0100" stop="20261218095955 +0100">
+  <programme channel="rookie-blue-spa" start="20261218091057 +0100" stop="20261218095956 +0100">
     <title>S04 : E05 Píldora de veneno - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Tras un arresto por drogas, Andy y Marlo están en cuarentena. Mientras, la 15 División entra en emergencia para sacar las drogas contaminadas antes de que un brote mortal se extienda.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261218095956 +0100" stop="20261218104817 +0100">
+  <programme channel="rookie-blue-spa" start="20261218095957 +0100" stop="20261218104818 +0100">
     <title>S04 : E06 Esqueletos - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Al denunciarse la desaparición de una joven, pronto descubren una posible conexión con uno de los casos más angustiosos. Contrarreloj, Gail debe afrontar sus temores para encontrarla.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261218104818 +0100" stop="20261218113718 +0100">
+  <programme channel="rookie-blue-spa" start="20261218104819 +0100" stop="20261218113718 +0100">
     <title>S04 : E07 Martes 13 - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Cuando unos huesos encontrados abren un caso de personas desaparecidas, Swarek se reúne con su antiguo mentor para resolver el caso. Swarek se fija en él y debe decidir si seguir sus pasos.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261218113719 +0100" stop="20261218122558 +0100">
+  <programme channel="rookie-blue-spa" start="20261218113719 +0100" stop="20261218122559 +0100">
     <title>S04 : E08 Para bien, para mal - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Todos, especialmente Andy, quieren un turno fácil para ir a la boda de Frank y Noelle. Pero las cosas se complican cuando secuestran un autobús con personas mayores y la novia desaparece.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261218122559 +0100" stop="20261218131454 +0100">
+  <programme channel="rookie-blue-spa" start="20261218122600 +0100" stop="20261218131455 +0100">
     <title>S04 : E09 Lo que perdí - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La visita de Chris cambia cuando secuestran a su hijo al cuidado de Andy y Nick. Todos se unen para encontrarlo. Pero su vuelta no libra a Chris de una revelación impactante.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261218131455 +0100" stop="20261218140355 +0100">
+  <programme channel="rookie-blue-spa" start="20261218131456 +0100" stop="20261218140355 +0100">
     <title>S04 : E10 Estás aquí - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Una redada es el primer caso de homicidio de Traci y les obliga a trabajar horas extras. Swarek, Oliver, Chris y Dov van a la cabaña de Oliver para confesarse, reparar generadores y unirse.</desc>
@@ -44863,32 +44431,32 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>Tras los sucesos traumáticos de la noche (Ep. 413), Andy y Dov intentan tranquilizarse en un restaurante abierto las 24 horas, pero un asalto imprevisto los pilla por sorpresa y fuera de servicio. Mientras, los cansados agentes de la División 15 intentan contener los daños colaterales bajo la vigilancia de un nuevo y duro inspector.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261218171941 +0100" stop="20261218180843 +0100">
+  <programme channel="rookie-blue-spa" start="20261218171941 +0100" stop="20261218180844 +0100">
     <title>S05 : E02 Por su cuenta - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Es un día de sorpresas: Oliver es ascendido a sargento en funciones y Andy debe entrenar a Duncan Moore, el nuevo recluta de la División 15. Pero cuando Andy y Duncan responden a un homicidio en una tienda de empeños, queda claro que el novato va a ser todo un desafío para Andy.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261218180844 +0100" stop="20261218185650 +0100">
+  <programme channel="rookie-blue-spa" start="20261218180845 +0100" stop="20261218185651 +0100">
     <title>S05 : E03 Los rompecorazones ganan dinero - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Se acerca la noche benéfica y el inspector Jarvis envía a los agentes de la División 15 a incautar cualquier cosa obtenida con dinero ilegal. Pero cuando Andy y Nick van a una casa de apuestas ilegal y consiguen una confesión un tanto turbia, Andy pide ayuda a Sam para descubrir quién miente, por qué miente, y dónde está escondido el dinero antes de que nadie salga herido.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261218185651 +0100" stop="20261218194533 +0100">
+  <programme channel="rookie-blue-spa" start="20261218185652 +0100" stop="20261218194534 +0100">
     <title>S05 : E04 Buscado - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Descubren a un jefe mafioso ejecutado tras un tiroteo en un edificio de apartamentos y la División 15 tiene que encontrar al asesino antes de que estalle una guerra de bandas. Mientras el asesino intenta encontrar al único testigo que puede relacionarlo con el crimen, Andy y su novato, Duncan, se enfrentan a una heroica prueba a vida o muerte.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261218194534 +0100" stop="20261218203413 +0100">
+  <programme channel="rookie-blue-spa" start="20261218194535 +0100" stop="20261218203414 +0100">
     <title>S05 : E05 De encubierto - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La División 15 se infiltra en un club que podría ser la tapadera de una tienda de armas, pero el comportamiento errático de Chris y su preocupación por un traficante en concreto provocan las sospechas de Dov. Andy descubre que Duncan ha presentado acusaciones graves contra ella, pero decide ayudar a Sam en un caso de personas desaparecidas con un giro un tanto tenebroso.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261218203414 +0100" stop="20261218212316 +0100">
+  <programme channel="rookie-blue-spa" start="20261218203415 +0100" stop="20261218212317 +0100">
     <title>S05 : E06 Dos verdades y una mentira - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Los agentes de la División 15 intentan encontrar al asesino de Brian Gowdy y Andy Sam viajan hasta la penitenciaria de Millburn para entrevistar a varios reclusos. Todos tienen relación con el sospechoso principal, pero uno resulta ser Jay Swarek, el escurridizo padre de Sam.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261218212317 +0100" stop="20261218221221 +0100">
+  <programme channel="rookie-blue-spa" start="20261218212318 +0100" stop="20261218221221 +0100">
     <title>S05 : E07 Trato con el diablo - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Es un día caótico en comisaría y Oliver tiene que preparar a Andy para defenderse en la vista de la expulsión de Duncan, que es en dos horas. Pero cuando Duncan presenta unas pruebas que culpan directamente a Andy, Oliver deberá decidir si está dispuesto a comprometer su integridad profesional, y su amistad con Andy, para salvarla.</desc>
@@ -44923,27 +44491,27 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>Andy se plantea su futuro con Sam tras la sorprendente noticia de que Marlo está embarazada con su bebé (Ep. 512). Pero la idea de una familia perfecta de Andy cambia radicalmente cuando conoce a un descontrolado adolescente que necesita ser protegido de su conservadora familia.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261219030530 +0100" stop="20261219035416 +0100">
+  <programme channel="rookie-blue-spa" start="20261219030530 +0100" stop="20261219035417 +0100">
     <title>S05 : E14 Levantamiento - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Hay un motín en un centro penitenciario para mujeres mientras Andy, Juliet, Nick y Gail están allí para trasladar a varias prisioneras. Los cuatro acaban separados en una cárcel confinada, y Andy y Juliet quedan atrapadas con una mujer desesperada por demostrar su inocencia.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261219035417 +0100" stop="20261219044319 +0100">
+  <programme channel="rookie-blue-spa" start="20261219035418 +0100" stop="20261219044320 +0100">
     <title>S05 : E15 Soltar - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>El hermano desaparecido de Nick llega con nueva información sobre alguien de su trágico pasado y Nick intenta encontrarlo por su cuenta. Pero Juliet no lo pierde de vista y Nick se ve obligado a contarle los secretos de su pasado.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261219044320 +0100" stop="20261219053208 +0100">
+  <programme channel="rookie-blue-spa" start="20261219044321 +0100" stop="20261219053209 +0100">
     <title>S05 : E16 Un verdadero caballero - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Traci no aparece para su primera redada y la División 15 teme que un infame traficante de armas la haya secuestrado. Pero cuando Andy descubre que el violador en serie que no atraparon (Ep. 512) ha vuelto, todos deberán colaborar para encontrar a Traci. Mientras, Traci se enfrenta a su captor e intenta escapar antes de que sea tarde.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261219053209 +0100" stop="20261219062029 +0100">
+  <programme channel="rookie-blue-spa" start="20261219053210 +0100" stop="20261219062030 +0100">
     <title>S05 : E17 Cuadrangular - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La relación de Gail con su hermano Steve Peck es puesta prueba mientras buscan al pistolero que ha disparado desde un coche en un partido de béisbol comunitario. Mientras, Swarek planea una escapada con Andy a la cabaña de Gavin, pero la cosa acaba fatal de todas las maneras posibles menos una.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261219062030 +0100" stop="20261219070932 +0100">
+  <programme channel="rookie-blue-spa" start="20261219062031 +0100" stop="20261219070932 +0100">
     <title>S05 : E18 El mejor - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Andy y Sam se sorprenden al descubrir que Oliver es el principal sospechoso de la investigación de Asuntos Internos sobre la corrupción en la División 15. Y lo que es peor, solo tienen hasta la noche para encontrar a Chris Klem, el vendedor de explosivos desaparecido, y limpiar el nombre de Oliver antes de que cargue con todo.</desc>
@@ -44953,77 +44521,77 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>Oliver es el principal sospechoso de la bomba en la sala de pruebas de la División 15 y Andy, Dov, Gail y Nick traman un peligroso plan que podría acabar con sus carreras para demostrar que el comisionado Alonso Santana es corrupto. Mientras, Traci sigue a Steve Peck con la esperanza de calmar sus temores sobre su relación con el atentado.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261219075836 +0100" stop="20261219084703 +0100">
+  <programme channel="rookie-blue-spa" start="20261219075836 +0100" stop="20261219084704 +0100">
     <title>S05 : E20 Treinta y dos grados - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Mientras los agentes de la División 15 intentan pasar página tras el escándalo de corrupción, una ola de calor obliga a Jarvis a abrir la división al público para que puedan refrescarse. Andy ayudar a la embarazada Marlo a encontrar a una mujer que ha desaparecido tras una terapia en grupo, pero ni Andy ni Marlo están preparadas cuando la última se pone de parto.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261219084704 +0100" stop="20261219093606 +0100">
+  <programme channel="rookie-blue-spa" start="20261219084705 +0100" stop="20261219093607 +0100">
     <title>S05 : E21 Se separa la banda - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Ahora que ha llegado el bebé de Sam y Marlo (Ep. 520), es evidente que nada podría haber preparado a Andy para este momento. Así que cuando Juliet le ofrece a Andy la oportunidad de participar en una misión encubierta de cuatro meses, esta empieza a pensárselo. Mientras, Jarvis revela la sorprendente noticia de que la División 15 se reestructurará tras el escándalo de corrupción.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261219093607 +0100" stop="20261219102509 +0100">
+  <programme channel="rookie-blue-spa" start="20261219093608 +0100" stop="20261219102510 +0100">
     <title>S05 : E22 74 epifanías - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La reestructuración de la División 15 está al caer y la boda de Andy y Sam llega en el momento justo para celebrar una última fiesta todos juntos. Pero cuando un autoestopista hace desviar a Andy y acaba en una carretera sin salida, con un hombre moribundo y sin modo de pedir ayuda ni de avisar a Sam de que no ha huido, ¿será capaz de salvar la vida al hombre? ¿Llegará a tiempo a su boda?</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261219102510 +0100" stop="20261219111259 +0100">
+  <programme channel="rookie-blue-spa" start="20261219102511 +0100" stop="20261219111300 +0100">
     <title>S01 : E01 Pintura fresca - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>El triunfo se convierte en humillación. Una operación de alto riesgo se tuerce cuando la agente novata Andy McNally pilla a uno de los suyos frustrando una operación encubierta.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261219111300 +0100" stop="20261219120143 +0100">
+  <programme channel="rookie-blue-spa" start="20261219111301 +0100" stop="20261219120144 +0100">
     <title>S01 : E02 Mercurio en retroceso - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Mientras los demás novatos persiguen a un preso fugado, Swarek le cuenta a Andy sus hazañas encubiertas del pasado. Juntos persiguen a un informante desaparecido en peligro y saltan chispas.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261219120144 +0100" stop="20261219124941 +0100">
+  <programme channel="rookie-blue-spa" start="20261219120145 +0100" stop="20261219124942 +0100">
     <title>S01 : E03 Noche de pelea - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Andy debe saltarse el protocolo para ganarse la confianza de una víctima de abusos a la que el sistema ha defraudado. Mientras, los demás novatos se pelean en "La Noche de Combate".</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261219124942 +0100" stop="20261219133755 +0100">
+  <programme channel="rookie-blue-spa" start="20261219124943 +0100" stop="20261219133756 +0100">
     <title>S01 : E04 Señales cruzadas - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Andy se infiltra como prostituta. La tensión se dispara cuando Dov pone en peligro la vida de una informante y Andy tiene que infiltrarse en un arriesgado negocio de armas para salvarla.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261219133756 +0100" stop="20261219142526 +0100">
+  <programme channel="rookie-blue-spa" start="20261219133757 +0100" stop="20261219142527 +0100">
     <title>S01 : E05 A plena luz del día - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Un allanamiento de morada en un barrio de lujo moviliza a todos los novatos, pero una vez despejado el lugar, es Andy quien se queda sola y se enfrenta a un ladrón muy volátil.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261219142527 +0100" stop="20261219151335 +0100">
+  <programme channel="rookie-blue-spa" start="20261219142528 +0100" stop="20261219151336 +0100">
     <title>S01 : E06 A prueba de balas - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Un accidente de tráfico fatal revela una verdad impactante, y el romance de Andy y el inspector Luke Callaghan se complica cuando discrepan sobre el manejo de un testigo de asesinato.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261219151336 +0100" stop="20261219160239 +0100">
+  <programme channel="rookie-blue-spa" start="20261219151337 +0100" stop="20261219160239 +0100">
     <title>S01 : E07 Con los nervios de punta - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Una ola de calor causa estragos en la ciudad, que se multiplican ante el temor de un violador en serie que anda suelto. Mientras, un apagón obliga a Andy a enfrentarse a un cruel agresor.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261219160240 +0100" stop="20261219165041 +0100">
+  <programme channel="rookie-blue-spa" start="20261219160240 +0100" stop="20261219165042 +0100">
     <title>S01 : E08 Cuadro de honor - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Andy y Chris investigan una paliza en un club. Cuando las pistas apuntan a un policía, deben tomar una decisión que pondrá a prueba su lealtad al cuerpo y puede hacer peligrar sus carreras.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261219165042 +0100" stop="20261219173933 +0100">
+  <programme channel="rookie-blue-spa" start="20261219165043 +0100" stop="20261219173934 +0100">
     <title>S01 : E09 La novia del año - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Chris y Gail ven un coche cuya matrícula coincide con una alerta ámbar de una niña de 9 años. Mientras buscan al conductor, el interrogatorio a los padres revela pruebas inquietantes.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261219173934 +0100" stop="20261219182713 +0100">
+  <programme channel="rookie-blue-spa" start="20261219173935 +0100" stop="20261219182714 +0100">
     <title>S01 : E10 Big Nickel - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La tensión entre Andy y Swarek es máxima, pero deben dejar a un lado sus sentimientos cuando el transporte de un preso fallido los obliga a buscar al fugitivo.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261219182714 +0100" stop="20261219191522 +0100">
+  <programme channel="rookie-blue-spa" start="20261219182715 +0100" stop="20261219191523 +0100">
     <title>S01 : E11 Para servir o proteger - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>El padre de Andy, Tommy, expolicía, confiesa que pudo haber cometido un delito estando ebrio. Andy profundiza en el caso y se enfrenta a la posibilidad de enviar a su padre a la cárcel.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261219191523 +0100" stop="20261219200421 +0100">
+  <programme channel="rookie-blue-spa" start="20261219191524 +0100" stop="20261219200421 +0100">
     <title>S01 : E12 El Día del Juicio Final - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Son las evaluaciones de rendimiento, o Día del Juicio Final. ¿Entregará Andy su placa antes de que el sargento Frank dé su opinión? El asesinato de una desconocida conmociona a Andy.</desc>
@@ -45033,22 +44601,22 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>Cuando una detención de Andy y Chris pone en peligro una operación antidroga, Andy intenta salvarla yendo de incógnito con Swarek, pero un cambio de planes pone la vida de ambos en peligro.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261219205325 +0100" stop="20261219214114 +0100">
+  <programme channel="rookie-blue-spa" start="20261219205325 +0100" stop="20261219214115 +0100">
     <title>S02 : E01 Mariposas - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Una universitaria muere en un tiroteo, y una bala acaba en el chaleco de Andy. Esta intenta demostrar que el tiroteo no fue al azar, lo que la enfrenta al nuevo inspector de la 15.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261219214115 +0100" stop="20261219222902 +0100">
+  <programme channel="rookie-blue-spa" start="20261219214116 +0100" stop="20261219222903 +0100">
     <title>S02 : E02 Lo que podría haber sido - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Todo el mundo vive su “pudo haber sido”. Andy y Gail van de incógnito como camareras para limpiar un club infestado de drogas, pero su compañera resulta ser la novia de un criminal.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261219222903 +0100" stop="20261219231802 +0100">
+  <programme channel="rookie-blue-spa" start="20261219222904 +0100" stop="20261219231803 +0100">
     <title>S02 : E03 Mala luna creciente - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La luna llena se cierne sobre la ciudad. Al investigar el robo de tres cabezas cortadas de un laboratorio, Andy y Swarek siguen la pista de un hombre que ha dejado de tomar su medicación.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261219231803 +0100" stop="20261220000504 +0100">
+  <programme channel="rookie-blue-spa" start="20261219231804 +0100" stop="20261220000504 +0100">
     <title>S02 : E04 Chispa y corazón - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Mientras la 15.ª División se recupera del tiroteo al inspector Luke Callaghan, una serie de incendios provocados culmina con una lavandería incenciada.</desc>
@@ -45058,32 +44626,32 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>Utilizando un concesionario de coches local, la 15.ª División lleva a cabo una operación encubierta para detener a sospechosos con órdenes de detención pendientes.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261220005325 +0100" stop="20261220014145 +0100">
+  <programme channel="rookie-blue-spa" start="20261220005325 +0100" stop="20261220014146 +0100">
     <title>S02 : E06 A simple vista - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Cuando un informante de la policía aparece asesinado, la 15 pone sus miras en la búsqueda de un eslabón débil en la banda tristemente famosa y brutal de East Jameson.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261220014146 +0100" stop="20261220022858 +0100">
+  <programme channel="rookie-blue-spa" start="20261220014147 +0100" stop="20261220022859 +0100">
     <title>S02 : E07 El que se escapó - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Cuando una mujer es brutalmente atacada de la misma manera que la fallecida policía novata Zoe Martinelli, el inspector Luke Callaghan está convencido de que se trata del mismo sospechoso.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261220022859 +0100" stop="20261220031758 +0100">
+  <programme channel="rookie-blue-spa" start="20261220022900 +0100" stop="20261220031759 +0100">
     <title>S02 : E08 Monstruo - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Cuando un hombre aparentemente borracho se desploma en el granero, ponen a la 15.º División en cuarentena.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261220031759 +0100" stop="20261220040419 +0100">
+  <programme channel="rookie-blue-spa" start="20261220031800 +0100" stop="20261220040420 +0100">
     <title>S02 : E09 Hermandad - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Dov y Gail trabajan juntos bajo la experta tutela de Swarek en una operación de vigilancia para impedir que una banda asiática mate a un soplón.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261220040420 +0100" stop="20261220045317 +0100">
+  <programme channel="rookie-blue-spa" start="20261220040421 +0100" stop="20261220045318 +0100">
     <title>S02 : E10 Los mejores planes - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La caza de un ladrón armado los lleva al escenario de un accidente de coche. Mientras Andy se ocupa de una mujer inmovilizada en su coche, los demás agentes deben rastrear al fugitivo.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261220045318 +0100" stop="20261220054212 +0100">
+  <programme channel="rookie-blue-spa" start="20261220045319 +0100" stop="20261220054212 +0100">
     <title>S02 : E11 Un poco de fe - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Cuando envían a Traci y Andy a un ejercicio de entrenamiento encubierto, tropiezan con una joven que está a punto de morir de sobredosis.</desc>
@@ -45098,27 +44666,27 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>Mientras Swarek es brutalmente interrogado por Jamie Brennan en el sótano de una granja de Pickering, los novatos ayudan a Andy a resolver un misterio que puede revelar su ubicación.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261220071838 +0100" stop="20261220080740 +0100">
+  <programme channel="rookie-blue-spa" start="20261220071838 +0100" stop="20261220080741 +0100">
     <title>S03 : E01 El primer día del resto de tu vida - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Una joven desaparece del lugar donde se ha producido un accidente de tráfico, y Andy McNally la relaciona con un caso sin resolver. Andy y el resto de la 15.ª División intentan encontrarla.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261220080741 +0100" stop="20261220085633 +0100">
+  <programme channel="rookie-blue-spa" start="20261220080742 +0100" stop="20261220085634 +0100">
     <title>S03 : E02 Pueden retirarse - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Andy y Swarek siguen el rastro de un adolescente tras robar y agredir a un delincuente que resulta ser el padre de su novia. Andy y Swarek deben encontrar a la pareja antes de que sea tarde.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261220085634 +0100" stop="20261220094534 +0100">
+  <programme channel="rookie-blue-spa" start="20261220085635 +0100" stop="20261220094535 +0100">
     <title>S03 : E03 Buen tiro - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Dov se topa con un atraco en una tienda y dispara a un joven negro. Todo se complica en la 15 cuando la noticia llega a una comunidad muy unida. Dov debe enfrentarse a las consecuencias.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261220094535 +0100" stop="20261220103348 +0100">
+  <programme channel="rookie-blue-spa" start="20261220094536 +0100" stop="20261220103349 +0100">
     <title>S03 : E04 Noche de chicas - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Un coche choca contra otro, matando al conductor. Jerry descubre que este ya estaba muerto. Traci y Andy descubren que la novia oculta algo y deben encontrar al asesino lo antes posible.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261220103349 +0100" stop="20261220112252 +0100">
+  <programme channel="rookie-blue-spa" start="20261220103350 +0100" stop="20261220112252 +0100">
     <title>S03 : E05 Casas desordenadas - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Tras una llamada por problemas domésticos, la vida de Andy cambia: la trabajadora social es su madre. Andy debe trabajar con ella, y Swarek, Nick, Chris y Gail buscan a la madre del caso.</desc>
@@ -45148,17 +44716,17 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>La 15 sigue conmocionada por la muerte de uno de los suyos. Tras robarles información confidencial, intentan resolver varios casos y buscar a un informante posiblemente descubierto.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261220152733 +0100" stop="20261220161530 +0100">
+  <programme channel="rookie-blue-spa" start="20261220152733 +0100" stop="20261220161531 +0100">
     <title>S03 : E11 Las reglas - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La 15 vuelve a sus orígenes. Una amenaza de muerte a un sacerdote lleva a Andy y Nick a un capo de la droga, y se dan cuenta de que están en una zona de guerra con una relación sorprendente.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261220161531 +0100" stop="20261220170432 +0100">
+  <programme channel="rookie-blue-spa" start="20261220161532 +0100" stop="20261220170433 +0100">
     <title>S03 : E12 Cada uno de nosotros - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La 15 vuelve a sus orígenes. Una amenaza de muerte a un sacerdote lleva a Andy y Nick a un capo de la droga, y se dan cuenta de que están en una zona de guerra con una relación sorprendente.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261220170433 +0100" stop="20261220175335 +0100">
+  <programme channel="rookie-blue-spa" start="20261220170434 +0100" stop="20261220175335 +0100">
     <title>S03 : E13 Yo, nunca - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La 15 busca a un secuestrador de niños, pero descubren que se ha llevado a otra víctima. El instinto de Andy se confirma al localizarlos y descubre a Sam Swarek en un mortal enfrentamiento.</desc>
@@ -45183,32 +44751,32 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>Andy ansía descansar. Pero una comprobación conduce al descubrimiento de un adolescente en un maletero y deben convencerlo de que ningún dolor es eterno para evitar que cometa un error.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261220210817 +0100" stop="20261220215716 +0100">
+  <programme channel="rookie-blue-spa" start="20261220210817 +0100" stop="20261220215717 +0100">
     <title>S04 : E05 Píldora de veneno - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Tras un arresto por drogas, Andy y Marlo están en cuarentena. Mientras, la 15 División entra en emergencia para sacar las drogas contaminadas antes de que un brote mortal se extienda.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261220215717 +0100" stop="20261220224538 +0100">
+  <programme channel="rookie-blue-spa" start="20261220215718 +0100" stop="20261220224539 +0100">
     <title>S04 : E06 Esqueletos - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Al denunciarse la desaparición de una joven, pronto descubren una posible conexión con uno de los casos más angustiosos. Contrarreloj, Gail debe afrontar sus temores para encontrarla.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261220224539 +0100" stop="20261220233439 +0100">
+  <programme channel="rookie-blue-spa" start="20261220224540 +0100" stop="20261220233439 +0100">
     <title>S04 : E07 Martes 13 - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Cuando unos huesos encontrados abren un caso de personas desaparecidas, Swarek se reúne con su antiguo mentor para resolver el caso. Swarek se fija en él y debe decidir si seguir sus pasos.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261220233440 +0100" stop="20261221002319 +0100">
+  <programme channel="rookie-blue-spa" start="20261220233440 +0100" stop="20261221002320 +0100">
     <title>S04 : E08 Para bien, para mal - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Todos, especialmente Andy, quieren un turno fácil para ir a la boda de Frank y Noelle. Pero las cosas se complican cuando secuestran un autobús con personas mayores y la novia desaparece.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261221002320 +0100" stop="20261221011215 +0100">
+  <programme channel="rookie-blue-spa" start="20261221002321 +0100" stop="20261221011216 +0100">
     <title>S04 : E09 Lo que perdí - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La visita de Chris cambia cuando secuestran a su hijo al cuidado de Andy y Nick. Todos se unen para encontrarlo. Pero su vuelta no libra a Chris de una revelación impactante.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261221011216 +0100" stop="20261221020116 +0100">
+  <programme channel="rookie-blue-spa" start="20261221011217 +0100" stop="20261221020116 +0100">
     <title>S04 : E10 Estás aquí - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Una redada es el primer caso de homicidio de Traci y les obliga a trabajar horas extras. Swarek, Oliver, Chris y Dov van a la cabaña de Oliver para confesarse, reparar generadores y unirse.</desc>
@@ -45218,12 +44786,12 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>Cuando se encuentran a un sospechoso pedófilo medio muerto, Andy descubre que Marlo lo ha investigado durante días. Andy y Swarek deben luchar para cubrir a Marlo y encontrar al agresor.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261221025017 +0100" stop="20261221033858 +0100">
+  <programme channel="rookie-blue-spa" start="20261221025017 +0100" stop="20261221033859 +0100">
     <title>S04 : E12 Bajo fuego - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Después de que disparen a Andy y Chloe, los agentes ven que son el objetivo de alguien con rencor. Deben continuar sirviendo y protegiendo mientras están en la línea de fuego.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261221033859 +0100" stop="20261221042758 +0100">
+  <programme channel="rookie-blue-spa" start="20261221033900 +0100" stop="20261221042758 +0100">
     <title>S04 : E13 Mira las estrellas - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Tras un ataque contra los agentes de la 15 División, Andy, Swarek y sus compañeros tienen que reunir la verdad sobre un crimen pasado para encontrar a Oliver Shaw y salvar su vida.</desc>
@@ -45238,42 +44806,42 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>Es un día de sorpresas: Oliver es ascendido a sargento en funciones y Andy debe entrenar a Duncan Moore, el nuevo recluta de la División 15. Pero cuando Andy y Duncan responden a un homicidio en una tienda de empeños, queda claro que el novato va a ser todo un desafío para Andy.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261221060605 +0100" stop="20261221065411 +0100">
+  <programme channel="rookie-blue-spa" start="20261221060605 +0100" stop="20261221065412 +0100">
     <title>S05 : E03 Los rompecorazones ganan dinero - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Se acerca la noche benéfica y el inspector Jarvis envía a los agentes de la División 15 a incautar cualquier cosa obtenida con dinero ilegal. Pero cuando Andy y Nick van a una casa de apuestas ilegal y consiguen una confesión un tanto turbia, Andy pide ayuda a Sam para descubrir quién miente, por qué miente, y dónde está escondido el dinero antes de que nadie salga herido.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261221065412 +0100" stop="20261221074254 +0100">
+  <programme channel="rookie-blue-spa" start="20261221065413 +0100" stop="20261221074254 +0100">
     <title>S05 : E04 Buscado - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Descubren a un jefe mafioso ejecutado tras un tiroteo en un edificio de apartamentos y la División 15 tiene que encontrar al asesino antes de que estalle una guerra de bandas. Mientras el asesino intenta encontrar al único testigo que puede relacionarlo con el crimen, Andy y su novato, Duncan, se enfrentan a una heroica prueba a vida o muerte.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261221074255 +0100" stop="20261221083134 +0100">
+  <programme channel="rookie-blue-spa" start="20261221074255 +0100" stop="20261221083135 +0100">
     <title>S05 : E05 De encubierto - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La División 15 se infiltra en un club que podría ser la tapadera de una tienda de armas, pero el comportamiento errático de Chris y su preocupación por un traficante en concreto provocan las sospechas de Dov. Andy descubre que Duncan ha presentado acusaciones graves contra ella, pero decide ayudar a Sam en un caso de personas desaparecidas con un giro un tanto tenebroso.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261221083135 +0100" stop="20261221092037 +0100">
+  <programme channel="rookie-blue-spa" start="20261221083136 +0100" stop="20261221092038 +0100">
     <title>S05 : E06 Dos verdades y una mentira - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Los agentes de la División 15 intentan encontrar al asesino de Brian Gowdy y Andy Sam viajan hasta la penitenciaria de Millburn para entrevistar a varios reclusos. Todos tienen relación con el sospechoso principal, pero uno resulta ser Jay Swarek, el escurridizo padre de Sam.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261221092038 +0100" stop="20261221100941 +0100">
+  <programme channel="rookie-blue-spa" start="20261221092039 +0100" stop="20261221100942 +0100">
     <title>S05 : E07 Trato con el diablo - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Es un día caótico en comisaría y Oliver tiene que preparar a Andy para defenderse en la vista de la expulsión de Duncan, que es en dos horas. Pero cuando Duncan presenta unas pruebas que culpan directamente a Andy, Oliver deberá decidir si está dispuesto a comprometer su integridad profesional, y su amistad con Andy, para salvarla.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261221100942 +0100" stop="20261221105845 +0100">
+  <programme channel="rookie-blue-spa" start="20261221100943 +0100" stop="20261221105845 +0100">
     <title>S05 : E08 Estrategia de salida - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La adicción de Chris se hace evidente cuando una inocente llamada en una casa obliga a Dov y Chris a investigar un sospechoso allanamiento. El hijo adolescente de las víctimas entra en una depresión a medida que los secretos familiares revelan los problemas de la familia, pero son Chris y Dov los que acaban luchando por sus vidas.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261221105846 +0100" stop="20261221114705 +0100">
+  <programme channel="rookie-blue-spa" start="20261221105846 +0100" stop="20261221114706 +0100">
     <title>S05 : E09 Día de mudanza - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La División 15 es asignada a un programa de ayuda comunitario: “Día de mudanza”, para ayudar a los inquilinos a desalojar un complejo que va a ser demolido. Pero cuando Andy y Chloe encuentra a un hombre apalizado en un piso vacío, su investigación desvela una despiadada operación criminal más grande de lo que podían imaginar.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261221114706 +0100" stop="20261221123609 +0100">
+  <programme channel="rookie-blue-spa" start="20261221114707 +0100" stop="20261221123609 +0100">
     <title>S05 : E10 Fragmentos - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Duncan, el antiguo recluta de Andy, ha vuelto y quiere reconciliarse, algo para lo que ella no está preparada. Pero los sentimientos personales deben quedar de lado cuando una bomba explota en un aparcamiento del centro. Con la ciudad amenazada, los agentes de la División 15 trabajan contrarreloj para descubrir el origen de las amenazas y detener al sospechoso antes de que haya más heridos.</desc>
@@ -45288,17 +44856,17 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>Un mes después de la explosión en la sala de pruebas (Ep. 511), Andy y Sam regresan al trabajo después de unas muy necesarias vacaciones. Pero cuando un intruso ataca a Andy en casa de Traci, la Unidad de Delitos Sexuales se hace cargo del caso a su manera, y la División 15 deberá decidir si toman cartas en el asunto.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261221141403 +0100" stop="20261221150249 +0100">
+  <programme channel="rookie-blue-spa" start="20261221141403 +0100" stop="20261221150250 +0100">
     <title>S05 : E13 Familia perfecta - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Andy se plantea su futuro con Sam tras la sorprendente noticia de que Marlo está embarazada con su bebé (Ep. 512). Pero la idea de una familia perfecta de Andy cambia radicalmente cuando conoce a un descontrolado adolescente que necesita ser protegido de su conservadora familia.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261221150250 +0100" stop="20261221155137 +0100">
+  <programme channel="rookie-blue-spa" start="20261221150251 +0100" stop="20261221155138 +0100">
     <title>S05 : E14 Levantamiento - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Hay un motín en un centro penitenciario para mujeres mientras Andy, Juliet, Nick y Gail están allí para trasladar a varias prisioneras. Los cuatro acaban separados en una cárcel confinada, y Andy y Juliet quedan atrapadas con una mujer desesperada por demostrar su inocencia.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261221155138 +0100" stop="20261221164040 +0100">
+  <programme channel="rookie-blue-spa" start="20261221155139 +0100" stop="20261221164040 +0100">
     <title>S05 : E15 Soltar - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>El hermano desaparecido de Nick llega con nueva información sobre alguien de su trágico pasado y Nick intenta encontrarlo por su cuenta. Pero Juliet no lo pierde de vista y Nick se ve obligado a contarle los secretos de su pasado.</desc>
@@ -45323,32 +44891,32 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <sub-title>Rookie Blue</sub-title>
     <desc>Oliver es el principal sospechoso de la bomba en la sala de pruebas de la División 15 y Andy, Dov, Gail y Nick traman un peligroso plan que podría acabar con sus carreras para demostrar que el comisionado Alonso Santana es corrupto. Mientras, Traci sigue a Steve Peck con la esperanza de calmar sus temores sobre su relación con el atentado.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261221195557 +0100" stop="20261221204424 +0100">
+  <programme channel="rookie-blue-spa" start="20261221195557 +0100" stop="20261221204425 +0100">
     <title>S05 : E20 Treinta y dos grados - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Mientras los agentes de la División 15 intentan pasar página tras el escándalo de corrupción, una ola de calor obliga a Jarvis a abrir la división al público para que puedan refrescarse. Andy ayudar a la embarazada Marlo a encontrar a una mujer que ha desaparecido tras una terapia en grupo, pero ni Andy ni Marlo están preparadas cuando la última se pone de parto.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261221204425 +0100" stop="20261221213327 +0100">
+  <programme channel="rookie-blue-spa" start="20261221204426 +0100" stop="20261221213328 +0100">
     <title>S05 : E21 Se separa la banda - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Ahora que ha llegado el bebé de Sam y Marlo (Ep. 520), es evidente que nada podría haber preparado a Andy para este momento. Así que cuando Juliet le ofrece a Andy la oportunidad de participar en una misión encubierta de cuatro meses, esta empieza a pensárselo. Mientras, Jarvis revela la sorprendente noticia de que la División 15 se reestructurará tras el escándalo de corrupción.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261221213328 +0100" stop="20261221222230 +0100">
+  <programme channel="rookie-blue-spa" start="20261221213329 +0100" stop="20261221222230 +0100">
     <title>S05 : E22 74 epifanías - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>La reestructuración de la División 15 está al caer y la boda de Andy y Sam llega en el momento justo para celebrar una última fiesta todos juntos. Pero cuando un autoestopista hace desviar a Andy y acaba en una carretera sin salida, con un hombre moribundo y sin modo de pedir ayuda ni de avisar a Sam de que no ha huido, ¿será capaz de salvar la vida al hombre? ¿Llegará a tiempo a su boda?</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261221222231 +0100" stop="20261221231020 +0100">
+  <programme channel="rookie-blue-spa" start="20261221222231 +0100" stop="20261221231021 +0100">
     <title>S01 : E01 Pintura fresca - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>El triunfo se convierte en humillación. Una operación de alto riesgo se tuerce cuando la agente novata Andy McNally pilla a uno de los suyos frustrando una operación encubierta.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261221231021 +0100" stop="20261221235904 +0100">
+  <programme channel="rookie-blue-spa" start="20261221231022 +0100" stop="20261221235905 +0100">
     <title>S01 : E02 Mercurio en retroceso - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Mientras los demás novatos persiguen a un preso fugado, Swarek le cuenta a Andy sus hazañas encubiertas del pasado. Juntos persiguen a un informante desaparecido en peligro y saltan chispas.</desc>
   </programme>
-  <programme channel="rookie-blue-spa" start="20261221235905 +0100" stop="20261222004702 +0100">
+  <programme channel="rookie-blue-spa" start="20261221235906 +0100" stop="20261222004703 +0100">
     <title>S01 : E03 Noche de pelea - Rookie Blue</title>
     <sub-title>Rookie Blue</sub-title>
     <desc>Andy debe saltarse el protocolo para ganarse la confianza de una víctima de abusos a la que el sistema ha defraudado. Mientras, los demás novatos se pelean en "La Noche de Combate".</desc>
