@@ -156,9 +156,6 @@ https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream05/strea
 #EXTINF:-1 tvg-id="TV_Ripollès" tvg-name="TV Ripollès" tvg-logo="http://192.168.1.98:8080/logos/TV%20Ripoll%C3%A8s.png" group-title="Cajón de Sastre",TV Ripollès
 https://tvup-fti-tvr.c456.transparentedge.io/0.m3u8
 
-#EXTINF:-1 tvg-id="Motorvision_TV" tvg-name="Motorvision TV" tvg-logo="http://192.168.1.98:8080/logos/Motorvision%20TV.png" group-title="Deportes",Motorvision TV
-https://motorvision-tivify.ssai.tcscdn.net/master.m3u8
-
 #EXTINF:-1 tvg-id="RTPi" tvg-name="RTPi" tvg-logo="http://192.168.1.98:8080/logos/RTPi.png" group-title="Cajón de Sastre",RTPi
 https://live-tcsand.c511.transparentedge.io/rtpi/rtpi.m3u8
 
