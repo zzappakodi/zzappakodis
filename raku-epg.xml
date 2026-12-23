@@ -128,10 +128,6 @@
     <display-name lang="es">BABY SHARK TV</display-name>
     <icon src="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/a037e33c-a084-4a63-b433-b227d0bc2c59.jpeg"/>
   </channel>
-  <channel id="qello-concerts-by-stingray">
-    <display-name lang="es">Qello Concerts by Stingray</display-name>
-    <icon src="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/47d3b1e4-e855-414a-89f5-b72e0c5cd32d.jpeg"/>
-  </channel>
   <channel id="that-s-90s00s">
     <display-name lang="es">That's 90s00s</display-name>
     <icon src="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/4f51ac5c-a9ee-43ef-b44e-4eba377df3b2.jpeg"/>
@@ -199,10 +195,6 @@
   <channel id="5-minutes-craft-es">
     <display-name lang="es">Ideas en 5 minutos</display-name>
     <icon src="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/b5fc34b2-b51a-4418-a52d-bd479fd3d6e1.jpeg"/>
-  </channel>
-  <channel id="stingray-naturescape">
-    <display-name lang="es">Stingray Naturescape</display-name>
-    <icon src="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/7791905f-9f8d-45ca-8ddd-a808cab7eb24.jpeg"/>
   </channel>
   <channel id="vivir-con-perros">
     <display-name lang="es">Vivir con perros</display-name>
@@ -472,9 +464,17 @@
     <display-name lang="es">Cops En Espanol</display-name>
     <icon src="https://images.rakuten.tv/channels/cops-en-espanol.png"/>
   </channel>
+  <channel id="qello-concerts-by-stingray">
+    <display-name lang="es">Qello Concerts By Stingray</display-name>
+    <icon src="https://images.rakuten.tv/channels/qello-concerts-by-stingray.png"/>
+  </channel>
   <channel id="stingray-hit-list">
     <display-name lang="es">Stingray Hit List</display-name>
     <icon src="https://images.rakuten.tv/channels/stingray-hit-list.png"/>
+  </channel>
+  <channel id="stingray-naturescape">
+    <display-name lang="es">Stingray Naturescape</display-name>
+    <icon src="https://images.rakuten.tv/channels/stingray-naturescape.png"/>
   </channel>
   <channel id="red-bull-tv-es">
     <display-name lang="es">Red Bull Tv Es</display-name>
@@ -21195,394 +21195,6 @@
     <sub-title>Bebefinn</sub-title>
     <desc>Baby Finn Learns Something New Everyday with the Funn Family! Here comes another beautiful precious day of Finn, a Baby Shark lover just as our children, and his Family. Enjoy the daily life of the Bebefinn Family filled with joyful songs.</desc>
   </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261222230001 +0100" stop="20261223000000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261223000001 +0100" stop="20261223010000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261223010001 +0100" stop="20261223020000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261223020001 +0100" stop="20261223030000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261223030001 +0100" stop="20261223040000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261223040001 +0100" stop="20261223050000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261223050001 +0100" stop="20261223060000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261223060001 +0100" stop="20261223070000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261223070001 +0100" stop="20261223080000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261223080001 +0100" stop="20261223090000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261223090001 +0100" stop="20261223100000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261223100001 +0100" stop="20261223110000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261223110001 +0100" stop="20261223120000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261223120001 +0100" stop="20261223130000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261223130001 +0100" stop="20261223140000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261223140001 +0100" stop="20261223150000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261223150001 +0100" stop="20261223160000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261223160001 +0100" stop="20261223170000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261223170001 +0100" stop="20261223180000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261223180001 +0100" stop="20261223190000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261223190001 +0100" stop="20261223200000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261223200001 +0100" stop="20261223210000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261223210001 +0100" stop="20261223220000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261223220001 +0100" stop="20261223230000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261223230001 +0100" stop="20261224000000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261224000001 +0100" stop="20261224010000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261224010001 +0100" stop="20261224020000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261224020001 +0100" stop="20261224030000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261224030001 +0100" stop="20261224040000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261224040001 +0100" stop="20261224050000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261224050001 +0100" stop="20261224060000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261224060001 +0100" stop="20261224070000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261224070001 +0100" stop="20261224080000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261224080001 +0100" stop="20261224090000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261224090001 +0100" stop="20261224100000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261224100001 +0100" stop="20261224110000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261224110001 +0100" stop="20261224120000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261224120001 +0100" stop="20261224130000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261224130001 +0100" stop="20261224140000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261224140001 +0100" stop="20261224150000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261224150001 +0100" stop="20261224160000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261224160001 +0100" stop="20261224170000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261224170001 +0100" stop="20261224180000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261224180001 +0100" stop="20261224190000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261224190001 +0100" stop="20261224200000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261224200001 +0100" stop="20261224210000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261224210001 +0100" stop="20261224220000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261224220001 +0100" stop="20261224230000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261224230001 +0100" stop="20261225000000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261225000001 +0100" stop="20261225010000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261225010001 +0100" stop="20261225020000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261225020001 +0100" stop="20261225030000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261225030001 +0100" stop="20261225040000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261225040001 +0100" stop="20261225050000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261225050001 +0100" stop="20261225060000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261225060001 +0100" stop="20261225070000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261225070001 +0100" stop="20261225080000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261225080001 +0100" stop="20261225090000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261225090001 +0100" stop="20261225100000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261225100001 +0100" stop="20261225110000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261225110001 +0100" stop="20261225120000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261225120001 +0100" stop="20261225130000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261225130001 +0100" stop="20261225140000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261225140001 +0100" stop="20261225150000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261225150001 +0100" stop="20261225160000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261225160001 +0100" stop="20261225170000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261225170001 +0100" stop="20261225180000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261225180001 +0100" stop="20261225190000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261225190001 +0100" stop="20261225200000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261225200001 +0100" stop="20261225210000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261225210001 +0100" stop="20261225220000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261225220001 +0100" stop="20261225230000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261225230001 +0100" stop="20261226000000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261226000001 +0100" stop="20261226010000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261226010001 +0100" stop="20261226020000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261226020001 +0100" stop="20261226030000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261226030001 +0100" stop="20261226040000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261226040001 +0100" stop="20261226050000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261226050001 +0100" stop="20261226060000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261226060001 +0100" stop="20261226070000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261226070001 +0100" stop="20261226080000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261226080001 +0100" stop="20261226090000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261226090001 +0100" stop="20261226100000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261226100001 +0100" stop="20261226110000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261226110001 +0100" stop="20261226120000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261226120001 +0100" stop="20261226130000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261226130001 +0100" stop="20261226140000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261226140001 +0100" stop="20261226150000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261226150001 +0100" stop="20261226160000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261226160001 +0100" stop="20261226170000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261226170001 +0100" stop="20261226180000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261226180001 +0100" stop="20261226190000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261226190001 +0100" stop="20261226200000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261226200001 +0100" stop="20261226210000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261226210001 +0100" stop="20261226220000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261226220001 +0100" stop="20261226230000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261226230001 +0100" stop="20261227000000 +0100">
-    <title>Qello Concerts by Stingray - DE</title>
-    <desc>Qello Concerts by Stingray - DE</desc>
-  </programme>
   <programme channel="that-s-90s00s" start="20261222220001 +0100" stop="20261223000000 +0100">
     <title>S00 : E00 Club Classics: 1990 - 2009! - Club Classics: 1990 - 2009!</title>
     <sub-title>Club Classics: 1990 - 2009!</sub-title>
@@ -29149,394 +28761,6 @@ seguidores...</desc>
     <title>S01 : E347 Descubre el secreto de la belleza - Ideas En 5 minutos</title>
     <sub-title>Ideas En 5 minutos</sub-title>
     <desc>En este vídeo exploraremos algunos trucos de belleza sorprendentes que pueden revolucionar tu rutina diaria.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261222235901 +0100" stop="20261223005900 +0100">
-    <title>Crackling Fireplace</title>
-    <desc>A warm addition to the holiday season, the fireplace adds a cozy glow to even the chilliest winter days; enjoying the peace and calm of sitting fireside.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261223005901 +0100" stop="20261223015900 +0100">
-    <title>Crackling Fireplace</title>
-    <desc>A warm addition to the holiday season, the fireplace adds a cozy glow to even the chilliest winter days; enjoying the peace and calm of sitting fireside.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261223015901 +0100" stop="20261223025800 +0100">
-    <title>Crackling Fireplace</title>
-    <desc>A warm addition to the holiday season, the fireplace adds a cozy glow to even the chilliest winter days; enjoying the peace and calm of sitting fireside.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261223025801 +0100" stop="20261223035800 +0100">
-    <title>Relaxing Fireplace</title>
-    <desc>Add a touch of warmth to your home with the calming glow and melody of a crackling fire.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261223035801 +0100" stop="20261223045800 +0100">
-    <title>Relaxing Fireplace</title>
-    <desc>Add a touch of warmth to your home with the calming glow and melody of a crackling fire.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261223045801 +0100" stop="20261223055800 +0100">
-    <title>Relaxing Fireplace</title>
-    <desc>Add a touch of warmth to your home with the calming glow and melody of a crackling fire.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261223055801 +0100" stop="20261223065800 +0100">
-    <title>Relaxing Fireplace</title>
-    <desc>Add a touch of warmth to your home with the calming glow and melody of a crackling fire.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261223065801 +0100" stop="20261223075800 +0100">
-    <title>Relaxing Fireplace</title>
-    <desc>Add a touch of warmth to your home with the calming glow and melody of a crackling fire.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261223075801 +0100" stop="20261223090000 +0100">
-    <title>Relaxing Fireplace</title>
-    <desc>Add a touch of warmth to your home with the calming glow and melody of a crackling fire.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261223090001 +0100" stop="20261223095900 +0100">
-    <title>Crackling Fireplace</title>
-    <desc>A warm addition to the holiday season, the fireplace adds a cozy glow to even the chilliest winter days; enjoying the peace and calm of sitting fireside.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261223095901 +0100" stop="20261223105900 +0100">
-    <title>Crackling Fireplace</title>
-    <desc>A warm addition to the holiday season, the fireplace adds a cozy glow to even the chilliest winter days; enjoying the peace and calm of sitting fireside.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261223105901 +0100" stop="20261223115900 +0100">
-    <title>Crackling Fireplace</title>
-    <desc>A warm addition to the holiday season, the fireplace adds a cozy glow to even the chilliest winter days; enjoying the peace and calm of sitting fireside.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261223115901 +0100" stop="20261223130000 +0100">
-    <title>Crackling Fireplace</title>
-    <desc>A warm addition to the holiday season, the fireplace adds a cozy glow to even the chilliest winter days; enjoying the peace and calm of sitting fireside.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261223130001 +0100" stop="20261223135900 +0100">
-    <title>Crackling Fireplace</title>
-    <desc>A warm addition to the holiday season, the fireplace adds a cozy glow to even the chilliest winter days; enjoying the peace and calm of sitting fireside.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261223135901 +0100" stop="20261223145900 +0100">
-    <title>Crackling Fireplace</title>
-    <desc>A warm addition to the holiday season, the fireplace adds a cozy glow to even the chilliest winter days; enjoying the peace and calm of sitting fireside.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261223145901 +0100" stop="20261223155900 +0100">
-    <title>Relaxing Fireplace</title>
-    <desc>Add a touch of warmth to your home with the calming glow and melody of a crackling fire.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261223155901 +0100" stop="20261223165900 +0100">
-    <title>Relaxing Fireplace</title>
-    <desc>Add a touch of warmth to your home with the calming glow and melody of a crackling fire.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261223165901 +0100" stop="20261223175900 +0100">
-    <title>Relaxing Fireplace</title>
-    <desc>Add a touch of warmth to your home with the calming glow and melody of a crackling fire.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261223175901 +0100" stop="20261223185900 +0100">
-    <title>Relaxing Fireplace</title>
-    <desc>Add a touch of warmth to your home with the calming glow and melody of a crackling fire.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261223185901 +0100" stop="20261223195900 +0100">
-    <title>Relaxing Fireplace</title>
-    <desc>Add a touch of warmth to your home with the calming glow and melody of a crackling fire.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261223195901 +0100" stop="20261223205900 +0100">
-    <title>Relaxing Fireplace</title>
-    <desc>Add a touch of warmth to your home with the calming glow and melody of a crackling fire.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261223205901 +0100" stop="20261223215900 +0100">
-    <title>Rustic Stone Fireplace</title>
-    <desc>Gather around a charming stone fireplace and enjoy the ambiance of a cozy cabin retreat.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261223215901 +0100" stop="20261223225900 +0100">
-    <title>Rustic Stone Fireplace</title>
-    <desc>Gather around a charming stone fireplace and enjoy the ambiance of a cozy cabin retreat.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261223225901 +0100" stop="20261223235900 +0100">
-    <title>Rustic Stone Fireplace</title>
-    <desc>Gather around a charming stone fireplace and enjoy the ambiance of a cozy cabin retreat.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261223235901 +0100" stop="20261224005900 +0100">
-    <title>Rustic Stone Fireplace</title>
-    <desc>Gather around a charming stone fireplace and enjoy the ambiance of a cozy cabin retreat.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261224005901 +0100" stop="20261224015900 +0100">
-    <title>Rustic Stone Fireplace</title>
-    <desc>Gather around a charming stone fireplace and enjoy the ambiance of a cozy cabin retreat.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261224015901 +0100" stop="20261224025800 +0100">
-    <title>Rustic Stone Fireplace</title>
-    <desc>Gather around a charming stone fireplace and enjoy the ambiance of a cozy cabin retreat.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261224025801 +0100" stop="20261224035800 +0100">
-    <title>Cozy Fireplace</title>
-    <desc>Enjoy this cozy crackling fireplace any time of day! Perfect for relaxing, studying, date night, dinner parties or family gatherings.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261224035801 +0100" stop="20261224045800 +0100">
-    <title>Cozy Fireplace</title>
-    <desc>Enjoy this cozy crackling fireplace any time of day! Perfect for relaxing, studying, date night, dinner parties or family gatherings.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261224045801 +0100" stop="20261224055800 +0100">
-    <title>Cozy Fireplace</title>
-    <desc>Enjoy this cozy crackling fireplace any time of day! Perfect for relaxing, studying, date night, dinner parties or family gatherings.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261224055801 +0100" stop="20261224065800 +0100">
-    <title>Cozy Fireplace</title>
-    <desc>Enjoy this cozy crackling fireplace any time of day! Perfect for relaxing, studying, date night, dinner parties or family gatherings.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261224065801 +0100" stop="20261224075800 +0100">
-    <title>Cozy Fireplace</title>
-    <desc>Enjoy this cozy crackling fireplace any time of day! Perfect for relaxing, studying, date night, dinner parties or family gatherings.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261224075801 +0100" stop="20261224090000 +0100">
-    <title>Cozy Fireplace</title>
-    <desc>Enjoy this cozy crackling fireplace any time of day! Perfect for relaxing, studying, date night, dinner parties or family gatherings.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261224090001 +0100" stop="20261224095900 +0100">
-    <title>Cozy Fireplace</title>
-    <desc>Enjoy this cozy crackling fireplace any time of day! Perfect for relaxing, studying, date night, dinner parties or family gatherings.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261224095901 +0100" stop="20261224105900 +0100">
-    <title>Cozy Fireplace</title>
-    <desc>Enjoy this cozy crackling fireplace any time of day! Perfect for relaxing, studying, date night, dinner parties or family gatherings.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261224105901 +0100" stop="20261224115900 +0100">
-    <title>Cozy Fireplace</title>
-    <desc>Enjoy this cozy crackling fireplace any time of day! Perfect for relaxing, studying, date night, dinner parties or family gatherings.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261224115901 +0100" stop="20261224130000 +0100">
-    <title>Cozy Fireplace</title>
-    <desc>Enjoy this cozy crackling fireplace any time of day! Perfect for relaxing, studying, date night, dinner parties or family gatherings.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261224130001 +0100" stop="20261224135900 +0100">
-    <title>Cozy Fireplace</title>
-    <desc>Enjoy this cozy crackling fireplace any time of day! Perfect for relaxing, studying, date night, dinner parties or family gatherings.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261224135901 +0100" stop="20261224145900 +0100">
-    <title>Cozy Fireplace</title>
-    <desc>Enjoy this cozy crackling fireplace any time of day! Perfect for relaxing, studying, date night, dinner parties or family gatherings.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261224145901 +0100" stop="20261224155900 +0100">
-    <title>Crackling Fireplace</title>
-    <desc>A warm addition to the holiday season, the fireplace adds a cozy glow to even the chilliest winter days; enjoying the peace and calm of sitting fireside.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261224155901 +0100" stop="20261224165900 +0100">
-    <title>Crackling Fireplace</title>
-    <desc>A warm addition to the holiday season, the fireplace adds a cozy glow to even the chilliest winter days; enjoying the peace and calm of sitting fireside.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261224165901 +0100" stop="20261224175900 +0100">
-    <title>Crackling Fireplace</title>
-    <desc>A warm addition to the holiday season, the fireplace adds a cozy glow to even the chilliest winter days; enjoying the peace and calm of sitting fireside.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261224175901 +0100" stop="20261224185900 +0100">
-    <title>Crackling Fireplace</title>
-    <desc>A warm addition to the holiday season, the fireplace adds a cozy glow to even the chilliest winter days; enjoying the peace and calm of sitting fireside.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261224185901 +0100" stop="20261224195900 +0100">
-    <title>Crackling Fireplace</title>
-    <desc>A warm addition to the holiday season, the fireplace adds a cozy glow to even the chilliest winter days; enjoying the peace and calm of sitting fireside.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261224195901 +0100" stop="20261224205900 +0100">
-    <title>Crackling Fireplace</title>
-    <desc>A warm addition to the holiday season, the fireplace adds a cozy glow to even the chilliest winter days; enjoying the peace and calm of sitting fireside.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261224205901 +0100" stop="20261224215900 +0100">
-    <title>Relaxing Fireplace</title>
-    <desc>Add a touch of warmth to your home with the calming glow and melody of a crackling fire.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261224215901 +0100" stop="20261224225900 +0100">
-    <title>Relaxing Fireplace</title>
-    <desc>Add a touch of warmth to your home with the calming glow and melody of a crackling fire.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261224225901 +0100" stop="20261224235900 +0100">
-    <title>Relaxing Fireplace</title>
-    <desc>Add a touch of warmth to your home with the calming glow and melody of a crackling fire.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261224235901 +0100" stop="20261225005900 +0100">
-    <title>Relaxing Fireplace</title>
-    <desc>Add a touch of warmth to your home with the calming glow and melody of a crackling fire.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261225005901 +0100" stop="20261225015900 +0100">
-    <title>Relaxing Fireplace</title>
-    <desc>Add a touch of warmth to your home with the calming glow and melody of a crackling fire.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261225015901 +0100" stop="20261225025800 +0100">
-    <title>Relaxing Fireplace</title>
-    <desc>Add a touch of warmth to your home with the calming glow and melody of a crackling fire.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261225025801 +0100" stop="20261225035800 +0100">
-    <title>Rustic Stone Fireplace</title>
-    <desc>Gather around a charming stone fireplace and enjoy the ambiance of a cozy cabin retreat.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261225035801 +0100" stop="20261225045800 +0100">
-    <title>Rustic Stone Fireplace</title>
-    <desc>Gather around a charming stone fireplace and enjoy the ambiance of a cozy cabin retreat.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261225045801 +0100" stop="20261225055800 +0100">
-    <title>Rustic Stone Fireplace</title>
-    <desc>Gather around a charming stone fireplace and enjoy the ambiance of a cozy cabin retreat.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261225055801 +0100" stop="20261225065800 +0100">
-    <title>Rustic Stone Fireplace</title>
-    <desc>Gather around a charming stone fireplace and enjoy the ambiance of a cozy cabin retreat.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261225065801 +0100" stop="20261225075800 +0100">
-    <title>Rustic Stone Fireplace</title>
-    <desc>Gather around a charming stone fireplace and enjoy the ambiance of a cozy cabin retreat.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261225075801 +0100" stop="20261225090000 +0100">
-    <title>Rustic Stone Fireplace</title>
-    <desc>Gather around a charming stone fireplace and enjoy the ambiance of a cozy cabin retreat.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261225090001 +0100" stop="20261225095900 +0100">
-    <title>Relaxing Fireplace</title>
-    <desc>Add a touch of warmth to your home with the calming glow and melody of a crackling fire.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261225095901 +0100" stop="20261225105900 +0100">
-    <title>Relaxing Fireplace</title>
-    <desc>Add a touch of warmth to your home with the calming glow and melody of a crackling fire.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261225105901 +0100" stop="20261225115900 +0100">
-    <title>Relaxing Fireplace</title>
-    <desc>Add a touch of warmth to your home with the calming glow and melody of a crackling fire.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261225115901 +0100" stop="20261225130000 +0100">
-    <title>Relaxing Fireplace</title>
-    <desc>Add a touch of warmth to your home with the calming glow and melody of a crackling fire.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261225130001 +0100" stop="20261225135900 +0100">
-    <title>Relaxing Fireplace</title>
-    <desc>Add a touch of warmth to your home with the calming glow and melody of a crackling fire.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261225135901 +0100" stop="20261225145900 +0100">
-    <title>Relaxing Fireplace</title>
-    <desc>Add a touch of warmth to your home with the calming glow and melody of a crackling fire.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261225145901 +0100" stop="20261225155900 +0100">
-    <title>Rustic Stone Fireplace</title>
-    <desc>Gather around a charming stone fireplace and enjoy the ambiance of a cozy cabin retreat.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261225155901 +0100" stop="20261225165900 +0100">
-    <title>Rustic Stone Fireplace</title>
-    <desc>Gather around a charming stone fireplace and enjoy the ambiance of a cozy cabin retreat.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261225165901 +0100" stop="20261225175900 +0100">
-    <title>Rustic Stone Fireplace</title>
-    <desc>Gather around a charming stone fireplace and enjoy the ambiance of a cozy cabin retreat.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261225175901 +0100" stop="20261225185900 +0100">
-    <title>Rustic Stone Fireplace</title>
-    <desc>Gather around a charming stone fireplace and enjoy the ambiance of a cozy cabin retreat.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261225185901 +0100" stop="20261225195900 +0100">
-    <title>Rustic Stone Fireplace</title>
-    <desc>Gather around a charming stone fireplace and enjoy the ambiance of a cozy cabin retreat.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261225195901 +0100" stop="20261225205900 +0100">
-    <title>Rustic Stone Fireplace</title>
-    <desc>Gather around a charming stone fireplace and enjoy the ambiance of a cozy cabin retreat.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261225205901 +0100" stop="20261225215900 +0100">
-    <title>Cozy Fireplace</title>
-    <desc>Enjoy this cozy crackling fireplace any time of day! Perfect for relaxing, studying, date night, dinner parties or family gatherings.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261225215901 +0100" stop="20261225225900 +0100">
-    <title>Cozy Fireplace</title>
-    <desc>Enjoy this cozy crackling fireplace any time of day! Perfect for relaxing, studying, date night, dinner parties or family gatherings.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261225225901 +0100" stop="20261225235900 +0100">
-    <title>Cozy Fireplace</title>
-    <desc>Enjoy this cozy crackling fireplace any time of day! Perfect for relaxing, studying, date night, dinner parties or family gatherings.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261225235901 +0100" stop="20261226005900 +0100">
-    <title>Cozy Fireplace</title>
-    <desc>Enjoy this cozy crackling fireplace any time of day! Perfect for relaxing, studying, date night, dinner parties or family gatherings.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261226005901 +0100" stop="20261226015900 +0100">
-    <title>Cozy Fireplace</title>
-    <desc>Enjoy this cozy crackling fireplace any time of day! Perfect for relaxing, studying, date night, dinner parties or family gatherings.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261226015901 +0100" stop="20261226025800 +0100">
-    <title>Cozy Fireplace</title>
-    <desc>Enjoy this cozy crackling fireplace any time of day! Perfect for relaxing, studying, date night, dinner parties or family gatherings.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261226025801 +0100" stop="20261226035800 +0100">
-    <title>Crackling Fireplace</title>
-    <desc>A warm addition to the holiday season, the fireplace adds a cozy glow to even the chilliest winter days; enjoying the peace and calm of sitting fireside.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261226035801 +0100" stop="20261226045800 +0100">
-    <title>Crackling Fireplace</title>
-    <desc>A warm addition to the holiday season, the fireplace adds a cozy glow to even the chilliest winter days; enjoying the peace and calm of sitting fireside.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261226045801 +0100" stop="20261226055800 +0100">
-    <title>Crackling Fireplace</title>
-    <desc>A warm addition to the holiday season, the fireplace adds a cozy glow to even the chilliest winter days; enjoying the peace and calm of sitting fireside.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261226055801 +0100" stop="20261226065800 +0100">
-    <title>Crackling Fireplace</title>
-    <desc>A warm addition to the holiday season, the fireplace adds a cozy glow to even the chilliest winter days; enjoying the peace and calm of sitting fireside.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261226065801 +0100" stop="20261226075800 +0100">
-    <title>Crackling Fireplace</title>
-    <desc>A warm addition to the holiday season, the fireplace adds a cozy glow to even the chilliest winter days; enjoying the peace and calm of sitting fireside.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261226075801 +0100" stop="20261226090000 +0100">
-    <title>Crackling Fireplace</title>
-    <desc>A warm addition to the holiday season, the fireplace adds a cozy glow to even the chilliest winter days; enjoying the peace and calm of sitting fireside.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261226090001 +0100" stop="20261226095900 +0100">
-    <title>Rustic Stone Fireplace</title>
-    <desc>Gather around a charming stone fireplace and enjoy the ambiance of a cozy cabin retreat.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261226095901 +0100" stop="20261226105900 +0100">
-    <title>Rustic Stone Fireplace</title>
-    <desc>Gather around a charming stone fireplace and enjoy the ambiance of a cozy cabin retreat.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261226105901 +0100" stop="20261226115900 +0100">
-    <title>Rustic Stone Fireplace</title>
-    <desc>Gather around a charming stone fireplace and enjoy the ambiance of a cozy cabin retreat.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261226115901 +0100" stop="20261226130000 +0100">
-    <title>Rustic Stone Fireplace</title>
-    <desc>Gather around a charming stone fireplace and enjoy the ambiance of a cozy cabin retreat.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261226130001 +0100" stop="20261226135900 +0100">
-    <title>Rustic Stone Fireplace</title>
-    <desc>Gather around a charming stone fireplace and enjoy the ambiance of a cozy cabin retreat.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261226135901 +0100" stop="20261226145900 +0100">
-    <title>Rustic Stone Fireplace</title>
-    <desc>Gather around a charming stone fireplace and enjoy the ambiance of a cozy cabin retreat.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261226145901 +0100" stop="20261226155900 +0100">
-    <title>Cozy Fireplace</title>
-    <desc>Enjoy this cozy crackling fireplace any time of day! Perfect for relaxing, studying, date night, dinner parties or family gatherings.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261226155901 +0100" stop="20261226165900 +0100">
-    <title>Cozy Fireplace</title>
-    <desc>Enjoy this cozy crackling fireplace any time of day! Perfect for relaxing, studying, date night, dinner parties or family gatherings.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261226165901 +0100" stop="20261226175900 +0100">
-    <title>Cozy Fireplace</title>
-    <desc>Enjoy this cozy crackling fireplace any time of day! Perfect for relaxing, studying, date night, dinner parties or family gatherings.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261226175901 +0100" stop="20261226185900 +0100">
-    <title>Cozy Fireplace</title>
-    <desc>Enjoy this cozy crackling fireplace any time of day! Perfect for relaxing, studying, date night, dinner parties or family gatherings.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261226185901 +0100" stop="20261226195900 +0100">
-    <title>Cozy Fireplace</title>
-    <desc>Enjoy this cozy crackling fireplace any time of day! Perfect for relaxing, studying, date night, dinner parties or family gatherings.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261226195901 +0100" stop="20261226205900 +0100">
-    <title>Cozy Fireplace</title>
-    <desc>Enjoy this cozy crackling fireplace any time of day! Perfect for relaxing, studying, date night, dinner parties or family gatherings.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261226205901 +0100" stop="20261226215900 +0100">
-    <title>Crackling Fireplace</title>
-    <desc>A warm addition to the holiday season, the fireplace adds a cozy glow to even the chilliest winter days; enjoying the peace and calm of sitting fireside.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261226215901 +0100" stop="20261226225900 +0100">
-    <title>Crackling Fireplace</title>
-    <desc>A warm addition to the holiday season, the fireplace adds a cozy glow to even the chilliest winter days; enjoying the peace and calm of sitting fireside.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261226225901 +0100" stop="20261226235900 +0100">
-    <title>Crackling Fireplace</title>
-    <desc>A warm addition to the holiday season, the fireplace adds a cozy glow to even the chilliest winter days; enjoying the peace and calm of sitting fireside.</desc>
-  </programme>
-  <programme channel="stingray-naturescape" start="20261226235901 +0100" stop="20261227005900 +0100">
-    <title>Crackling Fireplace</title>
-    <desc>A warm addition to the holiday season, the fireplace adds a cozy glow to even the chilliest winter days; enjoying the peace and calm of sitting fireside.</desc>
   </programme>
   <programme channel="vivir-con-perros" start="20261223000000 +0100" stop="20261223005959 +0100">
     <title>Vivir con perros</title>
@@ -62831,6 +62055,102 @@ secuestrado a su hermana de 13 años.</desc>
     <title>Emisión Cops En Espanol</title>
     <desc>Programación continua para Cops En Espanol.</desc>
   </programme>
+  <programme channel="qello-concerts-by-stingray" start="20261223000000 +0100" stop="20261223040000 +0100">
+    <title>Emisión Qello Concerts By Stingray</title>
+    <desc>Programación continua para Qello Concerts By Stingray.</desc>
+  </programme>
+  <programme channel="qello-concerts-by-stingray" start="20261223040000 +0100" stop="20261223080000 +0100">
+    <title>Emisión Qello Concerts By Stingray</title>
+    <desc>Programación continua para Qello Concerts By Stingray.</desc>
+  </programme>
+  <programme channel="qello-concerts-by-stingray" start="20261223080000 +0100" stop="20261223120000 +0100">
+    <title>Emisión Qello Concerts By Stingray</title>
+    <desc>Programación continua para Qello Concerts By Stingray.</desc>
+  </programme>
+  <programme channel="qello-concerts-by-stingray" start="20261223120000 +0100" stop="20261223160000 +0100">
+    <title>Emisión Qello Concerts By Stingray</title>
+    <desc>Programación continua para Qello Concerts By Stingray.</desc>
+  </programme>
+  <programme channel="qello-concerts-by-stingray" start="20261223160000 +0100" stop="20261223200000 +0100">
+    <title>Emisión Qello Concerts By Stingray</title>
+    <desc>Programación continua para Qello Concerts By Stingray.</desc>
+  </programme>
+  <programme channel="qello-concerts-by-stingray" start="20261223200000 +0100" stop="20261224000000 +0100">
+    <title>Emisión Qello Concerts By Stingray</title>
+    <desc>Programación continua para Qello Concerts By Stingray.</desc>
+  </programme>
+  <programme channel="qello-concerts-by-stingray" start="20261224000000 +0100" stop="20261224040000 +0100">
+    <title>Emisión Qello Concerts By Stingray</title>
+    <desc>Programación continua para Qello Concerts By Stingray.</desc>
+  </programme>
+  <programme channel="qello-concerts-by-stingray" start="20261224040000 +0100" stop="20261224080000 +0100">
+    <title>Emisión Qello Concerts By Stingray</title>
+    <desc>Programación continua para Qello Concerts By Stingray.</desc>
+  </programme>
+  <programme channel="qello-concerts-by-stingray" start="20261224080000 +0100" stop="20261224120000 +0100">
+    <title>Emisión Qello Concerts By Stingray</title>
+    <desc>Programación continua para Qello Concerts By Stingray.</desc>
+  </programme>
+  <programme channel="qello-concerts-by-stingray" start="20261224120000 +0100" stop="20261224160000 +0100">
+    <title>Emisión Qello Concerts By Stingray</title>
+    <desc>Programación continua para Qello Concerts By Stingray.</desc>
+  </programme>
+  <programme channel="qello-concerts-by-stingray" start="20261224160000 +0100" stop="20261224200000 +0100">
+    <title>Emisión Qello Concerts By Stingray</title>
+    <desc>Programación continua para Qello Concerts By Stingray.</desc>
+  </programme>
+  <programme channel="qello-concerts-by-stingray" start="20261224200000 +0100" stop="20261225000000 +0100">
+    <title>Emisión Qello Concerts By Stingray</title>
+    <desc>Programación continua para Qello Concerts By Stingray.</desc>
+  </programme>
+  <programme channel="qello-concerts-by-stingray" start="20261225000000 +0100" stop="20261225040000 +0100">
+    <title>Emisión Qello Concerts By Stingray</title>
+    <desc>Programación continua para Qello Concerts By Stingray.</desc>
+  </programme>
+  <programme channel="qello-concerts-by-stingray" start="20261225040000 +0100" stop="20261225080000 +0100">
+    <title>Emisión Qello Concerts By Stingray</title>
+    <desc>Programación continua para Qello Concerts By Stingray.</desc>
+  </programme>
+  <programme channel="qello-concerts-by-stingray" start="20261225080000 +0100" stop="20261225120000 +0100">
+    <title>Emisión Qello Concerts By Stingray</title>
+    <desc>Programación continua para Qello Concerts By Stingray.</desc>
+  </programme>
+  <programme channel="qello-concerts-by-stingray" start="20261225120000 +0100" stop="20261225160000 +0100">
+    <title>Emisión Qello Concerts By Stingray</title>
+    <desc>Programación continua para Qello Concerts By Stingray.</desc>
+  </programme>
+  <programme channel="qello-concerts-by-stingray" start="20261225160000 +0100" stop="20261225200000 +0100">
+    <title>Emisión Qello Concerts By Stingray</title>
+    <desc>Programación continua para Qello Concerts By Stingray.</desc>
+  </programme>
+  <programme channel="qello-concerts-by-stingray" start="20261225200000 +0100" stop="20261226000000 +0100">
+    <title>Emisión Qello Concerts By Stingray</title>
+    <desc>Programación continua para Qello Concerts By Stingray.</desc>
+  </programme>
+  <programme channel="qello-concerts-by-stingray" start="20261226000000 +0100" stop="20261226040000 +0100">
+    <title>Emisión Qello Concerts By Stingray</title>
+    <desc>Programación continua para Qello Concerts By Stingray.</desc>
+  </programme>
+  <programme channel="qello-concerts-by-stingray" start="20261226040000 +0100" stop="20261226080000 +0100">
+    <title>Emisión Qello Concerts By Stingray</title>
+    <desc>Programación continua para Qello Concerts By Stingray.</desc>
+  </programme>
+  <programme channel="qello-concerts-by-stingray" start="20261226080000 +0100" stop="20261226120000 +0100">
+    <title>Emisión Qello Concerts By Stingray</title>
+    <desc>Programación continua para Qello Concerts By Stingray.</desc>
+  </programme>
+  <programme channel="qello-concerts-by-stingray" start="20261226120000 +0100" stop="20261226160000 +0100">
+    <title>Emisión Qello Concerts By Stingray</title>
+    <desc>Programación continua para Qello Concerts By Stingray.</desc>
+  </programme>
+  <programme channel="qello-concerts-by-stingray" start="20261226160000 +0100" stop="20261226200000 +0100">
+    <title>Emisión Qello Concerts By Stingray</title>
+    <desc>Programación continua para Qello Concerts By Stingray.</desc>
+  </programme>
+  <programme channel="qello-concerts-by-stingray" start="20261226200000 +0100" stop="20261227000000 +0100">
+    <title>Emisión Qello Concerts By Stingray</title>
+    <desc>Programación continua para Qello Concerts By Stingray.</desc>
+  </programme>
   <programme channel="stingray-hit-list" start="20261223000000 +0100" stop="20261223040000 +0100">
     <title>Emisión Stingray Hit List</title>
     <desc>Programación continua para Stingray Hit List.</desc>
@@ -62926,6 +62246,102 @@ secuestrado a su hermana de 13 años.</desc>
   <programme channel="stingray-hit-list" start="20261226200000 +0100" stop="20261227000000 +0100">
     <title>Emisión Stingray Hit List</title>
     <desc>Programación continua para Stingray Hit List.</desc>
+  </programme>
+  <programme channel="stingray-naturescape" start="20261223000000 +0100" stop="20261223040000 +0100">
+    <title>Emisión Stingray Naturescape</title>
+    <desc>Programación continua para Stingray Naturescape.</desc>
+  </programme>
+  <programme channel="stingray-naturescape" start="20261223040000 +0100" stop="20261223080000 +0100">
+    <title>Emisión Stingray Naturescape</title>
+    <desc>Programación continua para Stingray Naturescape.</desc>
+  </programme>
+  <programme channel="stingray-naturescape" start="20261223080000 +0100" stop="20261223120000 +0100">
+    <title>Emisión Stingray Naturescape</title>
+    <desc>Programación continua para Stingray Naturescape.</desc>
+  </programme>
+  <programme channel="stingray-naturescape" start="20261223120000 +0100" stop="20261223160000 +0100">
+    <title>Emisión Stingray Naturescape</title>
+    <desc>Programación continua para Stingray Naturescape.</desc>
+  </programme>
+  <programme channel="stingray-naturescape" start="20261223160000 +0100" stop="20261223200000 +0100">
+    <title>Emisión Stingray Naturescape</title>
+    <desc>Programación continua para Stingray Naturescape.</desc>
+  </programme>
+  <programme channel="stingray-naturescape" start="20261223200000 +0100" stop="20261224000000 +0100">
+    <title>Emisión Stingray Naturescape</title>
+    <desc>Programación continua para Stingray Naturescape.</desc>
+  </programme>
+  <programme channel="stingray-naturescape" start="20261224000000 +0100" stop="20261224040000 +0100">
+    <title>Emisión Stingray Naturescape</title>
+    <desc>Programación continua para Stingray Naturescape.</desc>
+  </programme>
+  <programme channel="stingray-naturescape" start="20261224040000 +0100" stop="20261224080000 +0100">
+    <title>Emisión Stingray Naturescape</title>
+    <desc>Programación continua para Stingray Naturescape.</desc>
+  </programme>
+  <programme channel="stingray-naturescape" start="20261224080000 +0100" stop="20261224120000 +0100">
+    <title>Emisión Stingray Naturescape</title>
+    <desc>Programación continua para Stingray Naturescape.</desc>
+  </programme>
+  <programme channel="stingray-naturescape" start="20261224120000 +0100" stop="20261224160000 +0100">
+    <title>Emisión Stingray Naturescape</title>
+    <desc>Programación continua para Stingray Naturescape.</desc>
+  </programme>
+  <programme channel="stingray-naturescape" start="20261224160000 +0100" stop="20261224200000 +0100">
+    <title>Emisión Stingray Naturescape</title>
+    <desc>Programación continua para Stingray Naturescape.</desc>
+  </programme>
+  <programme channel="stingray-naturescape" start="20261224200000 +0100" stop="20261225000000 +0100">
+    <title>Emisión Stingray Naturescape</title>
+    <desc>Programación continua para Stingray Naturescape.</desc>
+  </programme>
+  <programme channel="stingray-naturescape" start="20261225000000 +0100" stop="20261225040000 +0100">
+    <title>Emisión Stingray Naturescape</title>
+    <desc>Programación continua para Stingray Naturescape.</desc>
+  </programme>
+  <programme channel="stingray-naturescape" start="20261225040000 +0100" stop="20261225080000 +0100">
+    <title>Emisión Stingray Naturescape</title>
+    <desc>Programación continua para Stingray Naturescape.</desc>
+  </programme>
+  <programme channel="stingray-naturescape" start="20261225080000 +0100" stop="20261225120000 +0100">
+    <title>Emisión Stingray Naturescape</title>
+    <desc>Programación continua para Stingray Naturescape.</desc>
+  </programme>
+  <programme channel="stingray-naturescape" start="20261225120000 +0100" stop="20261225160000 +0100">
+    <title>Emisión Stingray Naturescape</title>
+    <desc>Programación continua para Stingray Naturescape.</desc>
+  </programme>
+  <programme channel="stingray-naturescape" start="20261225160000 +0100" stop="20261225200000 +0100">
+    <title>Emisión Stingray Naturescape</title>
+    <desc>Programación continua para Stingray Naturescape.</desc>
+  </programme>
+  <programme channel="stingray-naturescape" start="20261225200000 +0100" stop="20261226000000 +0100">
+    <title>Emisión Stingray Naturescape</title>
+    <desc>Programación continua para Stingray Naturescape.</desc>
+  </programme>
+  <programme channel="stingray-naturescape" start="20261226000000 +0100" stop="20261226040000 +0100">
+    <title>Emisión Stingray Naturescape</title>
+    <desc>Programación continua para Stingray Naturescape.</desc>
+  </programme>
+  <programme channel="stingray-naturescape" start="20261226040000 +0100" stop="20261226080000 +0100">
+    <title>Emisión Stingray Naturescape</title>
+    <desc>Programación continua para Stingray Naturescape.</desc>
+  </programme>
+  <programme channel="stingray-naturescape" start="20261226080000 +0100" stop="20261226120000 +0100">
+    <title>Emisión Stingray Naturescape</title>
+    <desc>Programación continua para Stingray Naturescape.</desc>
+  </programme>
+  <programme channel="stingray-naturescape" start="20261226120000 +0100" stop="20261226160000 +0100">
+    <title>Emisión Stingray Naturescape</title>
+    <desc>Programación continua para Stingray Naturescape.</desc>
+  </programme>
+  <programme channel="stingray-naturescape" start="20261226160000 +0100" stop="20261226200000 +0100">
+    <title>Emisión Stingray Naturescape</title>
+    <desc>Programación continua para Stingray Naturescape.</desc>
+  </programme>
+  <programme channel="stingray-naturescape" start="20261226200000 +0100" stop="20261227000000 +0100">
+    <title>Emisión Stingray Naturescape</title>
+    <desc>Programación continua para Stingray Naturescape.</desc>
   </programme>
   <programme channel="red-bull-tv-es" start="20261223000000 +0100" stop="20261223040000 +0100">
     <title>Emisión Red Bull Tv Es</title>
