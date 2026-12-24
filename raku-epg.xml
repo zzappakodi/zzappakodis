@@ -1652,6 +1652,390 @@
     <title>Tête à tête</title>
     <desc>An interview with a personality from the world of economics, politics, culture or diplomacy.</desc>
   </programme>
+  <programme channel="france-24-en" start="20261227010001 +0100" stop="20261227011500 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227011501 +0100" stop="20261227012100 +0100">
+    <title>The Observers</title>
+    <desc>Photos, videos and personal accounts from our Observers, checked by France 24 journalists</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227012101 +0100" stop="20261227013000 +0100">
+    <title>Focus</title>
+    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227013001 +0100" stop="20261227014500 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227014501 +0100" stop="20261227020000 +0100">
+    <title>Arts24</title>
+    <desc>Daily international culture news from the world's art, food and fashion capital, Paris.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227020001 +0100" stop="20261227021100 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227021101 +0100" stop="20261227023000 +0100">
+    <title>Paris des Arts</title>
+    <desc>See Paris through the eyes of an artist for a cultural insight into their favourite haunts</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227023001 +0100" stop="20261227024300 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227024301 +0100" stop="20261227030000 +0100">
+    <title>French Connections Plus</title>
+    <desc>A quirky insider's guide to understanding France and the French, from the ridiculous to the sublime.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227030001 +0100" stop="20261227031500 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227031501 +0100" stop="20261227033000 +0100">
+    <title>People And Profit</title>
+    <desc>Going beyond the corporate jargon to break down major business stories to see how they affect our lives</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227033001 +0100" stop="20261227034600 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227034601 +0100" stop="20261227040000 +0100">
+    <title>The 51 Percent</title>
+    <desc>A programme about the women reshaping our world.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227040001 +0100" stop="20261227041500 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227041501 +0100" stop="20261227043000 +0100">
+    <title>Reporters</title>
+    <desc>International in-depth reports from the France 24 teams and senior reporters around the world.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227043001 +0100" stop="20261227044500 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227044501 +0100" stop="20261227045100 +0100">
+    <title>The Observers</title>
+    <desc>Photos, videos and personal accounts from our Observers, checked by France 24 journalists</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227045101 +0100" stop="20261227050000 +0100">
+    <title>Focus</title>
+    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227050001 +0100" stop="20261227051500 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227051501 +0100" stop="20261227053000 +0100">
+    <title>France In Focus</title>
+    <desc>An in-depth look at the political and social events shaping France.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227053001 +0100" stop="20261227054400 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227054401 +0100" stop="20261227060000 +0100">
+    <title>Arts24</title>
+    <desc>Daily international culture news from the world's art, food and fashion capital, Paris.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227060001 +0100" stop="20261227061400 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227061401 +0100" stop="20261227063000 +0100">
+    <title>Talking Europe</title>
+    <desc>Politicians, activists and researchers debate the issues facing the EU and an interview a special guest</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227063001 +0100" stop="20261227064400 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227064401 +0100" stop="20261227065100 +0100">
+    <title>Sports</title>
+    <desc>A summary of world sports news of the day, both on and off the pitch.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227065101 +0100" stop="20261227070000 +0100">
+    <title>Focus</title>
+    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227070001 +0100" stop="20261227071600 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227071601 +0100" stop="20261227072300 +0100">
+    <title>French Connections</title>
+    <desc>A quirky, insider's guide to understanding France and the French, from the sublime to the ridiculous.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227072301 +0100" stop="20261227073000 +0100">
+    <title>The Observers</title>
+    <desc>Photos, videos and personal accounts from our Observers, checked by France 24 journalists</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227073001 +0100" stop="20261227074600 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227074601 +0100" stop="20261227075200 +0100">
+    <title>Sports</title>
+    <desc>A summary of world sports news of the day, both on and off the pitch.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227075201 +0100" stop="20261227080000 +0100">
+    <title>Entre Nous</title>
+    <desc>From social norms, to what is making headlines in France, join us for an in-depth look at society.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227080001 +0100" stop="20261227081600 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227081601 +0100" stop="20261227083000 +0100">
+    <title>Arts24</title>
+    <desc>Daily international culture news from the world's art, food and fashion capital, Paris.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227083001 +0100" stop="20261227084600 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227084601 +0100" stop="20261227085200 +0100">
+    <title>Focus</title>
+    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227085201 +0100" stop="20261227090000 +0100">
+    <title>Sports</title>
+    <desc>A summary of world sports news of the day, both on and off the pitch.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227090001 +0100" stop="20261227093000 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227093001 +0100" stop="20261227100000 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227100001 +0100" stop="20261227101400 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227101401 +0100" stop="20261227102100 +0100">
+    <title>Sports</title>
+    <desc>A summary of world sports news of the day, both on and off the pitch.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227102101 +0100" stop="20261227103000 +0100">
+    <title>Focus</title>
+    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227103001 +0100" stop="20261227104500 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227104501 +0100" stop="20261227110000 +0100">
+    <title>Reporters</title>
+    <desc>International in-depth reports from the France 24 teams and senior reporters around the world.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227110001 +0100" stop="20261227111500 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227111501 +0100" stop="20261227113000 +0100">
+    <title>Talking Europe</title>
+    <desc>Politicians, activists and researchers debate the issues facing the EU and an interview a special guest</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227113001 +0100" stop="20261227114400 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227114401 +0100" stop="20261227120000 +0100">
+    <title>Talking Europe</title>
+    <desc>Politicians, activists and researchers debate the issues facing the EU and an interview a special guest</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227120001 +0100" stop="20261227121500 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227121501 +0100" stop="20261227123000 +0100">
+    <title>Arts24</title>
+    <desc>Daily international culture news from the world's art, food and fashion capital, Paris.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227123001 +0100" stop="20261227124500 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227124501 +0100" stop="20261227125200 +0100">
+    <title>Sports</title>
+    <desc>A summary of world sports news of the day, both on and off the pitch.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227125201 +0100" stop="20261227130000 +0100">
+    <title>Focus</title>
+    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227130001 +0100" stop="20261227133000 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227133001 +0100" stop="20261227140000 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227140001 +0100" stop="20261227141200 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227141201 +0100" stop="20261227143000 +0100">
+    <title>Paris des Arts</title>
+    <desc>See Paris through the eyes of an artist for a cultural insight into their favourite haunts</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227143001 +0100" stop="20261227144100 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227144101 +0100" stop="20261227145300 +0100">
+    <title>Tête à tête</title>
+    <desc>An interview with a personality from the world of economics, politics, culture or diplomacy.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227145301 +0100" stop="20261227150000 +0100">
+    <title>Made in France24</title>
+    <desc>All things France, explained by the @FRANCE 24 English teams!</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227150001 +0100" stop="20261227151500 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227151501 +0100" stop="20261227153000 +0100">
+    <title>People And Profit</title>
+    <desc>Going beyond the corporate jargon to break down major business stories to see how they affect our lives</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227153001 +0100" stop="20261227154600 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227154601 +0100" stop="20261227160000 +0100">
+    <title>Reporters</title>
+    <desc>International in-depth reports from the France 24 teams and senior reporters around the world.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227160001 +0100" stop="20261227161500 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227161501 +0100" stop="20261227162100 +0100">
+    <title>The Observers</title>
+    <desc>Photos, videos and personal accounts from our Observers, checked by France 24 journalists</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227162101 +0100" stop="20261227163000 +0100">
+    <title>Focus</title>
+    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227163001 +0100" stop="20261227164600 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227164601 +0100" stop="20261227170000 +0100">
+    <title>Arts24</title>
+    <desc>Daily international culture news from the world's art, food and fashion capital, Paris.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227170001 +0100" stop="20261227171500 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227171501 +0100" stop="20261227173000 +0100">
+    <title>Talking Europe</title>
+    <desc>Politicians, activists and researchers debate the issues facing the EU and an interview a special guest</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227173001 +0100" stop="20261227174400 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227174401 +0100" stop="20261227180000 +0100">
+    <title>Talking Europe</title>
+    <desc>Politicians, activists and researchers debate the issues facing the EU and an interview a special guest</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227180001 +0100" stop="20261227183000 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227183001 +0100" stop="20261227190000 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227190001 +0100" stop="20261227191500 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227191501 +0100" stop="20261227193000 +0100">
+    <title>Entr</title>
+    <desc>ENTR, a unique show made by young journalists from all over Europe</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227193001 +0100" stop="20261227194600 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227194601 +0100" stop="20261227200000 +0100">
+    <title>People And Profit</title>
+    <desc>Going beyond the corporate jargon to break down major business stories to see how they affect our lives</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227200001 +0100" stop="20261227203000 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227203001 +0100" stop="20261227210000 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227210001 +0100" stop="20261227211500 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227211501 +0100" stop="20261227213000 +0100">
+    <title>France In Focus</title>
+    <desc>An in-depth look at the political and social events shaping France.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227213001 +0100" stop="20261227214500 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227214501 +0100" stop="20261227215100 +0100">
+    <title>The Observers</title>
+    <desc>Photos, videos and personal accounts from our Observers, checked by France 24 journalists</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227215101 +0100" stop="20261227220000 +0100">
+    <title>Focus</title>
+    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227220001 +0100" stop="20261227221000 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227221001 +0100" stop="20261227223000 +0100">
+    <title>Revisited</title>
+    <desc>France 24 returns to places which featured in the news to see how local people are rebuilding their lives.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227223001 +0100" stop="20261227224000 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227224001 +0100" stop="20261227225200 +0100">
+    <title>Tête à tête</title>
+    <desc>An interview with a personality from the world of economics, politics, culture or diplomacy.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227225201 +0100" stop="20261227230000 +0100">
+    <title>Made in France24</title>
+    <desc>All things France, explained by the @FRANCE 24 English teams!</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227230001 +0100" stop="20261227231500 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227231501 +0100" stop="20261227233000 +0100">
+    <title>French Connections Plus</title>
+    <desc>A quirky insider's guide to understanding France and the French, from the ridiculous to the sublime.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227233001 +0100" stop="20261227234500 +0100">
+    <title>News</title>
+    <desc>An international news bulletin, presented live from the newsroom.</desc>
+  </programme>
+  <programme channel="france-24-en" start="20261227234501 +0100" stop="20261228000000 +0100">
+    <title>Arts24</title>
+    <desc>Daily international culture news from the world's art, food and fashion capital, Paris.</desc>
+  </programme>
   <programme channel="el-pais" start="20261224000000 +0100" stop="20261224005959 +0100">
     <title>El País</title>
   </programme>
@@ -13873,12 +14257,12 @@
     <sub-title>Memoria Negra</sub-title>
     <desc>La madrugada del 14 de marzo de 1986 unos gritos despertaron a los vecinos de la Vía Sindicato de Palma.</desc>
   </programme>
-  <programme channel="todo-crimen" start="20261226054401 +0100" stop="20261226062838 +0100">
+  <programme channel="todo-crimen" start="20261226054401 +0100" stop="20261226062839 +0100">
     <title>S01 : E01 Memoria Negra - Memoria Negra</title>
     <sub-title>Memoria Negra</sub-title>
     <desc>En septiembre de 1996 el radiólogo alemán Rudgerer Oyntzen asesinó, durante unas vacaciones en Mallorca, a sus dos hijos, de 6 y 8 años, mediante una inyección letal. Un crimen minuciosamente planificado por Oyntzen, quién llego a escribir un diario detallando los últimos minutos de vida de sus hijos.</desc>
   </programme>
-  <programme channel="todo-crimen" start="20261226062839 +0100" stop="20261226071317 +0100">
+  <programme channel="todo-crimen" start="20261226062840 +0100" stop="20261226071317 +0100">
     <title>S01 : E01 Memoria Negra - Memoria Negra</title>
     <sub-title>Memoria Negra</sub-title>
     <desc>En septiembre de 1996 el radiólogo alemán Rudgerer Oyntzen asesinó, durante unas vacaciones en Mallorca, a sus dos hijos, de 6 y 8 años, mediante una inyección letal. Un crimen minuciosamente planificado por Oyntzen, quién llego a escribir un diario detallando los últimos minutos de vida de sus hijos.</desc>
@@ -14083,7 +14467,7 @@
     <sub-title>Memoria Negra</sub-title>
     <desc>En la Policía Local de Ciutadella se recibiría un sorprendente aviso, una mujer se había ahogado en un jacuzzi situado en una nave del polígono industrial de la ciudad.</desc>
   </programme>
-  <programme channel="todo-crimen" start="20261227231939 +0100" stop="20261228002255 +0100">
+  <programme channel="todo-crimen" start="20261227231939 +0100" stop="20261228002256 +0100">
     <title>S02 : E08 Memoria Negra - Memoria Negra</title>
     <sub-title>Memoria Negra</sub-title>
     <desc>La noche del 22 de noviembre de 1964 un joven sueco regresó muy preocupado al apartamento del ibicenco barrio de Els Molins donde residía junto a su madre.</desc>
@@ -59697,136 +60081,136 @@ Open</desc>
     <title>Deadly Virtues: Love.Honour.Obey</title>
     <desc>A stranger breaks into the house of a couple, ties up the husband and, having a whole weekend at his hand, plays a slow game with the woman, a game of threats, fear, obedience - and intimacy.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261225210513 +0100" stop="20261225230801 +0100">
-    <title>SAGA: La maldición de la sombra</title>
-    <desc>Un grupo formado por una elfa, un hombre y un orco emprenderán una aventura para evitar que una orden secreta lleve al mundo de Saga a la oscuridad.</desc>
+  <programme channel="dark-matter-es-new" start="20261225210513 +0100" stop="20261225230621 +0100">
+    <title>Sons of Liberty</title>
+    <desc>An elite team of scientists and soldiers unite to thwart a terrorist plot to detonate a nuclear weapon along the Gulf Coast.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261225230802 +0100" stop="20261226005820 +0100">
+  <programme channel="dark-matter-es-new" start="20261225230622 +0100" stop="20261226005639 +0100">
     <title>Dirty Shield</title>
     <desc>Detective Ricardo Colletti's personal life is turned upside down when his wife is raped by members of a notorious street gang. When two of the gang members are found dead, Internal Affairs Bureau makes a bold move to catch their suspect.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261226005821 +0100" stop="20261226024820 +0100">
+  <programme channel="dark-matter-es-new" start="20261226005640 +0100" stop="20261226024640 +0100">
     <title>Vixen</title>
     <desc>Una hermosa pero mortífera mujer policía china debe formar equipo con un pícaro y apuesto agente de la Interpol para luchar contra los terroristas que se han apoderado del edificio más alto del mundo.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261226024821 +0100" stop="20261226043509 +0100">
+  <programme channel="dark-matter-es-new" start="20261226024641 +0100" stop="20261226025612 +0100">
+    <title>Chain Letter</title>
+    <desc>Six friends receive a mysterious chain letter via text and email from a maniac who hunts down those who delete the message. Who knew they should take the threats in the chain letter seriously or that their favorite technologies could help track and kill them? This maniacal game pits friend against friend as they try to escape the impossible. Break the chain, lose a life.</desc>
+  </programme>
+  <programme channel="dark-matter-es-new" start="20261226025613 +0100" stop="20261226044301 +0100">
     <title>Horror Express</title>
     <desc>In 1906, in China, a British anthropologist discovers a frozen prehistoric creature and must transport it to Europe by train.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261226043510 +0100" stop="20261226062530 +0100">
+  <programme channel="dark-matter-es-new" start="20261226044302 +0100" stop="20261226063321 +0100">
     <title>The Stranger</title>
     <desc>An investigator from the War Crimes Commission travels to Connecticut to find an infamous Nazi.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261226062531 +0100" stop="20261226082350 +0100">
+  <programme channel="dark-matter-es-new" start="20261226063322 +0100" stop="20261226083142 +0100">
     <title>The Devil And Leroy Bassett</title>
     <desc>Leroy Bassett and his dim-witted brothers go on the lam after freeing their friend Keema from jail.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261226082351 +0100" stop="20261226083322 +0100">
+  <programme channel="dark-matter-es-new" start="20261226083143 +0100" stop="20261226084114 +0100">
     <title>Chain Letter</title>
     <desc>Six friends receive a mysterious chain letter via text and email from a maniac who hunts down those who delete the message. Who knew they should take the threats in the chain letter seriously or that their favorite technologies could help track and kill them? This maniacal game pits friend against friend as they try to escape the impossible. Break the chain, lose a life.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261226083323 +0100" stop="20261226085353 +0100">
-    <title>2 Palomas</title>
-    <desc>Un agente inmobiliario amoral y grasiento es presa de una de sus victimas, que se muda silenciosamente a su apartamento y, sin ser visto, comienza una deliciosa y maliciosa campana de venganza. Two Pigeons es una comedia negra con una vena siniestra.</desc>
-  </programme>
-  <programme channel="dark-matter-es-new" start="20261226085354 +0100" stop="20261226095727 +0100">
-    <title>Lake Nowhere</title>
-    <desc>From the vaults of the golden age of slasher films comes LAKE NOWHERE, a raucous, bloody romp which resurrects the thrill of gory midnight movies for an hour-long plunge into the depths of horror. Inspired by the dusty days of VHS, LAKE NOWHERE is preceded by original trailers &amp; commercials, replicating the experience of watching a long lost bootleg tape.</desc>
-  </programme>
-  <programme channel="dark-matter-es-new" start="20261226095728 +0100" stop="20261226100659 +0100">
-    <title>Chain Letter</title>
-    <desc>Six friends receive a mysterious chain letter via text and email from a maniac who hunts down those who delete the message. Who knew they should take the threats in the chain letter seriously or that their favorite technologies could help track and kill them? This maniacal game pits friend against friend as they try to escape the impossible. Break the chain, lose a life.</desc>
-  </programme>
-  <programme channel="dark-matter-es-new" start="20261226100700 +0100" stop="20261226111850 +0100">
+  <programme channel="dark-matter-es-new" start="20261226084115 +0100" stop="20261226095305 +0100">
     <title>Family Covenant</title>
     <desc>A band goes into the woods looking for inspiration and get picked off one by one.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261226111851 +0100" stop="20261226131710 +0100">
-    <title>The Devil And Leroy Bassett</title>
-    <desc>Leroy Bassett and his dim-witted brothers go on the lam after freeing their friend Keema from jail.</desc>
+  <programme channel="dark-matter-es-new" start="20261226095306 +0100" stop="20261226105638 +0100">
+    <title>Lake Nowhere</title>
+    <desc>From the vaults of the golden age of slasher films comes LAKE NOWHERE, a raucous, bloody romp which resurrects the thrill of gory midnight movies for an hour-long plunge into the depths of horror. Inspired by the dusty days of VHS, LAKE NOWHERE is preceded by original trailers &amp; commercials, replicating the experience of watching a long lost bootleg tape.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261226131711 +0100" stop="20261226150923 +0100">
-    <title>Dark Soul</title>
-    <desc>A mysterious American, Chandler, appears in an Asian city, searching for a missing person. A police commander assigns a local contact, Dickson Lee, to shadow this stranger. The mismatched couple must navigate the dangerous world of an international organ smuggling syndicate. Chandler and Lee have to rely on all their courage and strength to solve a deadly mystery, and finally deliver the criminals to justice.</desc>
-  </programme>
-  <programme channel="dark-matter-es-new" start="20261226150924 +0100" stop="20261226165358 +0100">
-    <title>Cub</title>
-    <desc>A camping trip turns into a carnage for a troop of cub scouts as a killer stalks them with deadly traps.</desc>
-  </programme>
-  <programme channel="dark-matter-es-new" start="20261226165359 +0100" stop="20261226184239 +0100">
-    <title>Asylum Seekers</title>
-    <desc>A freewheeling demented comedy about the modern world, in which six people, fed up with the abuse they suffer in their normal lives, seek asylum ... as inmates of a mental institution. The only problem is, there's just one bed available.</desc>
-  </programme>
-  <programme channel="dark-matter-es-new" start="20261226184240 +0100" stop="20261226205339 +0100">
-    <title>El caballero de las sombras</title>
-    <desc>Todas las adolescentes del pueblo han desaparecido. Para resolver el misterio, el detective Fei se une al cazador de demonios Pu Songling, cuyos poderes le permiten invocar cadenas con forma de tentáculos con los que atrapa a los monstruos.</desc>
-  </programme>
-  <programme channel="dark-matter-es-new" start="20261226205340 +0100" stop="20261226223555 +0100">
-    <title>Las Escrituras de la Muerte</title>
-    <desc>Shannon es la encargada de restaurar una mansion victoriana. Las renovaciones van perfectamente hasta que el jefe del banco local es encontrado muerto.</desc>
-  </programme>
-  <programme channel="dark-matter-es-new" start="20261226223556 +0100" stop="20261227002416 +0100">
-    <title>End of the World</title>
-    <desc>After witnessing a man's death in a bizarre accident, Father Pergado goes on a spiritual retreat, where he encounters his alien double bent on world conquest.</desc>
-  </programme>
-  <programme channel="dark-matter-es-new" start="20261227002417 +0100" stop="20261227020845 +0100">
-    <title>The Bushwhacker</title>
-    <desc>A crazy mountain-man shoots down a small passenger plane. He then proceeds to stalk, torture and kill the survivors.</desc>
-  </programme>
-  <programme channel="dark-matter-es-new" start="20261227020846 +0100" stop="20261227022916 +0100">
+  <programme channel="dark-matter-es-new" start="20261226105639 +0100" stop="20261226111710 +0100">
     <title>2 Palomas</title>
     <desc>Un agente inmobiliario amoral y grasiento es presa de una de sus victimas, que se muda silenciosamente a su apartamento y, sin ser visto, comienza una deliciosa y maliciosa campana de venganza. Two Pigeons es una comedia negra con una vena siniestra.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261227022917 +0100" stop="20261227044954 +0100">
+  <programme channel="dark-matter-es-new" start="20261226111711 +0100" stop="20261226131530 +0100">
+    <title>The Devil And Leroy Bassett</title>
+    <desc>Leroy Bassett and his dim-witted brothers go on the lam after freeing their friend Keema from jail.</desc>
+  </programme>
+  <programme channel="dark-matter-es-new" start="20261226131531 +0100" stop="20261226150743 +0100">
+    <title>Dark Soul</title>
+    <desc>A mysterious American, Chandler, appears in an Asian city, searching for a missing person. A police commander assigns a local contact, Dickson Lee, to shadow this stranger. The mismatched couple must navigate the dangerous world of an international organ smuggling syndicate. Chandler and Lee have to rely on all their courage and strength to solve a deadly mystery, and finally deliver the criminals to justice.</desc>
+  </programme>
+  <programme channel="dark-matter-es-new" start="20261226150744 +0100" stop="20261226165218 +0100">
+    <title>Cub</title>
+    <desc>A camping trip turns into a carnage for a troop of cub scouts as a killer stalks them with deadly traps.</desc>
+  </programme>
+  <programme channel="dark-matter-es-new" start="20261226165219 +0100" stop="20261226190318 +0100">
+    <title>El caballero de las sombras</title>
+    <desc>Todas las adolescentes del pueblo han desaparecido. Para resolver el misterio, el detective Fei se une al cazador de demonios Pu Songling, cuyos poderes le permiten invocar cadenas con forma de tentáculos con los que atrapa a los monstruos.</desc>
+  </programme>
+  <programme channel="dark-matter-es-new" start="20261226190319 +0100" stop="20261226204533 +0100">
+    <title>Las Escrituras de la Muerte</title>
+    <desc>Shannon es la encargada de restaurar una mansion victoriana. Las renovaciones van perfectamente hasta que el jefe del banco local es encontrado muerto.</desc>
+  </programme>
+  <programme channel="dark-matter-es-new" start="20261226204534 +0100" stop="20261226223415 +0100">
+    <title>Asylum Seekers</title>
+    <desc>A freewheeling demented comedy about the modern world, in which six people, fed up with the abuse they suffer in their normal lives, seek asylum ... as inmates of a mental institution. The only problem is, there's just one bed available.</desc>
+  </programme>
+  <programme channel="dark-matter-es-new" start="20261226223416 +0100" stop="20261227002236 +0100">
+    <title>End of the World</title>
+    <desc>After witnessing a man's death in a bizarre accident, Father Pergado goes on a spiritual retreat, where he encounters his alien double bent on world conquest.</desc>
+  </programme>
+  <programme channel="dark-matter-es-new" start="20261227002237 +0100" stop="20261227020704 +0100">
+    <title>The Bushwhacker</title>
+    <desc>A crazy mountain-man shoots down a small passenger plane. He then proceeds to stalk, torture and kill the survivors.</desc>
+  </programme>
+  <programme channel="dark-matter-es-new" start="20261227020705 +0100" stop="20261227022736 +0100">
+    <title>2 Palomas</title>
+    <desc>Un agente inmobiliario amoral y grasiento es presa de una de sus victimas, que se muda silenciosamente a su apartamento y, sin ser visto, comienza una deliciosa y maliciosa campana de venganza. Two Pigeons es una comedia negra con una vena siniestra.</desc>
+  </programme>
+  <programme channel="dark-matter-es-new" start="20261227022737 +0100" stop="20261227044814 +0100">
     <title>Head Cases: Serial Killers in the Delaware Valley</title>
     <desc>Serial killer Wayne Montgomery committed 41 murders between 1979 and 2007, leaving behind an extensive library of his life's work. Now, a new generation carries on Wayne's legacy in a terrifying world where rules do not apply. Take a trip through the mind of one of history's most prolific serial killers - and his devoted followers who are out for blood.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261227044955 +0100" stop="20261227062127 +0100">
+  <programme channel="dark-matter-es-new" start="20261227044815 +0100" stop="20261227061947 +0100">
     <title>Billy The Kid Versus Dracula</title>
     <desc>Dracula travels to the American West, intent on making a beautiful ranch owner his next victim. Her fiance, outlaw Billy the Kid, finds out about it and rushes to save her.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261227062128 +0100" stop="20261227080641 +0100">
+  <programme channel="dark-matter-es-new" start="20261227061948 +0100" stop="20261227080500 +0100">
     <title>Vampire Circus</title>
     <desc>As the plague sweeps the countryside, a quarantined village is visited by a mysterious traveling circus. Soon, young children begin to disappear, and the locals suspect the circus troupe might be hiding a horrifying secret.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261227080642 +0100" stop="20261227095912 +0100">
+  <programme channel="dark-matter-es-new" start="20261227080501 +0100" stop="20261227095732 +0100">
     <title>Psychomania - (aka The Death Wheelers)</title>
     <desc>A gang of young people call themselves the Living Dead. They terrorize the population from their small town. After an agreement with the devil, if they kill themselves firmly believing in it, they will survive and gain eternal life. Following their leader, they commit suicide one after the other, but things don't necessarily turn out as expected.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261227095913 +0100" stop="20261227114408 +0100">
+  <programme channel="dark-matter-es-new" start="20261227095733 +0100" stop="20261227114227 +0100">
     <title>Trench 11</title>
     <desc>En los últimos días de la I Guerra Mundial, un grupo de soldados severamente afectados por las brutales consecuencias de la guerra han de cavar un túnel que les dirija a una base alemana a 100 metros por debajo de sus trincheras. Los alemanes han perdido el control de un arma química altamente contagiosa que convierte a las víctimas en asesinos en potencia. Mientras tanto, los Aliados quedan atrapados en el túnel y se ven atacados por el extraño virus que se ha desatado.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261227114409 +0100" stop="20261227132718 +0100">
+  <programme channel="dark-matter-es-new" start="20261227114228 +0100" stop="20261227132538 +0100">
     <title>Un misterio para Aurora Teagarden: Un monton de problemas</title>
     <desc>Aurora Teagarden empieza a alarmarse cuando desaparece la sobrina de Martin Bartell y encuentran a su bebe escondido en una banera.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261227132719 +0100" stop="20261227145743 +0100">
+  <programme channel="dark-matter-es-new" start="20261227132539 +0100" stop="20261227145602 +0100">
     <title>Blood Riders: The Devil Rides With Us</title>
     <desc>Blood Riders is a blood soaked adventure comedy about 4 young friends who stumble upon a body after stealing a car. That discovery pushes the friends on a road trip around town during which they try get rid of the increasing amount of corpses. Along their wild ride the kids encounter neo-Nazis, punk artists, devil worshipers and a plan to resurrect Hitler.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261227145744 +0100" stop="20261227164751 +0100">
+  <programme channel="dark-matter-es-new" start="20261227145603 +0100" stop="20261227164610 +0100">
     <title>The Food of the Gods</title>
     <desc>A group of friends travel to a remote Canadian island to hunt, only to be attacked by giant killer animals which have populated the place.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261227164752 +0100" stop="20261227183952 +0100">
+  <programme channel="dark-matter-es-new" start="20261227164611 +0100" stop="20261227183812 +0100">
     <title>El Último Engaño</title>
     <desc>Josh Hutcherson interpreta a un adolescente que se instala en Carmel, California, donde le introducirán en una comunidad de falsificadores de arte.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261227183953 +0100" stop="20261227202611 +0100">
+  <programme channel="dark-matter-es-new" start="20261227183813 +0100" stop="20261227202431 +0100">
     <title>S01 : E02 Los misterios de Fixer Upper - Los misterios de Fixer Upper</title>
     <sub-title>Los misterios de Fixer Upper</sub-title>
     <desc>Durante la renovación de una casa antigua Shannon Hughes descubre algo sorprendente: los huesos de una adolescente que desapareció hace quince años.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261227202612 +0100" stop="20261227220813 +0100">
+  <programme channel="dark-matter-es-new" start="20261227202432 +0100" stop="20261227220633 +0100">
     <title>Casi A Prueba De Tiburones</title>
     <desc>Vince (Cameron Van Hoy) y Freddy (Michael Drayer) viven en la quiebra, arruinados y viviendo en una tienda de campaña fuera del patio trasero de sus padres, y están decididos a hacerse ricos. Acuden a un usurero local, Max (Jon Lovitz), propietario de un club en el centro de Los Ángeles, para financiar la empresa. En el club, ambos se enamoran de la misma chica, Isabella (Kinga Kierzek), la mitad receptora del dúo que lanza cuchillos y que actúan en el club.</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261227220814 +0100" stop="20261227234903 +0100">
+  <programme channel="dark-matter-es-new" start="20261227220634 +0100" stop="20261227234723 +0100">
     <title>The Man With The X-Ray Eyes</title>
     <desc>Dr. James Xavier (Ray Milland, 1945 Best Actor OscarÂ© - Winner For The Lost Weekend) is a world renowned scientist experimenting with human eyesight. He devises a drug, that when applied to the eyes, enables the user to see beyond the normal realm of our sight. It also gives the user the power to see through objects. Xavier tests this drug on himself, when his funding is cut off he takes refuge in a small carnival run by Crane (Don Rickles).</desc>
   </programme>
-  <programme channel="dark-matter-es-new" start="20261227234904 +0100" stop="20261228015004 +0100">
+  <programme channel="dark-matter-es-new" start="20261227234724 +0100" stop="20261228014823 +0100">
     <title>Everybody Wants to Kill Me</title>
     <desc>Five French criminals pull a jewelry heist, hide the loot and create an alibi by getting themselves sent to prison for a minor infraction but there they are targeted by someone who seeks information about their hidden loot.</desc>
   </programme>
