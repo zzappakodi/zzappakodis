@@ -16091,12 +16091,12 @@
     <sub-title>El Conquistador del Pacífico</sub-title>
     <desc>Juego de inmunidad: la prueba consiste en rescatar un cañon de casi 400 kilos de peso tras las nadar 500 metros, arrastrandolo hasta el punto indicado.</desc>
   </programme>
-  <programme channel="el-conquistador" start="20261227164047 +0100" stop="20261227190225 +0100">
+  <programme channel="el-conquistador" start="20261227164047 +0100" stop="20261227190226 +0100">
     <title>S15 : E02 El Conquistador del Pacífico - El Conquistador del Pacífico</title>
     <sub-title>El Conquistador del Pacífico</sub-title>
     <desc>Discusion en el equipo azul: pili, luisito y sveta. Asamblea. Juego de inmunidad: cada equipo elige un lider. El juego consiste en recoger una pertiga de bambu y utilizarla para subir hasta una torreta en lo alto de la cual descubriran al capitan que les corresponde.</desc>
   </programme>
-  <programme channel="el-conquistador" start="20261227190226 +0100" stop="20261227212807 +0100">
+  <programme channel="el-conquistador" start="20261227190227 +0100" stop="20261227212807 +0100">
     <title>S15 : E03 El Conquistador del Pacífico - El Conquistador del Pacífico</title>
     <sub-title>El Conquistador del Pacífico</sub-title>
     <desc>Jon estiati del equipo azul es trasladado al hospital por calambres y taquicardias. Juego de inmunidad: construir una tirolina y atravesar el rio.</desc>
@@ -16106,12 +16106,12 @@
     <sub-title>El Conquistador del Pacífico</sub-title>
     <desc>Los componentes del equipo azul siguen hablando de pili. En el equipo rojo ibon y glo hablan de sus desavenencias. En el campamento rico los miembros del equipo verde se quejan de las picaduras.</desc>
   </programme>
-  <programme channel="el-conquistador" start="20261227234240 +0100" stop="20261228022833 +0100">
+  <programme channel="el-conquistador" start="20261227234240 +0100" stop="20261228022834 +0100">
     <title>S20 : E14 El Conquistador del Fin del Mundo - El Conquistador del Fin del Mundo</title>
     <sub-title>El Conquistador del Fin del Mundo</sub-title>
     <desc>En la prueba de inmunidad, una tirolina sobre el río, los Piches se imponen y Andrea consigue la ikurriña. Tras el reto, Txampi anuncia su abandono, cambia de opinión y finalmente se marcha sin regresar al campamento pobre.</desc>
   </programme>
-  <programme channel="el-conquistador" start="20261228022834 +0100" stop="20261228045713 +0100">
+  <programme channel="el-conquistador" start="20261228022835 +0100" stop="20261228045713 +0100">
     <title>S20 : E15 El Conquistador del Fin del Mundo - El Conquistador del Fin del Mundo</title>
     <sub-title>El Conquistador del Fin del Mundo</sub-title>
     <desc>En la prueba de inmunidad "Tronkoala", el empate entre equipos lleva a un cuerpo a cuerpo entre Lobo y Aritz "Toro", que termina sin vencedor. Cada equipo debe elegir un representante para un duelo decisivo.</desc>
@@ -38281,35 +38281,7 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <title>Rockstar Energy Open</title>
     <desc>The women's and men's ParkStyle finals decide the Rockstar Energy Open champions in Breckenridge.</desc>
   </programme>
-  <programme channel="fuel-tv-new" start="20261225051001 +0100" stop="20261225053000 +0100">
-    <title>The Line Between Good and Evil</title>
-    <desc>Hilaree Nelson's 20-year quest to ski India's "Peak of Good and Evil."</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261225053001 +0100" stop="20261225060000 +0100">
-    <title>Episode 4</title>
-    <desc>The Japan adventure is almost over and the last stop of the Snowchef crew is the village of Nozawaonsen.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261225060001 +0100" stop="20261225063000 +0100">
-    <title>Travis Pastrana</title>
-    <desc>Join token hottie Layla as M80 catches up with Travis Pastrana in his hometown of Annapolis, MD.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261225063001 +0100" stop="20261225070000 +0100">
-    <title>Dan Pastor</title>
-    <desc>Join Token hottie twins, Annie and Alicia as M80 hooks up with featured rider Dan Pastor.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261225070001 +0100" stop="20261225073000 +0100">
-    <title>The Injury</title>
-    <desc>After a long summer break, all is good until James crashes in the second Supercross race of the season.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261225073001 +0100" stop="20261225080000 +0100">
-    <title>The Frustration</title>
-    <desc>Recovering from career-threatening injury, James is officially out for the 2010 Supercross season.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261225080001 +0100" stop="20261225083000 +0100">
-    <title>Positive Vibration</title>
-    <desc>The Gudauskas bothers get over 200 boards shipped to Jamaica  to help its budding surf culture.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20261225083001 +0100" stop="20261225090000 +0100">
+  <programme channel="fuel-tv-new" start="20261225051001 +0100" stop="20261225090000 +0100">
     <title>Handmade|A Tribute To DIY Shaping feat. the World's Best Surfer/Shapers</title>
     <desc>A tribute to DIY surfboard makers, exploring self-shaping and the bond between surfer and craft.</desc>
   </programme>
@@ -45048,7 +45020,7 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <desc>Varias muertes suceden al descubrimiento de un antiguo manuscrito musical vendido barato en una subasta.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261224233214 +0100" stop="20261225002305 +0100">
-    <title>Abigail - S05:E028  - Retorno para ajudar Abigail</title>
+    <title>Abigail - S05:E028  - Episode 28</title>
     <desc>Guillermo y Mariana comparten su dolor por Abigail y deciden regresar inmediatamente para ayudarla. Álvaro le da soporte a Abigail quien ya no puede más y él le pide que se casen lo más pronto posible. Cada vez, Abigail tiene más problemas en la cárcel.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261225002306 +0100" stop="20261225011742 +0100">
@@ -45127,11 +45099,11 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <desc>Adriana advierte a Cristian y a Carlos Raúl, que no se peleen por ella, como si fuera una olla del restaurante, exige respeto y decide que no quiere nada con ninguno de los dos.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261225135141 +0100" stop="20261225144232 +0100">
-    <title>Abigail - S05:E028  - Episode 28</title>
+    <title>Abigail - S05:E028  - Kembali untuk Menolong Abigail</title>
     <desc>Guillermo y Mariana comparten su dolor por Abigail y deciden regresar inmediatamente para ayudarla. Álvaro le da soporte a Abigail quien ya no puede más y él le pide que se casen lo más pronto posible. Cada vez, Abigail tiene más problemas en la cárcel.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261225144233 +0100" stop="20261225153444 +0100">
-    <title>Abigail - S05:E029  - Episode 29</title>
+    <title>Abigail - S05:E029  - Kebenaran Gelap María Begoña</title>
     <desc>Lucia advierte a Carlos Alfredo que María Begoña es un monstruo. Abigail vive atormentada por las acciones de María Begoña y los actos de Viviana en la cárcel. María Begoña le pide a Damián que mate a Lucía, pero que no haya huellas, ni testigos.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261225153445 +0100" stop="20261225162913 +0100">
@@ -45175,11 +45147,11 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <desc>Adriana advierte a Cristian y a Carlos Raúl, que no se peleen por ella, como si fuera una olla del restaurante, exige respeto y decide que no quiere nada con ninguno de los dos.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261225223413 +0100" stop="20261225232504 +0100">
-    <title>Abigail - S05:E028  - Kembali untuk Menolong Abigail</title>
+    <title>Abigail - S05:E028  - Episode 28</title>
     <desc>Guillermo y Mariana comparten su dolor por Abigail y deciden regresar inmediatamente para ayudarla. Álvaro le da soporte a Abigail quien ya no puede más y él le pide que se casen lo más pronto posible. Cada vez, Abigail tiene más problemas en la cárcel.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261225232505 +0100" stop="20261226001716 +0100">
-    <title>Abigail - S05:E029  - Episode 29</title>
+    <title>Abigail - S05:E029  - A Verdade Sombria de María Begoña</title>
     <desc>Lucia advierte a Carlos Alfredo que María Begoña es un monstruo. Abigail vive atormentada por las acciones de María Begoña y los actos de Viviana en la cárcel. María Begoña le pide a Damián que mate a Lucía, pero que no haya huellas, ni testigos.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261226001717 +0100" stop="20261226011145 +0100">
@@ -45258,11 +45230,11 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <desc>César encuentra a Carlos Raúl en un bar y lo saluda con mucho cariño, el médico no entiende la actitud de su hermano.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261226135652 +0100" stop="20261226144904 +0100">
-    <title>Abigail - S05:E029  - Episode 29</title>
+    <title>Abigail - S05:E029  - الحقيقة المظلمة لماريا بيغونا</title>
     <desc>Lucia advierte a Carlos Alfredo que María Begoña es un monstruo. Abigail vive atormentada por las acciones de María Begoña y los actos de Viviana en la cárcel. María Begoña le pide a Damián que mate a Lucía, pero que no haya huellas, ni testigos.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261226144905 +0100" stop="20261226154102 +0100">
-    <title>Abigail - S05:E030  - Episode 30</title>
+    <title>Abigail - S05:E030  - مواجهة وشكوك</title>
     <desc>Carlos Alfredo enfrenta a María Begoña porque ésta se alegra de que Cheito sienta odio por Abigail. Viviana y Malvaloca atormentan a Abigail con burlas sobre su matrimonio. Mariana extraña mucho a Cheíto y duda sobre si su mamá mató a la monja.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261226154103 +0100" stop="20261226163204 +0100">
@@ -45310,7 +45282,7 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <desc>Lucia advierte a Carlos Alfredo que María Begoña es un monstruo. Abigail vive atormentada por las acciones de María Begoña y los actos de Viviana en la cárcel. María Begoña le pide a Damián que mate a Lucía, pero que no haya huellas, ni testigos.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261226233056 +0100" stop="20261227002254 +0100">
-    <title>Abigail - S05:E030  - Episode 30</title>
+    <title>Abigail - S05:E030  - Pertemuan dan Keraguan</title>
     <desc>Carlos Alfredo enfrenta a María Begoña porque ésta se alegra de que Cheito sienta odio por Abigail. Viviana y Malvaloca atormentan a Abigail con burlas sobre su matrimonio. Mariana extraña mucho a Cheíto y duda sobre si su mamá mató a la monja.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261227002255 +0100" stop="20261227011356 +0100">
@@ -45393,7 +45365,7 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <desc>Carlos Alfredo enfrenta a María Begoña porque ésta se alegra de que Cheito sienta odio por Abigail. Viviana y Malvaloca atormentan a Abigail con burlas sobre su matrimonio. Mariana extraña mucho a Cheíto y duda sobre si su mamá mató a la monja.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261227144958 +0100" stop="20261227154054 +0100">
-    <title>Abigail - S05:E031  - Episode 31</title>
+    <title>Abigail - S05:E031  - Tuduhan Pembunuhan dan Serangan Penjara</title>
     <desc>Carlos Alfredo es señalado como sospechoso de la muerte de María Clara. Mientras María Begoña prepara su boda con Carlos Alfredo a Abigail le autorizan casarse en el penal con Álvaro Dos santos. Abigail es atacada por Viviana en el baño de la prisión.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261227154055 +0100" stop="20261227163529 +0100">
@@ -45437,11 +45409,11 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <desc>Adriana se encuentra con Cristian. Pero es César quien la está esperando. Cristian se acerca al lugar y se paraliza al ver que es su hermano gemelo quien conversa con la muchacha.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261227224545 +0100" stop="20261227233743 +0100">
-    <title>Abigail - S05:E030  - Episode 30</title>
+    <title>Abigail - S05:E030  - مواجهة وشكوك</title>
     <desc>Carlos Alfredo enfrenta a María Begoña porque ésta se alegra de que Cheito sienta odio por Abigail. Viviana y Malvaloca atormentan a Abigail con burlas sobre su matrimonio. Mariana extraña mucho a Cheíto y duda sobre si su mamá mató a la monja.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261227233744 +0100" stop="20261228002840 +0100">
-    <title>Abigail - S05:E031  - شبهات القتل والهجمات في السجن</title>
+    <title>Abigail - S05:E031  - Episode 31</title>
     <desc>Carlos Alfredo es señalado como sospechoso de la muerte de María Clara. Mientras María Begoña prepara su boda con Carlos Alfredo a Abigail le autorizan casarse en el penal con Álvaro Dos santos. Abigail es atacada por Viviana en el baño de la prisión.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261228002841 +0100" stop="20261228012314 +0100">
@@ -45524,7 +45496,7 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <desc>Carlos Alfredo es señalado como sospechoso de la muerte de María Clara. Mientras María Begoña prepara su boda con Carlos Alfredo a Abigail le autorizan casarse en el penal con Álvaro Dos santos. Abigail es atacada por Viviana en el baño de la prisión.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261228144657 +0100" stop="20261228153848 +0100">
-    <title>Abigail - S05:E032  - Perkahwinan Álvaro dan Abigail</title>
+    <title>Abigail - S05:E032  - زفاف ألفارو وأبيجيل</title>
     <desc>Álvaro le pide al padre Agustín que lo acompañe en la boda con Abigail. El matrimonio de Abigail y Álvaro se realiza antes de que ella sea encerrada en una celda de castigo. María Begoña visita a Álvaro para brindar por su reciente boda con Abigail.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261228153849 +0100" stop="20261228163052 +0100">
@@ -45572,7 +45544,7 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <desc>Carlos Alfredo es señalado como sospechoso de la muerte de María Clara. Mientras María Begoña prepara su boda con Carlos Alfredo a Abigail le autorizan casarse en el penal con Álvaro Dos santos. Abigail es atacada por Viviana en el baño de la prisión.</desc>
   </programme>
   <programme channel="wedotv-amor" start="20261228232956 +0100" stop="20261229002147 +0100">
-    <title>Abigail - S05:E032  - Episode 32</title>
+    <title>Abigail - S05:E032  - O Casamento de Álvaro e Abigail</title>
     <desc>Álvaro le pide al padre Agustín que lo acompañe en la boda con Abigail. El matrimonio de Abigail y Álvaro se realiza antes de que ella sea encerrada en una celda de castigo. María Begoña visita a Álvaro para brindar por su reciente boda con Abigail.</desc>
   </programme>
   <programme channel="rookie-blue-spa" start="20261224235946 +0100" stop="20261225004805 +0100">
