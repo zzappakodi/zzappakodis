@@ -128,6 +128,10 @@
     <display-name lang="es">BABY SHARK TV</display-name>
     <icon src="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/a037e33c-a084-4a63-b433-b227d0bc2c59.jpeg"/>
   </channel>
+  <channel id="family-rakuten-tv">
+    <display-name lang="es">En Familia - Rakuten TV</display-name>
+    <icon src="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/65ac43e7-0519-4362-b109-185d99a7cf2f.jpeg"/>
+  </channel>
   <channel id="that-s-90s00s">
     <display-name lang="es">That's 90s00s</display-name>
     <icon src="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/4f51ac5c-a9ee-43ef-b44e-4eba377df3b2.jpeg"/>
@@ -267,10 +271,6 @@
   <channel id="fuel-tv-new">
     <display-name lang="es">FUEL TV</display-name>
     <icon src="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/d7755b9a-5d95-4d1c-8615-d061c709ea2d.jpeg"/>
-  </channel>
-  <channel id="rally-tv-fast">
-    <display-name lang="es">Rally.TV FAST+</display-name>
-    <icon src="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/7ae3344c-16ea-4c6d-8c5d-37aceec4b8f7.jpeg"/>
   </channel>
   <channel id="inter-24-7-eng">
     <display-name lang="es">INTER 24/7</display-name>
@@ -424,10 +424,6 @@
     <display-name lang="es">MyTime Movie Network</display-name>
     <icon src="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/e9ebb3e1-2419-4299-91f5-20256e320589.jpeg"/>
   </channel>
-  <channel id="family-rakuten-tv">
-    <display-name lang="es">En Familia - Rakuten TV</display-name>
-    <icon src="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/65ac43e7-0519-4362-b109-185d99a7cf2f.jpeg"/>
-  </channel>
   <channel id="thriller-rakuten-tv">
     <display-name lang="es">Thrillers - Rakuten TV</display-name>
     <icon src="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/03a78aeb-027a-4982-bfa6-65cfcb77cb76.jpeg"/>
@@ -487,6 +483,10 @@
   <channel id="hard-knocks-fighting-championship">
     <display-name lang="es">Hard Knocks Fighting Championship</display-name>
     <icon src="https://images.rakuten.tv/channels/hard-knocks-fighting-championship.png"/>
+  </channel>
+  <channel id="rally-tv-fast">
+    <display-name lang="es">Rally Tv Fast</display-name>
+    <icon src="https://images.rakuten.tv/channels/rally-tv-fast.png"/>
   </channel>
   <programme channel="france-24-en" start="20261229234501 +0100" stop="20261230000000 +0100">
     <title>French Connections Plus</title>
@@ -20955,6 +20955,266 @@
     <sub-title>Pinkfong Dinolings</sub-title>
     <desc>Pinkfong Dinolings is back for Season 2 with a brand-new friend, Anca! A colorful new adventure begins as our rainbow-themed little dinos welcome their new buddy. Get ready for a wild and wacky ride as they try to put a bell on the fierce Carnotaurus’s horn and chase after a runaway dino egg! What exciting fun awaits the Dinolings tomorrow? Let’s find out!</desc>
   </programme>
+  <programme channel="family-rakuten-tv" start="20261229233217 +0100" stop="20261230011058 +0100">
+    <title>The Picture of Christmas</title>
+    <desc>Ember Morley, una diseñadora gráfica y aspirante a ilustradora de libros de cuentos de Manhattan, se sorprende cuando descubre que ha heredado la granja de árboles de Navidad de su abuela.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261230011059 +0100" stop="20261230030642 +0100">
+    <title>La casa de Navidad de Thomas Kinkade</title>
+    <desc>Basada en la vida del artista Thomas Kinkade. La casa de Navidad cuenta cómo empezó su carrera después de saber que el hogar de su madre iba a ser embargado.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261230030643 +0100" stop="20261230044441 +0100">
+    <title>A Christmas Masquerade</title>
+    <desc>Cuando un hombre de negocios notoriamente distante confunde a Julieanne con su glamoroso jefe en un baile de máscaras, ella continúa la artimaña durante la Navidad. Su misión es conseguirlo como cliente, mientras disfruta de todo lo que normalmente vive su jefa en Navidad, junto con su hija Nora.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261230044442 +0100" stop="20261230062724 +0100">
+    <title>Sólo amigos</title>
+    <desc>¿A quién no le han dicho la frase: "Te quiero pero sólo como un amigo?" En esta divertida comedia romántica veremos los riesgos de decir esta frase sin pensar en el futuro.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261230062725 +0100" stop="20261230081134 +0100">
+    <title>Santa Who</title>
+    <desc>En este conmovedor cuento navideño, el verdadero Papá Noel (Leslie Nielsen) se cae de su trineo y desarrolla amnesia. Pronto se encuentra con un periodista de televisión hastiado que es su única esperanza para recuperar su memoria a tiempo para salvar las vacaciones.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261230081135 +0100" stop="20261230094516 +0100">
+    <title>The Carpenter's Miracle</title>
+    <desc>En un pequeño pueblo llamado Benjamín ocurre un milagro: John Carey, el carpintero, consigue resucitar a un niño que había muerto ahogado. Tan solo con tocarlo, sin ningún tipo de explicación científica, John ha salvado una vida.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261230094517 +0100" stop="20261230112118 +0100">
+    <title>Falling for Christmas</title>
+    <desc>Ember Morley, una diseñadora gráfica y aspirante a ilustradora de libros de cuentos de Manhattan, se sorprende cuando descubre que ha heredado la granja de árboles de Navidad de su abuela.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261230112119 +0100" stop="20261230130140 +0100">
+    <title>Snowed in for Christmas</title>
+    <desc>Kaley, una joven Au Pair, se ve incapaz de regresar a casa durante las vacaciones cuando una tormenta de nieve descarrila sus planes. A pesar de su propia decepción, decide enseñar a las chicas que cuida, junto con su encantador tío, la magia de la Navidad.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261230130141 +0100" stop="20261230144420 +0100">
+    <title>Melodía de Navidad</title>
+    <desc>Harmony, de voz suave, se ha acostumbrado a vivir a la sombra de su novio estrella del pop, pero cuando él rompe con ella justo antes de las vacaciones, regresa a su ciudad natal.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261230144421 +0100" stop="20261230162046 +0100">
+    <title>The Nine Kittens of Christmas</title>
+    <desc>Dos humanos. Once gatos. Esta Navidad es un caos en la pequeña y pintoresca ciudad de Jamesville, donde una pareja poco común descubre que no hay un momento más perfecto para las cosas importantes de la vida: la familia, el amor... ¡y tal vez un compromiso romántico!</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261230162047 +0100" stop="20261230175539 +0100">
+    <title>Paraíso navideño (2018)</title>
+    <desc>La Navidad no es un buena época para Heidi Neill, una artista con problemas.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261230175540 +0100" stop="20261230192403 +0100">
+    <title>Una estrella por Navidad</title>
+    <desc>Noelle cree que tiene el don de realizar milagros así que cuando McKerrod amenaza su pacífica vida, ella y sus amigos deciden usar este regalo para frustrar sus planes y salvar a su pueblo.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261230192404 +0100" stop="20261230205557 +0100">
+    <title>Mi Dulce Navidad</title>
+    <desc>La exitosa ejecutiva de marketing Sadie es hija de los dueños de una tienda de chocolate tradicional en un pequeño pueblo de Estados Unidos. Decide pasar la Navidad en su ciudad natal y descubre que sus padres planean vender la tienda y poner en peligro sus sueños de infancia de heredarla.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261230205558 +0100" stop="20261230225157 +0100">
+    <title>El hombre que inventó la Navidad</title>
+    <desc>El célebre novelista británico Charles Dickens se encuentra en el punto más bajo de su carrera, acumulando tres novelas que fueron un fracaso y viendo como las deudas de su familia van en aumento.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261230225158 +0100" stop="20261231002650 +0100">
+    <title>The Horses of McBride</title>
+    <desc>Los caballos de McBride es una emotiva historia de un padre y una hija que unen a una comunidad para rescatar a dos caballos hambrientos atrapados en las montañas Rocosas en Nochebuena.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261231002651 +0100" stop="20261231021903 +0100">
+    <title>Me quiere, no me quiere</title>
+    <desc>Un cínico mujeriego vuelve a casa por vacaciones, sólo para enredarse con la mujer que le rompió el corazón años atrás.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261231021904 +0100" stop="20261231035411 +0100">
+    <title>El juego de las mentiras</title>
+    <desc>Jimmy es un actor en paro con un grave problema: tiene una deuda de juego de 900 dólares con un gángster local, Fatty. Para conseguir el dinero, no se le ocurre otra cosa que mentir a su novia, Susan, diciéndole que necesita 900 dólares para pagar el aborto de su hermana.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261231035412 +0100" stop="20261231053253 +0100">
+    <title>Planes, Trains and Christmas Trees</title>
+    <desc>Durante un viaje de negocios a Indiana, la organizadora de eventos KAYLEY y el agente deportivo BRETT no pueden volar a casa para Navidad debido a una terrible tormenta de nieve.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261231053254 +0100" stop="20261231070906 +0100">
+    <title>Una Navidad real</title>
+    <desc>Encargan a Kristin Cooper, una bella y talentosa asistente en una empresa multinacional de relaciones públicas, el Desfile y subasta anual de Navidad para un empresario de la moda, el señor Carson.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261231070907 +0100" stop="20261231090450 +0100">
+    <title>La casa de Navidad de Thomas Kinkade</title>
+    <desc>Basada en la vida del artista Thomas Kinkade. La casa de Navidad cuenta cómo empezó su carrera después de saber que el hogar de su madre iba a ser embargado.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261231090451 +0100" stop="20261231104824 +0100">
+    <title>Tiene que ser amor</title>
+    <desc>La acción de la película se desarrolla durante la mágica época entre Navidad y Año Nuevo. La agitación amorosa lleva a las tres hermanas a la romántica Sopot, donde, como parte de las deliberaciones familiares, deben decidir qué hacer con sus vidas románticas.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261231104825 +0100" stop="20261231123317 +0100">
+    <title>Un vecino con pocas luces</title>
+    <desc>Decidido a desbancar a Steve Finch como rey de la Navidad, Buddy Hall llena su casa de luces decorativas para que se vean desde el espacio. Cuando sus esposas e hijos se unen, los dos hombres solo intensifican su rivalidad decorativa. ¡Nadie sabe si las fiestas acabarán siendo alegres o movidas!</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261231123318 +0100" stop="20261231141727 +0100">
+    <title>Santa Who</title>
+    <desc>En este conmovedor cuento navideño, el verdadero Papá Noel (Leslie Nielsen) se cae de su trineo y desarrolla amnesia. Pronto se encuentra con un periodista de televisión hastiado que es su única esperanza para recuperar su memoria a tiempo para salvar las vacaciones.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261231141728 +0100" stop="20261231155333 +0100">
+    <title>Navidades en incógnito</title>
+    <desc>En Navidades en incógnito, Candace Cameron Bure es la Dra. Lauren Brunell, que acepta un puesto en Alaska después de perder a su novio y su prestigiosa plaza como cirujana, para aprender cómo es trabajar en un pequeño hospital rural.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261231155334 +0100" stop="20261231172750 +0100">
+    <title>Navidad vuelve a casa</title>
+    <desc>Al borde de una promoción, una exitosa corredora de bienes raíces, ABBEY, se ve obligada a regresar a su ciudad natal para reparar una casa victoriana heredada de su abuela. Al regresar a casa, decide vender la casa y contrata a un padre soltero, JOSH, para ayudar con las reparaciones.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261231172751 +0100" stop="20261231190447 +0100">
+    <title>Alvin y las ardillas</title>
+    <desc>Tres ardillas muy peculiares, Alvin, Simon y Theodore, deciden hacer de la casa de Dave, un compositor, la suya propia. Las ardillas, que saben cantar, no tardarán en convertirse en la sensación musical del momento. Los problemas comienzan cuando se dan cuenta de su éxito y se rebelan contra Dave...</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261231190448 +0100" stop="20261231204246 +0100">
+    <title>A Christmas Masquerade</title>
+    <desc>Cuando un hombre de negocios notoriamente distante confunde a Julieanne con su glamoroso jefe en un baile de máscaras, ella continúa la artimaña durante la Navidad. Su misión es conseguirlo como cliente, mientras disfruta de todo lo que normalmente vive su jefa en Navidad, junto con su hija Nora.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261231204247 +0100" stop="20261231222554 +0100">
+    <title>A Recipe for Joy</title>
+    <desc>Cuando la ambiciosa corresponsal gastronómica, CARLY HAYES, tiene la oportunidad de participar en su propio programa, nada sale según lo planeado.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20261231222555 +0100" stop="20270101000901 +0100">
+    <title>Si crees</title>
+    <desc>De niña, Suzie (Hayden Panettiere, "Nashville") era franca, optimista y le gustaba hacer travesuras. Pero Suzie se convirtió en Susan, y su personalidad juguetona y encantadora se desvaneció con los años. Ahora pasados los 40 años, se convirtió en una mujer de carrera algo amarga y cínica.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270101000902 +0100" stop="20270101013725 +0100">
+    <title>Una estrella por Navidad</title>
+    <desc>Noelle cree que tiene el don de realizar milagros así que cuando McKerrod amenaza su pacífica vida, ella y sus amigos deciden usar este regalo para frustrar sus planes y salvar a su pueblo.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270101013726 +0100" stop="20270101031628 +0100">
+    <title>A Christmas to Savour</title>
+    <desc>Scarlett es una chef increíble y copropietaria de un restaurante de alto nivel. Pero cada año, sus platos navideños, demasiado sofisticados y únicos, nunca se venden: ¡simplemente no inspiran a la gente el espíritu navideño!</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270101031629 +0100" stop="20270101045650 +0100">
+    <title>Snowed in for Christmas</title>
+    <desc>Kaley, una joven Au Pair, se ve incapaz de regresar a casa durante las vacaciones cuando una tormenta de nieve descarrila sus planes. A pesar de su propia decepción, decide enseñar a las chicas que cuida, junto con su encantador tío, la magia de la Navidad.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270101045651 +0100" stop="20270101065250 +0100">
+    <title>El hombre que inventó la Navidad</title>
+    <desc>El célebre novelista británico Charles Dickens se encuentra en el punto más bajo de su carrera, acumulando tres novelas que fueron un fracaso y viendo como las deudas de su familia van en aumento.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270101065251 +0100" stop="20270101072210 +0100">
+    <title>S1:E1 Empieza el Curso en la Escuela Ninja - Rantaro, el Ninja Boy</title>
+    <sub-title>Rantaro, el Ninja Boy</sub-title>
+    <desc>Rantaró, el Ninja Boy. Episodio: Empieza el Curso en la Escuela Ninja</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270101072211 +0100" stop="20270101075129 +0100">
+    <title>S1:E2 Un Ninja Extraño - Rantaro, el Ninja Boy</title>
+    <sub-title>Rantaro, el Ninja Boy</sub-title>
+    <desc>Rantaró, el Ninja Boy. Episodio: Un Ninja Extraño</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270101075130 +0100" stop="20270101082048 +0100">
+    <title>S1:E3 Shinbei desaparecido - Rantaro, el Ninja Boy</title>
+    <sub-title>Rantaro, el Ninja Boy</sub-title>
+    <desc>Rantaró, el Ninja Boy. Episodio: Shinbei desaparecido</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270101082049 +0100" stop="20270101085006 +0100">
+    <title>S1:E4 Unas vacaciones emocionantes - Rantaro, el Ninja Boy</title>
+    <sub-title>Rantaro, el Ninja Boy</sub-title>
+    <desc>Rantaró, el Ninja Boy. Episodio: Unas vacaciones emocionantes</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270101085007 +0100" stop="20270101091926 +0100">
+    <title>S1:E5 Maki, el espadachín - Rantaro, el Ninja Boy</title>
+    <sub-title>Rantaro, el Ninja Boy</sub-title>
+    <desc>Rantaró, el Ninja Boy. Episodio: Maki, el espadachín.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270101091927 +0100" stop="20270101094845 +0100">
+    <title>S1:E6 Entrando en la escuela Kunoicihi - Rantaro, el Ninja Boy</title>
+    <sub-title>Rantaro, el Ninja Boy</sub-title>
+    <desc>Rantaró, el Ninja Boy. Episodio: Entrando en la escuela Kunoicihi</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270101094846 +0100" stop="20270101101806 +0100">
+    <title>S1:E7 El ninja genial - Rantaro, el Ninja Boy</title>
+    <sub-title>Rantaro, el Ninja Boy</sub-title>
+    <desc>Rantaró, el Ninja Boy. Episodio: El ninja genial</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270101101807 +0100" stop="20270101104725 +0100">
+    <title>S1:E8 El torneo de artes marciales - Rantaro, el Ninja Boy</title>
+    <sub-title>Rantaro, el Ninja Boy</sub-title>
+    <desc>Rantaró, el Ninja Boy. Episodio: El torneo de artes marciales</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270101104726 +0100" stop="20270101124346 +0100">
+    <title>Jumbo</title>
+    <desc>Don, un niño con sobrepeso que sufre acoso escolar, pierde su preciado libro de cuentos y conoce a Meri, un espíritu que necesita ayuda para reunirse con sus padres. Junto a sus amigos, vivirá una aventura mágica sobre la amistad, el coraje y la confianza.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270101124347 +0100" stop="20270101143341 +0100">
+    <title>Aventura en la isla</title>
+    <desc>Tres hermanas pequeñas son arrastradas por la marea hasta una isla deshabitada. Allí quedarán atrapadas en una cueva cuya única salida está bloqueada por olas gigantes.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270101143342 +0100" stop="20270101160329 +0100">
+    <title>Air Buddies</title>
+    <desc>¡¡La Nueva Generación en la famosa saga Colega de vuelo ha llegado!! Esta vez son los cinco adorables cachorritos (Los Coleguillas) los que se lanzan a una atrevida misión de rescate para salvar a sus padres.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270101160330 +0100" stop="20270101174925 +0100">
+    <title>Red Dog: True Blue</title>
+    <desc>Una icónica historia de amistad entre un muchacho y un perro único y desgarbado que se convertiría en una leyenda australiana.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270101174926 +0100" stop="20270101193325 +0100">
+    <title>Alvin y las ardillas: Fiesta sobre ruedas</title>
+    <desc>Las tres ardillas parlanchinas y estrellas de la canción vuelven de nuevo junto con su amigo Dave. A través de una serie de malentendidos las ardillas creen que Dave va a declararse a su nueva novia y a olvidarse de ellos. Tienen tres días para tratar de romper el compromiso, y no  perder a Dave.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270101193326 +0100" stop="20270101210816 +0100">
+    <title>Marmaduke</title>
+    <desc>La historia versa sobre un travieso perro de raza Gran Danés que vive con la familia Winslow. La película mostrará cómo Marmaduke se encuentra tras mudarse de domicilio en medio de una lucha por el territorio entre chuchos callejeros y perros con Pedigree.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270101210817 +0100" stop="20270101231329 +0100">
+    <title>Perro al rescate</title>
+    <desc>El perro más mimado de Hollywood se pierde durante el rodaje de un anuncio y termina como la mascota de una estación de bomberos local.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270101231330 +0100" stop="20270102005806 +0100">
+    <title>Air Bud 4: El Bateador De Oro</title>
+    <desc>Con Josh en la universidad, Buddy se une al equipo local de béisbol con su hermana pequeña Andrea. ¡Una vez más, Buddy es un jugador nato con cualquier cosa que tenga una pelota!</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270102005807 +0100" stop="20270102024204 +0100">
+    <title>Pup Star</title>
+    <desc>Una Yorkshire Terrier, participando en un concurso de canto televisado, es separada de su dueña por el empleado oportunista de una perrera.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270102024205 +0100" stop="20270102041152 +0100">
+    <title>Air Buddies</title>
+    <desc>¡¡La Nueva Generación en la famosa saga Colega de vuelo ha llegado!! Esta vez son los cinco adorables cachorritos (Los Coleguillas) los que se lanzan a una atrevida misión de rescate para salvar a sus padres.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270102041153 +0100" stop="20270102060752 +0100">
+    <title>El hombre que inventó la Navidad</title>
+    <desc>El célebre novelista británico Charles Dickens se encuentra en el punto más bajo de su carrera, acumulando tres novelas que fueron un fracaso y viendo como las deudas de su familia van en aumento.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270102060753 +0100" stop="20270102074449 +0100">
+    <title>Alvin y las ardillas</title>
+    <desc>Tres ardillas muy peculiares, Alvin, Simon y Theodore, deciden hacer de la casa de Dave, un compositor, la suya propia. Las ardillas, que saben cantar, no tardarán en convertirse en la sensación musical del momento. Los problemas comienzan cuando se dan cuenta de su éxito y se rebelan contra Dave...</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270102074450 +0100" stop="20270102093211 +0100">
+    <title>Tom y Jerry: Aventura en el tiempo</title>
+    <desc>¡Tom y Jerry viajan en el tiempo! Tras una loca persecución en el Museo Metropolitan de Nueva York, un portal del tiempo los transporta a una ciudad dorada inspirada en la Antigua China, llena de magia, guerreros y criaturas sorprendentes.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270102093212 +0100" stop="20270102110636 +0100">
+    <title>Alvin y las ardillas 3</title>
+    <desc>Tercera entrega de la saga Alvin y las ardillas. Las ardillas se embarcan en un crucero de lujo y acaban en una isla desierta, pero pronto averiguarán que no está tan desierta como parece.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270102110637 +0100" stop="20270102123901 +0100">
+    <title>Pequeños Invasores</title>
+    <desc>Los Pearson son una familia que llega a una casa para pasar las vacaciones de verano. Su periodo de descanso se verá alterado por cuatro alienígenas que llegaron antes que ellos.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270102123902 +0100" stop="20270102144414 +0100">
+    <title>Perro al rescate</title>
+    <desc>El perro más mimado de Hollywood se pierde durante el rodaje de un anuncio y termina como la mascota de una estación de bomberos local.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270102144415 +0100" stop="20270102162248 +0100">
+    <title>Alvin y las ardillas 2</title>
+    <desc>Las ardillas más famosas y divertidas del cine regresan a la gran pantalla para protagonizar una nueva aventura. En ella, Alvin y sus compañeros deben enfrentarse a la presión de la escuela, a los problemas de la celebridad y a un grupo de chicas ardilla que les está haciendo la competencia.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270102162249 +0100" stop="20270102180844 +0100">
+    <title>Red Dog: True Blue</title>
+    <desc>Una icónica historia de amistad entre un muchacho y un perro único y desgarbado que se convertiría en una leyenda australiana.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270102180845 +0100" stop="20270102193832 +0100">
+    <title>Air Buddies</title>
+    <desc>¡¡La Nueva Generación en la famosa saga Colega de vuelo ha llegado!! Esta vez son los cinco adorables cachorritos (Los Coleguillas) los que se lanzan a una atrevida misión de rescate para salvar a sus padres.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270102193833 +0100" stop="20270102211835 +0100">
+    <title>Air Bud 2: El Fichaje De La Liga</title>
+    <desc>Buddy tiene un nuevo truco bajo la zarpa: fútbol americano. Cuando el dueño de Buddy se convierte en el siguiente quarterback de su escuela, Buddy va con la corriente también. La explosiva unión de Buddy y Josh consigue llevar a los Timberwolves al campeonato estatal.</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270102211836 +0100" stop="20270102230312 +0100">
+    <title>Air Bud 4: El Bateador De Oro</title>
+    <desc>Con Josh en la universidad, Buddy se une al equipo local de béisbol con su hermana pequeña Andrea. ¡Una vez más, Buddy es un jugador nato con cualquier cosa que tenga una pelota!</desc>
+  </programme>
+  <programme channel="family-rakuten-tv" start="20270102230313 +0100" stop="20270103005933 +0100">
+    <title>Jumbo</title>
+    <desc>Don, un niño con sobrepeso que sufre acoso escolar, pierde su preciado libro de cuentos y conoce a Meri, un espíritu que necesita ayuda para reunirse con sus padres. Junto a sus amigos, vivirá una aventura mágica sobre la amistad, el coraje y la confianza.</desc>
+  </programme>
   <programme channel="that-s-90s00s" start="20261229220001 +0100" stop="20261230000000 +0100">
     <title>S00 : E00 Bringin' Sexy Back: R&amp;B Party! - Bringin' Sexy Back: R&amp;B Party!</title>
     <sub-title>Bringin' Sexy Back: R&amp;B Party!</sub-title>
@@ -37048,202 +37308,6 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
   <programme channel="fuel-tv-new" start="20270102233001 +0100" stop="20270103000000 +0100">
     <title>Lost Tour with Pat Duffy</title>
     <desc>A Michael Hollinger segment, an interview with the Antihero team and a lot more skate-related content.</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20261229230005 +0100" stop="20261230010000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20261230010005 +0100" stop="20261230030000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20261230030005 +0100" stop="20261230050000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20261230050005 +0100" stop="20261230070000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20261230070005 +0100" stop="20261230090000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20261230090005 +0100" stop="20261230110000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20261230110005 +0100" stop="20261230130000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20261230130005 +0100" stop="20261230150000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20261230150005 +0100" stop="20261230170000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20261230170005 +0100" stop="20261230190000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20261230190005 +0100" stop="20261230210000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20261230210005 +0100" stop="20261230230000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20261230230005 +0100" stop="20261231010000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20261231010005 +0100" stop="20261231030000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20261231030005 +0100" stop="20261231050000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20261231050005 +0100" stop="20261231070000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20261231070005 +0100" stop="20261231090000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20261231090005 +0100" stop="20261231110000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20261231110005 +0100" stop="20261231130000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20261231130005 +0100" stop="20261231150000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20261231150005 +0100" stop="20261231170000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20261231170005 +0100" stop="20261231190000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20261231190005 +0100" stop="20261231210000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20261231210005 +0100" stop="20261231230000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20261231230005 +0100" stop="20270101010000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20270101010005 +0100" stop="20270101030000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20270101030005 +0100" stop="20270101050000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20270101050005 +0100" stop="20270101070000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20270101070005 +0100" stop="20270101090000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20270101090005 +0100" stop="20270101110000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20270101110005 +0100" stop="20270101130000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20270101130005 +0100" stop="20270101150000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20270101150005 +0100" stop="20270101170000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20270101170005 +0100" stop="20270101190000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20270101190005 +0100" stop="20270101210000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20270101210005 +0100" stop="20270101230000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20270101230005 +0100" stop="20270102010000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20270102010005 +0100" stop="20270102030000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20270102030005 +0100" stop="20270102050000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20270102050005 +0100" stop="20270102070000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20270102070005 +0100" stop="20270102090000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20270102090005 +0100" stop="20270102110000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20270102110005 +0100" stop="20270102130000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20270102130005 +0100" stop="20270102150000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20270102150005 +0100" stop="20270102170000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20270102170005 +0100" stop="20270102190000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20270102190005 +0100" stop="20270102210000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20270102210005 +0100" stop="20270102230000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
-  </programme>
-  <programme channel="rally-tv-fast" start="20270102230005 +0100" stop="20270103010000 +0100">
-    <title>Rally TV</title>
-    <desc>Rally TV</desc>
   </programme>
   <programme channel="inter-24-7-eng" start="20261229233330 +0100" stop="20261230003339 +0100">
     <title>Supercoppa Inter-Juventus 2021/2022 - 2Nd Half</title>
@@ -58073,266 +58137,6 @@ Open</desc>
     <title>StrikingPoses-feature-eng-spa</title>
     <desc>Info not available</desc>
   </programme>
-  <programme channel="family-rakuten-tv" start="20261229233217 +0100" stop="20261230011058 +0100">
-    <title>The Picture of Christmas</title>
-    <desc>Ember Morley, una diseñadora gráfica y aspirante a ilustradora de libros de cuentos de Manhattan, se sorprende cuando descubre que ha heredado la granja de árboles de Navidad de su abuela.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261230011059 +0100" stop="20261230030642 +0100">
-    <title>La casa de Navidad de Thomas Kinkade</title>
-    <desc>Basada en la vida del artista Thomas Kinkade. La casa de Navidad cuenta cómo empezó su carrera después de saber que el hogar de su madre iba a ser embargado.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261230030643 +0100" stop="20261230044441 +0100">
-    <title>A Christmas Masquerade</title>
-    <desc>Cuando un hombre de negocios notoriamente distante confunde a Julieanne con su glamoroso jefe en un baile de máscaras, ella continúa la artimaña durante la Navidad. Su misión es conseguirlo como cliente, mientras disfruta de todo lo que normalmente vive su jefa en Navidad, junto con su hija Nora.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261230044442 +0100" stop="20261230062724 +0100">
-    <title>Sólo amigos</title>
-    <desc>¿A quién no le han dicho la frase: "Te quiero pero sólo como un amigo?" En esta divertida comedia romántica veremos los riesgos de decir esta frase sin pensar en el futuro.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261230062725 +0100" stop="20261230081134 +0100">
-    <title>Santa Who</title>
-    <desc>En este conmovedor cuento navideño, el verdadero Papá Noel (Leslie Nielsen) se cae de su trineo y desarrolla amnesia. Pronto se encuentra con un periodista de televisión hastiado que es su única esperanza para recuperar su memoria a tiempo para salvar las vacaciones.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261230081135 +0100" stop="20261230094516 +0100">
-    <title>The Carpenter's Miracle</title>
-    <desc>En un pequeño pueblo llamado Benjamín ocurre un milagro: John Carey, el carpintero, consigue resucitar a un niño que había muerto ahogado. Tan solo con tocarlo, sin ningún tipo de explicación científica, John ha salvado una vida.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261230094517 +0100" stop="20261230112118 +0100">
-    <title>Falling for Christmas</title>
-    <desc>Ember Morley, una diseñadora gráfica y aspirante a ilustradora de libros de cuentos de Manhattan, se sorprende cuando descubre que ha heredado la granja de árboles de Navidad de su abuela.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261230112119 +0100" stop="20261230130140 +0100">
-    <title>Snowed in for Christmas</title>
-    <desc>Kaley, una joven Au Pair, se ve incapaz de regresar a casa durante las vacaciones cuando una tormenta de nieve descarrila sus planes. A pesar de su propia decepción, decide enseñar a las chicas que cuida, junto con su encantador tío, la magia de la Navidad.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261230130141 +0100" stop="20261230144420 +0100">
-    <title>Melodía de Navidad</title>
-    <desc>Harmony, de voz suave, se ha acostumbrado a vivir a la sombra de su novio estrella del pop, pero cuando él rompe con ella justo antes de las vacaciones, regresa a su ciudad natal.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261230144421 +0100" stop="20261230162046 +0100">
-    <title>The Nine Kittens of Christmas</title>
-    <desc>Dos humanos. Once gatos. Esta Navidad es un caos en la pequeña y pintoresca ciudad de Jamesville, donde una pareja poco común descubre que no hay un momento más perfecto para las cosas importantes de la vida: la familia, el amor... ¡y tal vez un compromiso romántico!</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261230162047 +0100" stop="20261230175539 +0100">
-    <title>Paraíso navideño (2018)</title>
-    <desc>La Navidad no es un buena época para Heidi Neill, una artista con problemas.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261230175540 +0100" stop="20261230192403 +0100">
-    <title>Una estrella por Navidad</title>
-    <desc>Noelle cree que tiene el don de realizar milagros así que cuando McKerrod amenaza su pacífica vida, ella y sus amigos deciden usar este regalo para frustrar sus planes y salvar a su pueblo.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261230192404 +0100" stop="20261230205557 +0100">
-    <title>Mi Dulce Navidad</title>
-    <desc>La exitosa ejecutiva de marketing Sadie es hija de los dueños de una tienda de chocolate tradicional en un pequeño pueblo de Estados Unidos. Decide pasar la Navidad en su ciudad natal y descubre que sus padres planean vender la tienda y poner en peligro sus sueños de infancia de heredarla.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261230205558 +0100" stop="20261230225157 +0100">
-    <title>El hombre que inventó la Navidad</title>
-    <desc>El célebre novelista británico Charles Dickens se encuentra en el punto más bajo de su carrera, acumulando tres novelas que fueron un fracaso y viendo como las deudas de su familia van en aumento.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261230225158 +0100" stop="20261231002650 +0100">
-    <title>The Horses of McBride</title>
-    <desc>Los caballos de McBride es una emotiva historia de un padre y una hija que unen a una comunidad para rescatar a dos caballos hambrientos atrapados en las montañas Rocosas en Nochebuena.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261231002651 +0100" stop="20261231021903 +0100">
-    <title>Me quiere, no me quiere</title>
-    <desc>Un cínico mujeriego vuelve a casa por vacaciones, sólo para enredarse con la mujer que le rompió el corazón años atrás.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261231021904 +0100" stop="20261231035411 +0100">
-    <title>El juego de las mentiras</title>
-    <desc>Jimmy es un actor en paro con un grave problema: tiene una deuda de juego de 900 dólares con un gángster local, Fatty. Para conseguir el dinero, no se le ocurre otra cosa que mentir a su novia, Susan, diciéndole que necesita 900 dólares para pagar el aborto de su hermana.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261231035412 +0100" stop="20261231053253 +0100">
-    <title>Planes, Trains and Christmas Trees</title>
-    <desc>Durante un viaje de negocios a Indiana, la organizadora de eventos KAYLEY y el agente deportivo BRETT no pueden volar a casa para Navidad debido a una terrible tormenta de nieve.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261231053254 +0100" stop="20261231070906 +0100">
-    <title>Una Navidad real</title>
-    <desc>Encargan a Kristin Cooper, una bella y talentosa asistente en una empresa multinacional de relaciones públicas, el Desfile y subasta anual de Navidad para un empresario de la moda, el señor Carson.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261231070907 +0100" stop="20261231090450 +0100">
-    <title>La casa de Navidad de Thomas Kinkade</title>
-    <desc>Basada en la vida del artista Thomas Kinkade. La casa de Navidad cuenta cómo empezó su carrera después de saber que el hogar de su madre iba a ser embargado.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261231090451 +0100" stop="20261231104824 +0100">
-    <title>Tiene que ser amor</title>
-    <desc>La acción de la película se desarrolla durante la mágica época entre Navidad y Año Nuevo. La agitación amorosa lleva a las tres hermanas a la romántica Sopot, donde, como parte de las deliberaciones familiares, deben decidir qué hacer con sus vidas románticas.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261231104825 +0100" stop="20261231123317 +0100">
-    <title>Un vecino con pocas luces</title>
-    <desc>Decidido a desbancar a Steve Finch como rey de la Navidad, Buddy Hall llena su casa de luces decorativas para que se vean desde el espacio. Cuando sus esposas e hijos se unen, los dos hombres solo intensifican su rivalidad decorativa. ¡Nadie sabe si las fiestas acabarán siendo alegres o movidas!</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261231123318 +0100" stop="20261231141727 +0100">
-    <title>Santa Who</title>
-    <desc>En este conmovedor cuento navideño, el verdadero Papá Noel (Leslie Nielsen) se cae de su trineo y desarrolla amnesia. Pronto se encuentra con un periodista de televisión hastiado que es su única esperanza para recuperar su memoria a tiempo para salvar las vacaciones.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261231141728 +0100" stop="20261231155333 +0100">
-    <title>Navidades en incógnito</title>
-    <desc>En Navidades en incógnito, Candace Cameron Bure es la Dra. Lauren Brunell, que acepta un puesto en Alaska después de perder a su novio y su prestigiosa plaza como cirujana, para aprender cómo es trabajar en un pequeño hospital rural.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261231155334 +0100" stop="20261231172750 +0100">
-    <title>Navidad vuelve a casa</title>
-    <desc>Al borde de una promoción, una exitosa corredora de bienes raíces, ABBEY, se ve obligada a regresar a su ciudad natal para reparar una casa victoriana heredada de su abuela. Al regresar a casa, decide vender la casa y contrata a un padre soltero, JOSH, para ayudar con las reparaciones.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261231172751 +0100" stop="20261231190447 +0100">
-    <title>Alvin y las ardillas</title>
-    <desc>Tres ardillas muy peculiares, Alvin, Simon y Theodore, deciden hacer de la casa de Dave, un compositor, la suya propia. Las ardillas, que saben cantar, no tardarán en convertirse en la sensación musical del momento. Los problemas comienzan cuando se dan cuenta de su éxito y se rebelan contra Dave...</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261231190448 +0100" stop="20261231204246 +0100">
-    <title>A Christmas Masquerade</title>
-    <desc>Cuando un hombre de negocios notoriamente distante confunde a Julieanne con su glamoroso jefe en un baile de máscaras, ella continúa la artimaña durante la Navidad. Su misión es conseguirlo como cliente, mientras disfruta de todo lo que normalmente vive su jefa en Navidad, junto con su hija Nora.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261231204247 +0100" stop="20261231222554 +0100">
-    <title>A Recipe for Joy</title>
-    <desc>Cuando la ambiciosa corresponsal gastronómica, CARLY HAYES, tiene la oportunidad de participar en su propio programa, nada sale según lo planeado.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20261231222555 +0100" stop="20270101000901 +0100">
-    <title>Si crees</title>
-    <desc>De niña, Suzie (Hayden Panettiere, "Nashville") era franca, optimista y le gustaba hacer travesuras. Pero Suzie se convirtió en Susan, y su personalidad juguetona y encantadora se desvaneció con los años. Ahora pasados los 40 años, se convirtió en una mujer de carrera algo amarga y cínica.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270101000902 +0100" stop="20270101013725 +0100">
-    <title>Una estrella por Navidad</title>
-    <desc>Noelle cree que tiene el don de realizar milagros así que cuando McKerrod amenaza su pacífica vida, ella y sus amigos deciden usar este regalo para frustrar sus planes y salvar a su pueblo.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270101013726 +0100" stop="20270101031628 +0100">
-    <title>A Christmas to Savour</title>
-    <desc>Scarlett es una chef increíble y copropietaria de un restaurante de alto nivel. Pero cada año, sus platos navideños, demasiado sofisticados y únicos, nunca se venden: ¡simplemente no inspiran a la gente el espíritu navideño!</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270101031629 +0100" stop="20270101045650 +0100">
-    <title>Snowed in for Christmas</title>
-    <desc>Kaley, una joven Au Pair, se ve incapaz de regresar a casa durante las vacaciones cuando una tormenta de nieve descarrila sus planes. A pesar de su propia decepción, decide enseñar a las chicas que cuida, junto con su encantador tío, la magia de la Navidad.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270101045651 +0100" stop="20270101065250 +0100">
-    <title>El hombre que inventó la Navidad</title>
-    <desc>El célebre novelista británico Charles Dickens se encuentra en el punto más bajo de su carrera, acumulando tres novelas que fueron un fracaso y viendo como las deudas de su familia van en aumento.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270101065251 +0100" stop="20270101072210 +0100">
-    <title>S1:E1 Empieza el Curso en la Escuela Ninja - Rantaro, el Ninja Boy</title>
-    <sub-title>Rantaro, el Ninja Boy</sub-title>
-    <desc>Rantaró, el Ninja Boy. Episodio: Empieza el Curso en la Escuela Ninja</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270101072211 +0100" stop="20270101075129 +0100">
-    <title>S1:E2 Un Ninja Extraño - Rantaro, el Ninja Boy</title>
-    <sub-title>Rantaro, el Ninja Boy</sub-title>
-    <desc>Rantaró, el Ninja Boy. Episodio: Un Ninja Extraño</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270101075130 +0100" stop="20270101082048 +0100">
-    <title>S1:E3 Shinbei desaparecido - Rantaro, el Ninja Boy</title>
-    <sub-title>Rantaro, el Ninja Boy</sub-title>
-    <desc>Rantaró, el Ninja Boy. Episodio: Shinbei desaparecido</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270101082049 +0100" stop="20270101085006 +0100">
-    <title>S1:E4 Unas vacaciones emocionantes - Rantaro, el Ninja Boy</title>
-    <sub-title>Rantaro, el Ninja Boy</sub-title>
-    <desc>Rantaró, el Ninja Boy. Episodio: Unas vacaciones emocionantes</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270101085007 +0100" stop="20270101091926 +0100">
-    <title>S1:E5 Maki, el espadachín - Rantaro, el Ninja Boy</title>
-    <sub-title>Rantaro, el Ninja Boy</sub-title>
-    <desc>Rantaró, el Ninja Boy. Episodio: Maki, el espadachín.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270101091927 +0100" stop="20270101094845 +0100">
-    <title>S1:E6 Entrando en la escuela Kunoicihi - Rantaro, el Ninja Boy</title>
-    <sub-title>Rantaro, el Ninja Boy</sub-title>
-    <desc>Rantaró, el Ninja Boy. Episodio: Entrando en la escuela Kunoicihi</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270101094846 +0100" stop="20270101101806 +0100">
-    <title>S1:E7 El ninja genial - Rantaro, el Ninja Boy</title>
-    <sub-title>Rantaro, el Ninja Boy</sub-title>
-    <desc>Rantaró, el Ninja Boy. Episodio: El ninja genial</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270101101807 +0100" stop="20270101104725 +0100">
-    <title>S1:E8 El torneo de artes marciales - Rantaro, el Ninja Boy</title>
-    <sub-title>Rantaro, el Ninja Boy</sub-title>
-    <desc>Rantaró, el Ninja Boy. Episodio: El torneo de artes marciales</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270101104726 +0100" stop="20270101124346 +0100">
-    <title>Jumbo</title>
-    <desc>Don, un niño con sobrepeso que sufre acoso escolar, pierde su preciado libro de cuentos y conoce a Meri, un espíritu que necesita ayuda para reunirse con sus padres. Junto a sus amigos, vivirá una aventura mágica sobre la amistad, el coraje y la confianza.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270101124347 +0100" stop="20270101143341 +0100">
-    <title>Aventura en la isla</title>
-    <desc>Tres hermanas pequeñas son arrastradas por la marea hasta una isla deshabitada. Allí quedarán atrapadas en una cueva cuya única salida está bloqueada por olas gigantes.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270101143342 +0100" stop="20270101160329 +0100">
-    <title>Air Buddies</title>
-    <desc>¡¡La Nueva Generación en la famosa saga Colega de vuelo ha llegado!! Esta vez son los cinco adorables cachorritos (Los Coleguillas) los que se lanzan a una atrevida misión de rescate para salvar a sus padres.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270101160330 +0100" stop="20270101174925 +0100">
-    <title>Red Dog: True Blue</title>
-    <desc>Una icónica historia de amistad entre un muchacho y un perro único y desgarbado que se convertiría en una leyenda australiana.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270101174926 +0100" stop="20270101193325 +0100">
-    <title>Alvin y las ardillas: Fiesta sobre ruedas</title>
-    <desc>Las tres ardillas parlanchinas y estrellas de la canción vuelven de nuevo junto con su amigo Dave. A través de una serie de malentendidos las ardillas creen que Dave va a declararse a su nueva novia y a olvidarse de ellos. Tienen tres días para tratar de romper el compromiso, y no  perder a Dave.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270101193326 +0100" stop="20270101210816 +0100">
-    <title>Marmaduke</title>
-    <desc>La historia versa sobre un travieso perro de raza Gran Danés que vive con la familia Winslow. La película mostrará cómo Marmaduke se encuentra tras mudarse de domicilio en medio de una lucha por el territorio entre chuchos callejeros y perros con Pedigree.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270101210817 +0100" stop="20270101231329 +0100">
-    <title>Perro al rescate</title>
-    <desc>El perro más mimado de Hollywood se pierde durante el rodaje de un anuncio y termina como la mascota de una estación de bomberos local.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270101231330 +0100" stop="20270102005806 +0100">
-    <title>Air Bud 4: El Bateador De Oro</title>
-    <desc>Con Josh en la universidad, Buddy se une al equipo local de béisbol con su hermana pequeña Andrea. ¡Una vez más, Buddy es un jugador nato con cualquier cosa que tenga una pelota!</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270102005807 +0100" stop="20270102024204 +0100">
-    <title>Pup Star</title>
-    <desc>Una Yorkshire Terrier, participando en un concurso de canto televisado, es separada de su dueña por el empleado oportunista de una perrera.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270102024205 +0100" stop="20270102041152 +0100">
-    <title>Air Buddies</title>
-    <desc>¡¡La Nueva Generación en la famosa saga Colega de vuelo ha llegado!! Esta vez son los cinco adorables cachorritos (Los Coleguillas) los que se lanzan a una atrevida misión de rescate para salvar a sus padres.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270102041153 +0100" stop="20270102060752 +0100">
-    <title>El hombre que inventó la Navidad</title>
-    <desc>El célebre novelista británico Charles Dickens se encuentra en el punto más bajo de su carrera, acumulando tres novelas que fueron un fracaso y viendo como las deudas de su familia van en aumento.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270102060753 +0100" stop="20270102074449 +0100">
-    <title>Alvin y las ardillas</title>
-    <desc>Tres ardillas muy peculiares, Alvin, Simon y Theodore, deciden hacer de la casa de Dave, un compositor, la suya propia. Las ardillas, que saben cantar, no tardarán en convertirse en la sensación musical del momento. Los problemas comienzan cuando se dan cuenta de su éxito y se rebelan contra Dave...</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270102074450 +0100" stop="20270102093211 +0100">
-    <title>Tom y Jerry: Aventura en el tiempo</title>
-    <desc>¡Tom y Jerry viajan en el tiempo! Tras una loca persecución en el Museo Metropolitan de Nueva York, un portal del tiempo los transporta a una ciudad dorada inspirada en la Antigua China, llena de magia, guerreros y criaturas sorprendentes.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270102093212 +0100" stop="20270102110636 +0100">
-    <title>Alvin y las ardillas 3</title>
-    <desc>Tercera entrega de la saga Alvin y las ardillas. Las ardillas se embarcan en un crucero de lujo y acaban en una isla desierta, pero pronto averiguarán que no está tan desierta como parece.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270102110637 +0100" stop="20270102123901 +0100">
-    <title>Pequeños Invasores</title>
-    <desc>Los Pearson son una familia que llega a una casa para pasar las vacaciones de verano. Su periodo de descanso se verá alterado por cuatro alienígenas que llegaron antes que ellos.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270102123902 +0100" stop="20270102144414 +0100">
-    <title>Perro al rescate</title>
-    <desc>El perro más mimado de Hollywood se pierde durante el rodaje de un anuncio y termina como la mascota de una estación de bomberos local.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270102144415 +0100" stop="20270102162248 +0100">
-    <title>Alvin y las ardillas 2</title>
-    <desc>Las ardillas más famosas y divertidas del cine regresan a la gran pantalla para protagonizar una nueva aventura. En ella, Alvin y sus compañeros deben enfrentarse a la presión de la escuela, a los problemas de la celebridad y a un grupo de chicas ardilla que les está haciendo la competencia.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270102162249 +0100" stop="20270102180844 +0100">
-    <title>Red Dog: True Blue</title>
-    <desc>Una icónica historia de amistad entre un muchacho y un perro único y desgarbado que se convertiría en una leyenda australiana.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270102180845 +0100" stop="20270102193832 +0100">
-    <title>Air Buddies</title>
-    <desc>¡¡La Nueva Generación en la famosa saga Colega de vuelo ha llegado!! Esta vez son los cinco adorables cachorritos (Los Coleguillas) los que se lanzan a una atrevida misión de rescate para salvar a sus padres.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270102193833 +0100" stop="20270102211835 +0100">
-    <title>Air Bud 2: El Fichaje De La Liga</title>
-    <desc>Buddy tiene un nuevo truco bajo la zarpa: fútbol americano. Cuando el dueño de Buddy se convierte en el siguiente quarterback de su escuela, Buddy va con la corriente también. La explosiva unión de Buddy y Josh consigue llevar a los Timberwolves al campeonato estatal.</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270102211836 +0100" stop="20270102230312 +0100">
-    <title>Air Bud 4: El Bateador De Oro</title>
-    <desc>Con Josh en la universidad, Buddy se une al equipo local de béisbol con su hermana pequeña Andrea. ¡Una vez más, Buddy es un jugador nato con cualquier cosa que tenga una pelota!</desc>
-  </programme>
-  <programme channel="family-rakuten-tv" start="20270102230313 +0100" stop="20270103005933 +0100">
-    <title>Jumbo</title>
-    <desc>Don, un niño con sobrepeso que sufre acoso escolar, pierde su preciado libro de cuentos y conoce a Meri, un espíritu que necesita ayuda para reunirse con sus padres. Junto a sus amigos, vivirá una aventura mágica sobre la amistad, el coraje y la confianza.</desc>
-  </programme>
   <programme channel="thriller-rakuten-tv" start="20261229225302 +0100" stop="20261230004413 +0100">
     <title>La superviviente</title>
     <desc>Desesperada por salvar a su hermana, una geóloga acepta un peligroso trabajo en la remota naturaleza salvaje de Georgia. Después de un accidente de helicóptero que la deja varada en las montañas, encuentra esperanza a través de un hombre que la ayuda por radio.</desc>
@@ -60691,5 +60495,101 @@ trepidante film de acción en el cielo.</desc>
   <programme channel="hard-knocks-fighting-championship" start="20270102200000 +0100" stop="20270103000000 +0100">
     <title>Emisión Hard Knocks Fighting Championship</title>
     <desc>Programación continua para Hard Knocks Fighting Championship.</desc>
+  </programme>
+  <programme channel="rally-tv-fast" start="20261230000000 +0100" stop="20261230040000 +0100">
+    <title>Emisión Rally Tv Fast</title>
+    <desc>Programación continua para Rally Tv Fast.</desc>
+  </programme>
+  <programme channel="rally-tv-fast" start="20261230040000 +0100" stop="20261230080000 +0100">
+    <title>Emisión Rally Tv Fast</title>
+    <desc>Programación continua para Rally Tv Fast.</desc>
+  </programme>
+  <programme channel="rally-tv-fast" start="20261230080000 +0100" stop="20261230120000 +0100">
+    <title>Emisión Rally Tv Fast</title>
+    <desc>Programación continua para Rally Tv Fast.</desc>
+  </programme>
+  <programme channel="rally-tv-fast" start="20261230120000 +0100" stop="20261230160000 +0100">
+    <title>Emisión Rally Tv Fast</title>
+    <desc>Programación continua para Rally Tv Fast.</desc>
+  </programme>
+  <programme channel="rally-tv-fast" start="20261230160000 +0100" stop="20261230200000 +0100">
+    <title>Emisión Rally Tv Fast</title>
+    <desc>Programación continua para Rally Tv Fast.</desc>
+  </programme>
+  <programme channel="rally-tv-fast" start="20261230200000 +0100" stop="20261231000000 +0100">
+    <title>Emisión Rally Tv Fast</title>
+    <desc>Programación continua para Rally Tv Fast.</desc>
+  </programme>
+  <programme channel="rally-tv-fast" start="20261231000000 +0100" stop="20261231040000 +0100">
+    <title>Emisión Rally Tv Fast</title>
+    <desc>Programación continua para Rally Tv Fast.</desc>
+  </programme>
+  <programme channel="rally-tv-fast" start="20261231040000 +0100" stop="20261231080000 +0100">
+    <title>Emisión Rally Tv Fast</title>
+    <desc>Programación continua para Rally Tv Fast.</desc>
+  </programme>
+  <programme channel="rally-tv-fast" start="20261231080000 +0100" stop="20261231120000 +0100">
+    <title>Emisión Rally Tv Fast</title>
+    <desc>Programación continua para Rally Tv Fast.</desc>
+  </programme>
+  <programme channel="rally-tv-fast" start="20261231120000 +0100" stop="20261231160000 +0100">
+    <title>Emisión Rally Tv Fast</title>
+    <desc>Programación continua para Rally Tv Fast.</desc>
+  </programme>
+  <programme channel="rally-tv-fast" start="20261231160000 +0100" stop="20261231200000 +0100">
+    <title>Emisión Rally Tv Fast</title>
+    <desc>Programación continua para Rally Tv Fast.</desc>
+  </programme>
+  <programme channel="rally-tv-fast" start="20261231200000 +0100" stop="20270101000000 +0100">
+    <title>Emisión Rally Tv Fast</title>
+    <desc>Programación continua para Rally Tv Fast.</desc>
+  </programme>
+  <programme channel="rally-tv-fast" start="20270101000000 +0100" stop="20270101040000 +0100">
+    <title>Emisión Rally Tv Fast</title>
+    <desc>Programación continua para Rally Tv Fast.</desc>
+  </programme>
+  <programme channel="rally-tv-fast" start="20270101040000 +0100" stop="20270101080000 +0100">
+    <title>Emisión Rally Tv Fast</title>
+    <desc>Programación continua para Rally Tv Fast.</desc>
+  </programme>
+  <programme channel="rally-tv-fast" start="20270101080000 +0100" stop="20270101120000 +0100">
+    <title>Emisión Rally Tv Fast</title>
+    <desc>Programación continua para Rally Tv Fast.</desc>
+  </programme>
+  <programme channel="rally-tv-fast" start="20270101120000 +0100" stop="20270101160000 +0100">
+    <title>Emisión Rally Tv Fast</title>
+    <desc>Programación continua para Rally Tv Fast.</desc>
+  </programme>
+  <programme channel="rally-tv-fast" start="20270101160000 +0100" stop="20270101200000 +0100">
+    <title>Emisión Rally Tv Fast</title>
+    <desc>Programación continua para Rally Tv Fast.</desc>
+  </programme>
+  <programme channel="rally-tv-fast" start="20270101200000 +0100" stop="20270102000000 +0100">
+    <title>Emisión Rally Tv Fast</title>
+    <desc>Programación continua para Rally Tv Fast.</desc>
+  </programme>
+  <programme channel="rally-tv-fast" start="20270102000000 +0100" stop="20270102040000 +0100">
+    <title>Emisión Rally Tv Fast</title>
+    <desc>Programación continua para Rally Tv Fast.</desc>
+  </programme>
+  <programme channel="rally-tv-fast" start="20270102040000 +0100" stop="20270102080000 +0100">
+    <title>Emisión Rally Tv Fast</title>
+    <desc>Programación continua para Rally Tv Fast.</desc>
+  </programme>
+  <programme channel="rally-tv-fast" start="20270102080000 +0100" stop="20270102120000 +0100">
+    <title>Emisión Rally Tv Fast</title>
+    <desc>Programación continua para Rally Tv Fast.</desc>
+  </programme>
+  <programme channel="rally-tv-fast" start="20270102120000 +0100" stop="20270102160000 +0100">
+    <title>Emisión Rally Tv Fast</title>
+    <desc>Programación continua para Rally Tv Fast.</desc>
+  </programme>
+  <programme channel="rally-tv-fast" start="20270102160000 +0100" stop="20270102200000 +0100">
+    <title>Emisión Rally Tv Fast</title>
+    <desc>Programación continua para Rally Tv Fast.</desc>
+  </programme>
+  <programme channel="rally-tv-fast" start="20270102200000 +0100" stop="20270103000000 +0100">
+    <title>Emisión Rally Tv Fast</title>
+    <desc>Programación continua para Rally Tv Fast.</desc>
   </programme>
 </tv>
