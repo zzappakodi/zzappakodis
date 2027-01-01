@@ -1276,387 +1276,7 @@
     <title>Tête à tête</title>
     <desc>An interview with a personality from the world of economics, politics, culture or diplomacy.</desc>
   </programme>
-  <programme channel="france-24-en" start="20270103010001 +0100" stop="20270103011500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103011501 +0100" stop="20270103012100 +0100">
-    <title>The Observers</title>
-    <desc>Photos, videos and personal accounts from our Observers, checked by France 24 journalists</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103012101 +0100" stop="20270103013000 +0100">
-    <title>Focus</title>
-    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103013001 +0100" stop="20270103014500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103014501 +0100" stop="20270103020000 +0100">
-    <title>Arts24</title>
-    <desc>Daily international culture news from the world's art, food and fashion capital, Paris.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103020001 +0100" stop="20270103021200 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103021201 +0100" stop="20270103023000 +0100">
-    <title>Paris des Arts</title>
-    <desc>See Paris through the eyes of an artist for a cultural insight into their favourite haunts</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103023001 +0100" stop="20270103024400 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103024401 +0100" stop="20270103030000 +0100">
-    <title>French Connections Plus</title>
-    <desc>A quirky insider's guide to understanding France and the French, from the ridiculous to the sublime.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103030001 +0100" stop="20270103031500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103031501 +0100" stop="20270103033000 +0100">
-    <title>People And Profit</title>
-    <desc>Going beyond the corporate jargon to break down major business stories to see how they affect our lives</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103033001 +0100" stop="20270103034700 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103034701 +0100" stop="20270103040000 +0100">
-    <title>The 51 Percent</title>
-    <desc>A programme about the women reshaping our world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103040001 +0100" stop="20270103041500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103041501 +0100" stop="20270103043000 +0100">
-    <title>Reporters</title>
-    <desc>International in-depth reports from the France 24 teams and senior reporters around the world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103043001 +0100" stop="20270103044500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103044501 +0100" stop="20270103045200 +0100">
-    <title>The Observers</title>
-    <desc>Photos, videos and personal accounts from our Observers, checked by France 24 journalists</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103045201 +0100" stop="20270103050000 +0100">
-    <title>Focus</title>
-    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103050001 +0100" stop="20270103051500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103051501 +0100" stop="20270103053000 +0100">
-    <title>France In Focus</title>
-    <desc>An in-depth look at the political and social events shaping France.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103053001 +0100" stop="20270103054500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103054501 +0100" stop="20270103060000 +0100">
-    <title>Arts24</title>
-    <desc>Daily international culture news from the world's art, food and fashion capital, Paris.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103060001 +0100" stop="20270103061500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103061501 +0100" stop="20270103063000 +0100">
-    <title>Talking Europe</title>
-    <desc>Politicians, activists and researchers debate the issues facing the EU and an interview a special guest</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103063001 +0100" stop="20270103064600 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103064601 +0100" stop="20270103065400 +0100">
-    <title>Sports</title>
-    <desc>A summary of world sports news of the day, both on and off the pitch.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103065401 +0100" stop="20270103070000 +0100">
-    <title>Focus</title>
-    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103070001 +0100" stop="20270103071700 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103071701 +0100" stop="20270103072300 +0100">
-    <title>French Connections</title>
-    <desc>A quirky, insider's guide to understanding France and the French, from the sublime to the ridiculous.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103072301 +0100" stop="20270103073000 +0100">
-    <title>The Observers</title>
-    <desc>Photos, videos and personal accounts from our Observers, checked by France 24 journalists</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103073001 +0100" stop="20270103074600 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103074601 +0100" stop="20270103075300 +0100">
-    <title>Sports</title>
-    <desc>A summary of world sports news of the day, both on and off the pitch.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103075301 +0100" stop="20270103080000 +0100">
-    <title>Entre Nous</title>
-    <desc>From social norms, to what is making headlines in France, join us for an in-depth look at society.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103080001 +0100" stop="20270103081700 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103081701 +0100" stop="20270103083000 +0100">
-    <title>Arts24</title>
-    <desc>Daily international culture news from the world's art, food and fashion capital, Paris.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103083001 +0100" stop="20270103084600 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103084601 +0100" stop="20270103085400 +0100">
-    <title>Focus</title>
-    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103085401 +0100" stop="20270103090000 +0100">
-    <title>Sports</title>
-    <desc>A summary of world sports news of the day, both on and off the pitch.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103090001 +0100" stop="20270103093000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103093001 +0100" stop="20270103100000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103100001 +0100" stop="20270103101500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103101501 +0100" stop="20270103102100 +0100">
-    <title>Entre Nous</title>
-    <desc>From social norms, to what is making headlines in France, join us for an in-depth look at society.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103102101 +0100" stop="20270103103000 +0100">
-    <title>Entre Nous</title>
-    <desc>From social norms, to what is making headlines in France, join us for an in-depth look at society.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103103001 +0100" stop="20270103104500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103104501 +0100" stop="20270103110000 +0100">
-    <title>Reporters</title>
-    <desc>International in-depth reports from the France 24 teams and senior reporters around the world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103110001 +0100" stop="20270103111500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103111501 +0100" stop="20270103113000 +0100">
-    <title>Talking Europe</title>
-    <desc>Politicians, activists and researchers debate the issues facing the EU and an interview a special guest</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103113001 +0100" stop="20270103114400 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103114401 +0100" stop="20270103120000 +0100">
-    <title>Talking Europe</title>
-    <desc>Politicians, activists and researchers debate the issues facing the EU and an interview a special guest</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103120001 +0100" stop="20270103121500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103121501 +0100" stop="20270103123000 +0100">
-    <title>Arts24</title>
-    <desc>Daily international culture news from the world's art, food and fashion capital, Paris.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103123001 +0100" stop="20270103124500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103124501 +0100" stop="20270103125100 +0100">
-    <title>Entre Nous</title>
-    <desc>From social norms, to what is making headlines in France, join us for an in-depth look at society.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103125101 +0100" stop="20270103130000 +0100">
-    <title>Sports</title>
-    <desc>A summary of world sports news of the day, both on and off the pitch.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103130001 +0100" stop="20270103133000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103133001 +0100" stop="20270103140000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103140001 +0100" stop="20270103141200 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103141201 +0100" stop="20270103143000 +0100">
-    <title>Paris des Arts</title>
-    <desc>See Paris through the eyes of an artist for a cultural insight into their favourite haunts</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103143001 +0100" stop="20270103144200 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103144201 +0100" stop="20270103145600 +0100">
-    <title>Tête à tête</title>
-    <desc>An interview with a personality from the world of economics, politics, culture or diplomacy.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103145601 +0100" stop="20270103150000 +0100">
-    <title>Made in France24</title>
-    <desc>All things France, explained by the @FRANCE 24 English teams!</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103150001 +0100" stop="20270103151500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103151501 +0100" stop="20270103153000 +0100">
-    <title>People And Profit</title>
-    <desc>Going beyond the corporate jargon to break down major business stories to see how they affect our lives</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103153001 +0100" stop="20270103154500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103154501 +0100" stop="20270103160000 +0100">
-    <title>Reporters</title>
-    <desc>International in-depth reports from the France 24 teams and senior reporters around the world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103160001 +0100" stop="20270103161500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103161501 +0100" stop="20270103162100 +0100">
-    <title>The Observers</title>
-    <desc>Photos, videos and personal accounts from our Observers, checked by France 24 journalists</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103162101 +0100" stop="20270103163000 +0100">
-    <title>Focus</title>
-    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103163001 +0100" stop="20270103164500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103164501 +0100" stop="20270103170000 +0100">
-    <title>Arts24</title>
-    <desc>Daily international culture news from the world's art, food and fashion capital, Paris.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103170001 +0100" stop="20270103171500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103171501 +0100" stop="20270103173000 +0100">
-    <title>Talking Europe</title>
-    <desc>Politicians, activists and researchers debate the issues facing the EU and an interview a special guest</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103173001 +0100" stop="20270103174500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103174501 +0100" stop="20270103180000 +0100">
-    <title>Talking Europe</title>
-    <desc>Politicians, activists and researchers debate the issues facing the EU and an interview a special guest</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103180001 +0100" stop="20270103183000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103183001 +0100" stop="20270103190000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103190001 +0100" stop="20270103191600 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103191601 +0100" stop="20270103193000 +0100">
-    <title>Entr</title>
-    <desc>ENTR, a unique show made by young journalists from all over Europe</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103193001 +0100" stop="20270103194400 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103194401 +0100" stop="20270103200000 +0100">
-    <title>People And Profit</title>
-    <desc>Going beyond the corporate jargon to break down major business stories to see how they affect our lives</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103200001 +0100" stop="20270103203000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103203001 +0100" stop="20270103210000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103210001 +0100" stop="20270103211500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103211501 +0100" stop="20270103213000 +0100">
-    <title>France In Focus</title>
-    <desc>An in-depth look at the political and social events shaping France.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103213001 +0100" stop="20270103214600 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103214601 +0100" stop="20270103215200 +0100">
-    <title>The Observers</title>
-    <desc>Photos, videos and personal accounts from our Observers, checked by France 24 journalists</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103215201 +0100" stop="20270103220000 +0100">
-    <title>Focus</title>
-    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103220001 +0100" stop="20270103221000 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103221001 +0100" stop="20270103223000 +0100">
-    <title>Revisited</title>
-    <desc>France 24 returns to places which featured in the news to see how local people are rebuilding their lives.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103223001 +0100" stop="20270103224500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103224501 +0100" stop="20270103230000 +0100">
-    <title>Tête à tête</title>
-    <desc>An interview with a personality from the world of economics, politics, culture or diplomacy.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103230001 +0100" stop="20270103231500 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103231501 +0100" stop="20270103233000 +0100">
-    <title>French Connections Plus</title>
-    <desc>A quirky insider's guide to understanding France and the French, from the ridiculous to the sublime.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103233001 +0100" stop="20270103234600 +0100">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270103234601 +0100" stop="20270104000000 +0100">
-    <title>Arts24</title>
-    <desc>Daily international culture news from the world's art, food and fashion capital, Paris.</desc>
-  </programme>
-  <programme channel="france-24-en" start="20270104000001 +0100" stop="20270104001500 +0100">
+  <programme channel="france-24-en" start="20270103010001 +0100" stop="20270104001500 +0100">
     <title>News</title>
     <desc>An international news bulletin, presented live from the newsroom.</desc>
   </programme>
@@ -14961,37 +14581,37 @@
     <sub-title>El Conquistador Del Caribe</sub-title>
     <desc>En la prueba de inmunidad "El muro infernal", Aratz Lakunza gana y comparte inmunidad con Xego. Nominaciones: chicas eligen a Félix Salvador (Reblan) y chicos a Constanza Busso (Koty).</desc>
   </programme>
-  <programme channel="el-conquistador" start="20270104061254 +0100" stop="20270104092413 +0100">
+  <programme channel="el-conquistador" start="20270104061254 +0100" stop="20270104092412 +0100">
     <title>S19 : E25 El Conquistador del Caribe - El Conquistador Del Caribe</title>
     <sub-title>El Conquistador Del Caribe</sub-title>
     <desc>Gran final de El Conquistador: Jokin y Aini llevan la ikurriña al plató, donde familiares y exconcursantes acompañan a los finalistas. Tras la despedida de Julián Iantzi, que anuncia su última edición como presentador, los cuatro finalistas afrontan la prueba definitiva en la Cascada del Limón: tirolinas, escalada, nado y buceo para conseguir banderines.</desc>
   </programme>
-  <programme channel="el-conquistador" start="20270104092414 +0100" stop="20270104121308 +0100">
+  <programme channel="el-conquistador" start="20270104092413 +0100" stop="20270104121308 +0100">
     <title>S21 : E01 El Conquistador del Caribe - El Conquistador Del Caribe</title>
     <sub-title>El Conquistador Del Caribe</sub-title>
     <desc>En la prueba de inmunidad "El muro infernal", Aratz Lakunza gana y comparte inmunidad con Xego. Nominaciones: chicas eligen a Félix Salvador (Reblan) y chicos a Constanza Busso (Koty).</desc>
   </programme>
-  <programme channel="el-conquistador" start="20270104121309 +0100" stop="20270104150024 +0100">
+  <programme channel="el-conquistador" start="20270104121309 +0100" stop="20270104150023 +0100">
     <title>S21 : E02 El Conquistador del Caribe - El Conquistador Del Caribe</title>
     <sub-title>El Conquistador Del Caribe</sub-title>
     <desc>En el juego de inmunidad "Caníbales", los concursantes compiten por conseguir la mayor cantidad de carne y sangre de un cerdo en un tiempo limitado.</desc>
   </programme>
-  <programme channel="el-conquistador" start="20270104150025 +0100" stop="20270104170710 +0100">
+  <programme channel="el-conquistador" start="20270104150024 +0100" stop="20270104170710 +0100">
     <title>S15 : E17 El Conquistador del Pacífico - El Conquistador del Pacífico</title>
     <sub-title>El Conquistador del Pacífico</sub-title>
     <desc>El equipo verde ha amanecido sin las capitanas y parecia que faltara algo en el campamento rico. Los rojos aun mantenian a su lado a seleta y manu, pero por poco tiempo, ya que una inesperada visita de julian ha acelerado la esperada despedida.</desc>
   </programme>
-  <programme channel="el-conquistador" start="20270104170711 +0100" stop="20270104191926 +0100">
+  <programme channel="el-conquistador" start="20270104170711 +0100" stop="20270104191925 +0100">
     <title>S15 : E18 El Conquistador del Pacífico - El Conquistador del Pacífico</title>
     <sub-title>El Conquistador del Pacífico</sub-title>
     <desc>Asamblea. Primer duelista es caballo ultimo clasificado en el juego canibal. Nominados por la asamblea luisito e iñaki. Lekue ganador del juego canibal y lopa su protegido eligen a asier como ultimo duelista. Duelo: autoascension por una cuerda.</desc>
   </programme>
-  <programme channel="el-conquistador" start="20270104191927 +0100" stop="20270104220440 +0100">
+  <programme channel="el-conquistador" start="20270104191926 +0100" stop="20270104220440 +0100">
     <title>S15 : E19 El Conquistador del Pacífico - El Conquistador del Pacífico</title>
     <sub-title>El Conquistador del Pacífico</sub-title>
     <desc>Juego de inmunidad: en equipos de tres. El primero bucea hasta recoger una ostra, el segundo la lleva hasta una mesa donde el tercer miembro del grupo abre la ostra en busca de una perla.</desc>
   </programme>
-  <programme channel="el-conquistador" start="20270104220441 +0100" stop="20270105004332 +0100">
+  <programme channel="el-conquistador" start="20270104220441 +0100" stop="20270105004331 +0100">
     <title>S20 : E03 El Conquistador del Fin del Mundo - El Conquistador del Fin del Mundo</title>
     <sub-title>El Conquistador del Fin del Mundo</sub-title>
     <desc>David Seco se incorpora como capitán del equipo rojo (Pumas) y Alejandro López de Silanes "Locuras" lidera el equipo verde (Cóndores).</desc>
@@ -36717,67 +36337,7 @@ relevantes del panorama nacional. | A sus 29 años, Nina Urgell es una de las in
     <title>Mozambique</title>
     <desc>João Kopke goes in search of waves on the East African coast.</desc>
   </programme>
-  <programme channel="fuel-tv-new" start="20270101011501 +0100" stop="20270101013000 +0100">
-    <title>Mental Paradise</title>
-    <desc>Tanner Gudauskas' 11-minute Mental Paradise is pure positivity. Leave with a new view and a smile.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20270101013001 +0100" stop="20270101020000 +0100">
-    <title>Chasing Clarity</title>
-    <desc>Clark Little meets fan, Derek Hough, and challenges the heavy pits of the North Shore when the waves get big.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20270101020001 +0100" stop="20270101024000 +0100">
-    <title>Episode 7</title>
-    <desc>Camp is halfway over and the boys are feeling a bit tired at morning instruction.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20270101024001 +0100" stop="20270101030000 +0100">
-    <title>Beautiful Idiot</title>
-    <desc>Beautiful Idiot explores the drive, struggles, and costs of chasing greatness in freeride.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20270101030001 +0100" stop="20270101033000 +0100">
-    <title>Sequoia Lake Skatecamp</title>
-    <desc>Jeff heads to the Sequoia forest where he builds everything from a "shred bed" to floating dock gaps.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20270101033001 +0100" stop="20270101040000 +0100">
-    <title>Dumpster Diving for Shred</title>
-    <desc>Jeff King does some dumpster diving for shreddable pieces, and skates the former Transworld office.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20270101040001 +0100" stop="20270101043000 +0100">
-    <title>The Groms</title>
-    <desc>Observe snowboarding's top upcoming talent and tomorrow's rising stars.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20270101043001 +0100" stop="20270101050000 +0100">
-    <title>New Beginnings</title>
-    <desc>Motocross behind the scenes with Tim Gajser, Jeffrey Herlings and Simon Längenfelder in focus.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20270101050001 +0100" stop="20270101053000 +0100">
-    <title>The Rebound</title>
-    <desc>Behind the Gate follows the 2026 season with new rivalries, key moments and title battles.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20270101053001 +0100" stop="20270101060000 +0100">
-    <title>Ruling The Waves</title>
-    <desc>The 2026 season keeps building as rivalries grow and every point starts to matter.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20270101060001 +0100" stop="20270101063000 +0100">
-    <title>Derailed</title>
-    <desc>Pressure rises in 2026 as contenders push harder and the title fight takes shape.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20270101063001 +0100" stop="20270101070000 +0100">
-    <title>Dogfight</title>
-    <desc>Momentum shifts in 2026 as big performances shake up the fight at the front.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20270101070001 +0100" stop="20270101073000 +0100">
-    <title>Making the Break</title>
-    <desc>Go behind the scenes of motocross with riders, teams and race-day pressure.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20270101073001 +0100" stop="20270101080000 +0100">
-    <title>Back to Buiseness</title>
-    <desc>Inside the motocross world, where speed, focus and pressure shape every race.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20270101080001 +0100" stop="20270101083000 +0100">
-    <title>An Extra Layer</title>
-    <desc>Riders, teams and stories from the heart of the motocross paddock.</desc>
-  </programme>
-  <programme channel="fuel-tv-new" start="20270101083001 +0100" stop="20270101090000 +0100">
+  <programme channel="fuel-tv-new" start="20270101011501 +0100" stop="20270101090000 +0100">
     <title>Brotherhood</title>
     <desc>Behind the Gate continues with more racing, rivalries and behind-the-scenes stories from the motocross season.</desc>
   </programme>
